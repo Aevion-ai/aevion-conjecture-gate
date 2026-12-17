@@ -1,11 +1,39 @@
 /**
- * Aevion Conjecture Vault — Zero-Employee Cloudflare Worker
+ * Aevion Conjecture Vault & Two-Ontology Context Graph — Zero-Employee Cloudflare Worker
  */
 const PRICING_TIERS = {
   oss_local: { price_usd: 0, billing: "forever", description: "Apache-2.0 CLI + MCP server + via-align wrapper" },
   lab_vault: { price_usd: 19, billing: "monthly", p_card_friendly: true, description: "Hosted tamper-evident receipt vault + public verification badges" },
   grant_pack: { price_usd: 149, billing: "one_time", p_card_friendly: true, description: "Full 6-month Claude Conjectures grant verification & null-result archive" },
   credit_pack: { price_usd: 15, billing: "prepaid_non_expiring", auto_refund_on_unknown: true, description: "Pay-per-verified-run credits; UNKNOWN/tool errors auto-refunded" },
+};
+
+const CONTEXT_GRAPH = {
+  schema: "aevion.context_graph.v0.1",
+  organization: { name: "Aevion LLC", cage: "15NV7", uei: "JFCXAGHB3QM6" },
+  business_ontology: {
+    products: ["aevion-conjecture-gate", "aevion-conjecture-vault", "aevion-receipt-gate"],
+    competitions: [
+      { slug: "novartis-breastcancer", reward_usd: 50000, deadline: "2027-03-18", status: "ENTERED" },
+      { name: "Codegeist 2026", deadline: "2026-12-22", status: "ACTIVE" },
+    ],
+    grants: [
+      { id: "DON27BZ02-NV010", deadline: "2027-01-06", gate: "74/74 PASS (HOLD_PENDING_OWNER_CONFIRMATIONS)" },
+      { id: "USSF-RMF-ATO", deadline: "2027-01-15", status: "ACTIVE" },
+    ],
+  },
+  coordination_ontology: {
+    owner: "Scott Leishman",
+    decisions: [
+      "Zero-employee open-core + Claude Code Marketplace MCP distribution + university P-card pricing (<$500)",
+      "Sell signed pre-flight & 6-month null-result receipts to 270 Claude Conjectures labs",
+    ],
+    commitments: [
+      { id: "cmt:stripe-webhook-live", due: "2026-12-20", status: "OPEN" },
+      { id: "cmt:novartis-baseline-cv", due: "2026-12-24", status: "IN_PROGRESS" },
+      { id: "cmt:nv010-signoff", due: "2027-01-04", status: "HOLD" },
+    ],
+  },
 };
 
 async function sha256Hex(str) {
@@ -50,6 +78,10 @@ export default {
         verdicts: ["PASS", "HOLD", "FAIL", "UNKNOWN"],
         pricing: PRICING_TIERS,
       });
+    }
+
+    if (url.pathname === "/api/v1/ontology" && request.method === "GET") {
+      return jsonResponse(CONTEXT_GRAPH);
     }
 
     if (url.pathname === "/api/v1/receipts/seal" && request.method === "POST") {
