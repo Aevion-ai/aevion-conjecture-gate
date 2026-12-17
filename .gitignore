@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.wrangler/
+worker/.wrangler/
+.venv/
+dist/
+*.egg-info/
