@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "aevion-life-sciences",
+  "version": "0.1.0",
+  "description": "Aevion LLC open-source fail-closed verification & 6-month null-result receipt plugins for Claude Conjectures and anthropics/via-align.",
+  "owner": {
+    "name": "Aevion LLC",
+    "email": "scott@aevion.ai"
+  },
+  "plugins": [
+    {
+      "name": "aevion-conjecture-gate",
+      "description": "Wrap anthropics/via-align and mgdb workflows with fail-closed negative-control checks, Ed25519 ovrs.receipt.v0.1 signing, and 6-month null-result publication dossiers.",
+      "source": "./plugins/aevion-conjecture-gate"
+    }
+  ]
+}
