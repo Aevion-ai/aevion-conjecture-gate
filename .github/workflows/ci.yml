@@ -20,8 +20,16 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install pytest cryptography
+      - name: Install package (validates build + console script; crypto extra)
+        run: |
+          pip install '.[crypto]'
       - name: Python smoke tests (core, CLI, MCP, ontology)
         run: pytest -q
+      - name: "Console script smoke (packaging: PASS exits 0)"
+        run: |
+          set -e
+          aevion-conjecture-gate verify --conjecture-id ci --primary-positive true --neg-control-run --neg-control-positive false --ledger "$RUNNER_TEMP/l.jsonl" > /dev/null
+          echo "console script PASS exit 0 OK"
       - name: Worker syntax check
         run: node --check worker/src/index.js
       - name: Worker smoke tests (stdlib HTTP surface, HMAC signature, seal)

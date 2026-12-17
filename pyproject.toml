@@ -17,6 +17,9 @@ crypto = ["cryptography>=42.0.0"]
 [project.scripts]
 aevion-conjecture-gate = "aevion_conjecture_gate.cli:main"
 
+[tool.setuptools]
+packages = ["aevion_conjecture_gate"]
+
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
