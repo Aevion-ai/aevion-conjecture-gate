@@ -19,3 +19,11 @@ aevion-conjecture-gate verify --conjecture-id CC-FRIDGE-001 --primary-positive f
 aevion-conjecture-gate check-chain ledger.jsonl
 aevion-conjecture-gate dossier ledger.jsonl
 ```
+
+## Testing & CI
+```bash
+pytest -q                              # 33 smoke tests: core verdict matrix, anti-laundering downgrades, Ed25519/HMAC signing, receipt-chain tamper/link detection, dossier, canonical JSON, via-align reference dry-run, CLI exit codes, MCP tools, ontology
+node --test worker/test/worker.test.js  # 4 worker tests: standard, badge, seal (ok/tampered/missing), HMAC-signed webhook (401 bad / 200 good)
+```
+
+CI (`.github/workflows/ci.yml`) runs both on push/PR to `main`. These smoke tests substantiate the fail-closed matrix, receipt-chain integrity, and the worker HTTP/HMAC surface; they are not a substitute for independent non-author replay of a sealed run.
