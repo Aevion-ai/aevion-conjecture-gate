@@ -1,0 +1,12 @@
+{
+  "body_bytes": 3157,
+  "body_file": "16ee52b41f179c08ba8957b1b8fcb83e79d5a9a6cdef0c29b93fa046ef2bb838.body",
+  "cache_key": "16ee52b41f179c08ba8957b1b8fcb83e79d5a9a6cdef0c29b93fa046ef2bb838",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:48Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "cd726e17447b3207f9fbf689358eb0c28eae77c4f24ae12b4ee389639b8ca711",
+  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2alpha/genome/taxon/Leptobrachium%20boringii/dataset_report"
+}

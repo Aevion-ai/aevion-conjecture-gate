@@ -1,0 +1,12 @@
+{
+  "body_bytes": 142916,
+  "body_file": "e3db827208d73d29c280744849b7d61bff8b30d37b330ef4a5effe90e9059d41.body",
+  "cache_key": "e3db827208d73d29c280744849b7d61bff8b30d37b330ef4a5effe90e9059d41",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:30Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "05f0f864082e35d0c1a1b64e41f13e927110e7f44219a50290477825e8cfb8e7",
+  "url": "https://rest.ensembl.org/sequence/region/ornithorhynchus_anatinus/15:25137910..25280703:1?content-type=application/json"
+}

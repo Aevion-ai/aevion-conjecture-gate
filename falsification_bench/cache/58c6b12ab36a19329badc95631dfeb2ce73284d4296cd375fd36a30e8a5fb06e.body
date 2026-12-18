@@ -1,0 +1,16 @@
+PDCD1 programmed cell death 1[Manis javanica]
+Gene ID: 118970805, updated on 5-Sep-2025
+
+
+Reference MJ_LKY Primary Assembly NC_133167.1  from: 151271 to: 154382
+mRNA  XM_037009765.1, 5 exons,  total annotated spliced exon length: 820
+protein  XP_036865660.1, 5 coding  exons,  annotated AA length: 272
+
+Exon table for  mRNA  XM_037009765.1 and protein XP_036865660.1
+Genomic Interval Exon		Genomic Interval Coding		Gene Interval Exon		Gene Interval Coding		Exon Length	Coding Length	Intron Length
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+151271-151307		151271-151307		1-37		1-37		37		37		737
+152045-152405		152045-152405		775-1135		775-1135		361		361		139
+152545-152697		152545-152697		1275-1427		1275-1427		153		153		1145
+153843-153877		153843-153877		2573-2607		2573-2607		35		35		271
+154149-154382		154149-154382		2879-3112		2879-3112		234		234

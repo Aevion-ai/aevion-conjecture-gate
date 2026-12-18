@@ -1,0 +1,12 @@
+{
+  "body_bytes": 5508,
+  "body_file": "eff18a453617d7cdd4bdefdd8b9257118f600b3529effdd0874c91e718991576.body",
+  "cache_key": "eff18a453617d7cdd4bdefdd8b9257118f600b3529effdd0874c91e718991576",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:43Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "0103a84b9813e4b0ba79387ae64e2b7987d472eb4dd776ef31e82706eedbc338",
+  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/PDCD1/taxon/Homo%20sapiens"
+}

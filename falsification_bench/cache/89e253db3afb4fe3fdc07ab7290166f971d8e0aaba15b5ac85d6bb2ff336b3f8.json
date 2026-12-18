@@ -1,0 +1,12 @@
+{
+  "body_bytes": 494,
+  "body_file": "89e253db3afb4fe3fdc07ab7290166f971d8e0aaba15b5ac85d6bb2ff336b3f8.body",
+  "cache_key": "89e253db3afb4fe3fdc07ab7290166f971d8e0aaba15b5ac85d6bb2ff336b3f8",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:16Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "fa5714c8412129cb1eeaf7786d0117a8e51883747c10f14995f660ff11fbbbb6",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueSqtl?gencodeId=ENSG00000185739.13&variantId=chr16_4206754_TC_T_b38&tissueSiteDetailId=Heart_Left_Ventricle&datasetId=gtex_v8"
+}

@@ -1,0 +1,12 @@
+{
+  "body_bytes": 3942,
+  "body_file": "7397602e2351d12954d4f0213c23aa643b0b2203a5ea21afab579e007a46fb13.body",
+  "cache_key": "7397602e2351d12954d4f0213c23aa643b0b2203a5ea21afab579e007a46fb13",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:45Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "24171c3a191011104d04b92e23d4622f211363e13c6574c3901002ce02f6dca8",
+  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2alpha/genome/accession/GCF_040802235.1/dataset_report"
+}

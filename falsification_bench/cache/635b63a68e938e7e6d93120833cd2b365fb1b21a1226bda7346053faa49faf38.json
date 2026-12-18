@@ -1,0 +1,12 @@
+{
+  "body_bytes": 2,
+  "body_file": "635b63a68e938e7e6d93120833cd2b365fb1b21a1226bda7346053faa49faf38.body",
+  "cache_key": "635b63a68e938e7e6d93120833cd2b365fb1b21a1226bda7346053faa49faf38",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:49Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/BRCA2/taxon/Leptobrachium%20boringii"
+}

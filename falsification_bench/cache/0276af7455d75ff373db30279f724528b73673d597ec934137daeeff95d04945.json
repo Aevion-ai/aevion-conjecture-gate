@@ -1,0 +1,12 @@
+{
+  "body_bytes": 1359,
+  "body_file": "0276af7455d75ff373db30279f724528b73673d597ec934137daeeff95d04945.body",
+  "cache_key": "0276af7455d75ff373db30279f724528b73673d597ec934137daeeff95d04945",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:43Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "838abde0afe03885cc5ce4f756731ad3a306fce68391e5552370bc7119507c7d",
+  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/PDCD1/taxon/Manis%20javanica"
+}

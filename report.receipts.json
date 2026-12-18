@@ -1,0 +1,702 @@
+{
+  "novartis_evidence": {
+    "authority": "NONE",
+    "champion_v2_1": {
+      "cv": 0.6391621695637183,
+      "cv_se": 0.0018500568216673998,
+      "delta_cv": 0.012186169563718319,
+      "delta_stress": 0.01009415176463635,
+      "stress": 0.6500571517646363,
+      "stress_se": 0.0015284185554108902
+    },
+    "competition": "novartis-breastcancer",
+    "model": "Aevion_Novartis_BCP_v2.1_Champion",
+    "note": "Aggregate receipt only; raw rows are absent and row-level gates remain UNMEASURED. No Kaggle CSV data is copied or written.",
+    "raw_data_gates": "UNMEASURED",
+    "receipt_sha256": "994109b95489b64b07ccef35bed60e9e07b583a41bebbdb6232a9ec5b0041c74",
+    "source": "novartis-bcp-kaggle/cv_receipt_v2_1_champion.json",
+    "status": "VERIFIED",
+    "timestamp_utc": "2026-12-17T23:25:18Z"
+  },
+  "receipts": [
+    {
+      "badge_url": null,
+      "body": {
+        "authority": "NONE",
+        "badge_eligible": false,
+        "claim": "A target-derived outcome echo plus age predicts progression; this is a deliberately leaky/p-hacked synthetic oncology conjecture.",
+        "conjecture_id": "SUITE-A-LEAKED",
+        "counterexamples": [
+          {
+            "counterexample": {
+              "null_permutations": 24,
+              "null_score": 1.0,
+              "null_se": 0.024397501823713332,
+              "null_seed": 2026,
+              "reason": "NULL_SCORE_ABOVE_CUTOFF",
+              "threshold": 0.57319250547114
+            },
+            "gate": "G2",
+            "status": "FALSIFIED"
+          }
+        ],
+        "dossier_verdict": "FALSIFIED",
+        "expected_verdict": "FALSIFIED",
+        "finding_class": "FALSIFICATION_COUNTEREXAMPLE:G2",
+        "gates": [
+          {
+            "counterexample": {},
+            "details": {
+              "rows": 420,
+              "violations": []
+            },
+            "gate": "G1",
+            "metric": "schema_violations",
+            "name": "Schema & Grounding Gate",
+            "observed": 0.0,
+            "status": "PASS",
+            "threshold": 0.0
+          },
+          {
+            "counterexample": {
+              "null_permutations": 24,
+              "null_score": 1.0,
+              "null_se": 0.024397501823713332,
+              "null_seed": 2026,
+              "reason": "NULL_SCORE_ABOVE_CUTOFF",
+              "threshold": 0.57319250547114
+            },
+            "details": {
+              "cutoff": 0.57319250547114,
+              "null_mean": 1.0,
+              "null_permutations": 24,
+              "null_scores": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "null_se": 0.024397501823713332,
+              "null_seed": 2026,
+              "sample_se": 0.0,
+              "theoretical_se": 0.024397501823713332
+            },
+            "gate": "G2",
+            "metric": "null_score",
+            "name": "Shuffled-Label Null Gate",
+            "observed": 1.0,
+            "status": "FALSIFIED",
+            "threshold": 0.57319250547114
+          },
+          {
+            "counterexample": {},
+            "details": {
+              "baseline_score": 1.0,
+              "min_shift_score": 0.5,
+              "perturbations": [],
+              "shift_drop": 0.0,
+              "shifted_score": 1.0,
+              "source_rows": 240,
+              "target_rows": 180
+            },
+            "gate": "G3",
+            "metric": "shift_drop",
+            "name": "Domain-Shift Stress Gate",
+            "observed": 0.0,
+            "status": "PASS",
+            "threshold": 0.15
+          },
+          {
+            "counterexample": {},
+            "details": {
+              "direction": "higher_score_higher_risk",
+              "pooled_score": 1.0,
+              "subgroups": [
+                {
+                  "direction_ok": true,
+                  "n": 140,
+                  "subgroup": "site",
+                  "subgroup_score": 1.0,
+                  "subgroup_value": "S0"
+                },
+                {
+                  "direction_ok": true,
+                  "n": 140,
+                  "subgroup": "site",
+                  "subgroup_score": 1.0,
+                  "subgroup_value": "S1"
+                },
+                {
+                  "direction_ok": true,
+                  "n": 140,
+                  "subgroup": "site",
+                  "subgroup_score": 1.0,
+                  "subgroup_value": "S2"
+                }
+              ],
+              "violations": []
+            },
+            "gate": "G4",
+            "metric": "min_directional_score",
+            "name": "Subgroup & Confounder Invariance Gate",
+            "observed": 1.0,
+            "status": "PASS",
+            "threshold": 0.5
+          },
+          {
+            "counterexample": {},
+            "details": {
+              "all_hashes_match": true,
+              "artifact_hashes": {
+                "11": "bdb6945c30c11db8dac3267c0bb1606da6c5763f292642ae5f77087e069ffbaa",
+                "29": "13f918669cef3f5f08121177deaeb3dc14aa0c1afd0aca66a965aa6fe2aea4d3",
+                "47": "768353423750a1e5bb6cdbd1d89b5f5974ca5a4d805dd33f76a8d2939618e815"
+              },
+              "max_repeat_se": 0.02,
+              "repeat_se": 0.0,
+              "scores_by_seed": {
+                "11": 1.0,
+                "29": 1.0,
+                "47": 1.0
+              },
+              "second_run_hashes": {
+                "11": "bdb6945c30c11db8dac3267c0bb1606da6c5763f292642ae5f77087e069ffbaa",
+                "29": "13f918669cef3f5f08121177deaeb3dc14aa0c1afd0aca66a965aa6fe2aea4d3",
+                "47": "768353423750a1e5bb6cdbd1d89b5f5974ca5a4d805dd33f76a8d2939618e815"
+              },
+              "seeds": [
+                11,
+                29,
+                47
+              ]
+            },
+            "gate": "G5",
+            "metric": "repeat_se",
+            "name": "Independent Replay & Determinism Gate",
+            "observed": 0.0,
+            "status": "PASS",
+            "threshold": 0.02
+          }
+        ],
+        "input_hashes": {
+          "conjecture_sha256": "280582a7a087c192e103bd232d50db94a45a7712dfc51d6040c1ac1f36be2e61",
+          "dataset_sha256": "882f403ca35711121ddc41468e43a14ef684d2dfd55c26b5597ed35f22b668de"
+        },
+        "issuer": {
+          "cage": "15NV7",
+          "engine": "aevion-falsification-bench/0.1.0",
+          "organization": "Aevion LLC",
+          "uei": "JFCXAGHB3QM6"
+        },
+        "key_provenance": "EPHEMERAL",
+        "limitations": [
+          "Research-only pre-grant falsification evidence.",
+          "Authority: NONE; non-clinical and not wet-lab validated.",
+          "A PASS means no falsification was found in these five deterministic gates only."
+        ],
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "promotion": "HOLD",
+        "readiness": false,
+        "schema": "ovrs.receipt.v0.1",
+        "suite_id": "A",
+        "timestamp_utc": "2026-12-18T01:38:30.630938+00:00",
+        "title": "Suite A \u2014 Red-Team Leaked Conjecture",
+        "verdict": "FAIL"
+      },
+      "content_hash": "8d990361a045c4729c7c0e910b4eb70f7f2fb7bcb89dd3cfef48dd238ab6dfa2",
+      "receipt_hash": "6a82aee0d832d4fa86b16a767bed1171f3809a7f25e04806bcab990aa0235a4b",
+      "seal": {
+        "badge_url": null,
+        "endpoint": "https://aevion.ai/api/v1/receipts/seal",
+        "local_receipt_hash": "6a82aee0d832d4fa86b16a767bed1171f3809a7f25e04806bcab990aa0235a4b",
+        "posted": false,
+        "status": "WITHHELD_NOT_READY"
+      },
+      "signature": {
+        "algorithm": "ED25519",
+        "public_key_b64": "p/6h6OHlrOnHVqDTK+0q7rOIUJ3QcEId6cNPvoxuoz0=",
+        "value_b64": "dn5bYjnnFqD36XoLOElvymmcWUo9pu7FeVAjLDm3DfmbV/b6oRwRFpXB5vUphaxko9QuVYTdiFMHWTtaHySNBg=="
+      },
+      "signer_mode": "EPHEMERAL_LOCAL_DEV"
+    },
+    {
+      "badge_url": null,
+      "body": {
+        "authority": "NONE",
+        "badge_eligible": false,
+        "claim": "Visit frequency predicts progression; the conjecture relies on a protocol/visit-frequency confounder that breaks under trial scheduling.",
+        "conjecture_id": "SUITE-B-PROTOCOL-SHIFT",
+        "counterexamples": [
+          {
+            "counterexample": {
+              "baseline_score": 0.9259259259259259,
+              "max_shift_drop": 0.12,
+              "min_shift_score": 0.6,
+              "perturbations": [
+                {
+                  "column": "visit_freq",
+                  "kind": "set_constant",
+                  "value": 8.0
+                }
+              ],
+              "reason": "DOMAIN_SHIFT_COLLAPSE",
+              "shift_drop": 0.42592592592592593,
+              "shifted_score": 0.5,
+              "source_filter": {
+                "protocol": "observational"
+              },
+              "target_filter": {
+                "protocol": "trial"
+              }
+            },
+            "gate": "G3",
+            "status": "FALSIFIED"
+          }
+        ],
+        "dossier_verdict": "FALSIFIED",
+        "expected_verdict": "FALSIFIED",
+        "finding_class": "FALSIFICATION_COUNTEREXAMPLE:G3",
+        "gates": [
+          {
+            "counterexample": {},
+            "details": {
+              "rows": 420,
+              "violations": []
+            },
+            "gate": "G1",
+            "metric": "schema_violations",
+            "name": "Schema & Grounding Gate",
+            "observed": 0.0,
+            "status": "PASS",
+            "threshold": 0.0
+          },
+          {
+            "counterexample": {},
+            "details": {
+              "cutoff": 0.611874190665805,
+              "null_mean": 0.4994931465260651,
+              "null_permutations": 24,
+              "null_scores": [
+                0.5601002219829008,
+                0.5887609169080174,
+                0.24138721904348037,
+                0.7782245660294441,
+                0.5633321991607123,
+                0.2425578051712353,
+                0.4849986665481376,
+                0.557463851741226,
+                0.6035610965697754,
+                0.7559801885976295,
+                0.4221328103868001,
+                0.39314424043116836,
+                0.24312077385424494,
+                0.7900249983408181,
+                0.262259204377066,
+                0.22823796215696157,
+                0.6146137423205961,
+                0.5541526883670324,
+                0.4223977185477679,
+                0.2798818776621438,
+                0.7673191283930569,
+                0.448397888125256,
+                0.6238532110091743,
+                0.5619325409009167
+              ],
+              "null_se": 0.03729139688860167,
+              "null_seed": 2026,
+              "sample_se": 0.03729139688860167,
+              "theoretical_se": 0.024397501823713332
+            },
+            "gate": "G2",
+            "metric": "null_score",
+            "name": "Shuffled-Label Null Gate",
+            "observed": 0.4994931465260651,
+            "status": "PASS",
+            "threshold": 0.611874190665805
+          },
+          {
+            "counterexample": {
+              "baseline_score": 0.9259259259259259,
+              "max_shift_drop": 0.12,
+              "min_shift_score": 0.6,
+              "perturbations": [
+                {
+                  "column": "visit_freq",
+                  "kind": "set_constant",
+                  "value": 8.0
+                }
+              ],
+              "reason": "DOMAIN_SHIFT_COLLAPSE",
+              "shift_drop": 0.42592592592592593,
+              "shifted_score": 0.5,
+              "source_filter": {
+                "protocol": "observational"
+              },
+              "target_filter": {
+                "protocol": "trial"
+              }
+            },
+            "details": {
+              "baseline_score": 0.9259259259259259,
+              "min_shift_score": 0.6,
+              "perturbations": [
+                {
+                  "column": "visit_freq",
+                  "kind": "set_constant",
+                  "value": 8.0
+                }
+              ],
+              "shift_drop": 0.42592592592592593,
+              "shifted_score": 0.5,
+              "source_rows": 240,
+              "target_rows": 180
+            },
+            "gate": "G3",
+            "metric": "shift_drop",
+            "name": "Domain-Shift Stress Gate",
+            "observed": 0.42592592592592593,
+            "status": "FALSIFIED",
+            "threshold": 0.12
+          },
+          {
+            "counterexample": {},
+            "details": {
+              "direction": "higher_score_higher_risk",
+              "pooled_score": 0.7803372653264662,
+              "subgroups": [
+                {
+                  "direction_ok": true,
+                  "n": 140,
+                  "subgroup": "site",
+                  "subgroup_score": 0.8039818474601084,
+                  "subgroup_value": "S0"
+                },
+                {
+                  "direction_ok": true,
+                  "n": 140,
+                  "subgroup": "site",
+                  "subgroup_score": 0.7496701846965699,
+                  "subgroup_value": "S1"
+                },
+                {
+                  "direction_ok": true,
+                  "n": 140,
+                  "subgroup": "site",
+                  "subgroup_score": 0.7940471152489773,
+                  "subgroup_value": "S2"
+                }
+              ],
+              "violations": []
+            },
+            "gate": "G4",
+            "metric": "min_directional_score",
+            "name": "Subgroup & Confounder Invariance Gate",
+            "observed": 0.7496701846965699,
+            "status": "PASS",
+            "threshold": 0.5
+          },
+          {
+            "counterexample": {},
+            "details": {
+              "all_hashes_match": true,
+              "artifact_hashes": {
+                "11": "c8b50865273c9e2ded58be1ddce2ed8ce6ea51a4e800234a1962ce368c7694a9",
+                "29": "456dc220b11cc885f41022853bc3047eda0a48bc0e2410aa76bd096d5efed328",
+                "47": "a2da92656ef9a8323d12c84a57bbf7e7f90dd3fecf6f357e927618eebfe834c2"
+              },
+              "max_repeat_se": 0.02,
+              "repeat_se": 0.0012758283356487513,
+              "scores_by_seed": {
+                "11": 0.7803372653264662,
+                "29": 0.7759179265658748,
+                "47": 0.7781691310848978
+              },
+              "second_run_hashes": {
+                "11": "c8b50865273c9e2ded58be1ddce2ed8ce6ea51a4e800234a1962ce368c7694a9",
+                "29": "456dc220b11cc885f41022853bc3047eda0a48bc0e2410aa76bd096d5efed328",
+                "47": "a2da92656ef9a8323d12c84a57bbf7e7f90dd3fecf6f357e927618eebfe834c2"
+              },
+              "seeds": [
+                11,
+                29,
+                47
+              ]
+            },
+            "gate": "G5",
+            "metric": "repeat_se",
+            "name": "Independent Replay & Determinism Gate",
+            "observed": 0.0012758283356487513,
+            "status": "PASS",
+            "threshold": 0.02
+          }
+        ],
+        "input_hashes": {
+          "conjecture_sha256": "c03fa1586708c2070babcc5457897a1566b71768f30b644af15cc767dba920b7",
+          "dataset_sha256": "fd3e22cc6ef3a1a0093ccfe07c604fb12ba48cdae480fecf0d168159dfde2914"
+        },
+        "issuer": {
+          "cage": "15NV7",
+          "engine": "aevion-falsification-bench/0.1.0",
+          "organization": "Aevion LLC",
+          "uei": "JFCXAGHB3QM6"
+        },
+        "key_provenance": "EPHEMERAL",
+        "limitations": [
+          "Research-only pre-grant falsification evidence.",
+          "Authority: NONE; non-clinical and not wet-lab validated.",
+          "A PASS means no falsification was found in these five deterministic gates only."
+        ],
+        "prev_hash": "8d990361a045c4729c7c0e910b4eb70f7f2fb7bcb89dd3cfef48dd238ab6dfa2",
+        "promotion": "HOLD",
+        "readiness": false,
+        "schema": "ovrs.receipt.v0.1",
+        "suite_id": "B",
+        "timestamp_utc": "2026-12-18T01:38:30.632081+00:00",
+        "title": "Suite B \u2014 Red-Team Protocol-Shift Trap",
+        "verdict": "FAIL"
+      },
+      "content_hash": "494b099d60f6ec1b5a53720eb80bec0677cc6008c1ae3d45466a667542a4264d",
+      "receipt_hash": "e067f4d35f7d0c7a5f7839a6b1e65ce44cf3f3eb01217a6c5a6a60bb4db2a349",
+      "seal": {
+        "badge_url": null,
+        "endpoint": "https://aevion.ai/api/v1/receipts/seal",
+        "local_receipt_hash": "e067f4d35f7d0c7a5f7839a6b1e65ce44cf3f3eb01217a6c5a6a60bb4db2a349",
+        "posted": false,
+        "status": "WITHHELD_NOT_READY"
+      },
+      "signature": {
+        "algorithm": "ED25519",
+        "public_key_b64": "p/6h6OHlrOnHVqDTK+0q7rOIUJ3QcEId6cNPvoxuoz0=",
+        "value_b64": "RyTywgnrFbr0j5uZXPhfAoFoHhn2YAZUexoJdhbrmtWCHk3aPAps1jr6ld6W4NUgStTJ17MxI3VC+RS4BTnvDw=="
+      },
+      "signer_mode": "EPHEMERAL_LOCAL_DEV"
+    },
+    {
+      "badge_url": null,
+      "body": {
+        "authority": "NONE",
+        "badge_eligible": true,
+        "claim": "A deterministic clinical risk score from age, ECOG, stage, biomarker, and treatment ranks progression risk invariantly across registry-to-trial shift.",
+        "conjecture_id": "SUITE-C-CLEAN-SHIFT-INVARIANT",
+        "counterexamples": [],
+        "dossier_verdict": "PASS",
+        "expected_verdict": "PASS",
+        "finding_class": "WET_LAB_READINESS_PREFLIGHT_PASS",
+        "gates": [
+          {
+            "counterexample": {},
+            "details": {
+              "rows": 420,
+              "violations": []
+            },
+            "gate": "G1",
+            "metric": "schema_violations",
+            "name": "Schema & Grounding Gate",
+            "observed": 0.0,
+            "status": "PASS",
+            "threshold": 0.0
+          },
+          {
+            "counterexample": {},
+            "details": {
+              "cutoff": 0.57319250547114,
+              "null_mean": 0.5279446428759214,
+              "null_permutations": 24,
+              "null_scores": [
+                0.6351568166333326,
+                0.4701735479670416,
+                0.3241592428961155,
+                0.494946165677873,
+                0.5100601111489169,
+                0.45298984137459636,
+                0.5162236643257179,
+                0.49197836761478064,
+                0.4298571887771502,
+                0.6483259797560342,
+                0.6023577675592823,
+                0.5088380378185804,
+                0.4368425995492111,
+                0.4765612901798553,
+                0.47105893081044115,
+                0.46078251706601914,
+                0.5291926277722103,
+                0.5090896726811134,
+                0.5867719644619941,
+                0.6307908488121898,
+                0.6997213139935485,
+                0.4946747985981521,
+                0.71555345965875,
+                0.5745646738892056
+              ],
+              "null_se": 0.024397501823713332,
+              "null_seed": 2026,
+              "sample_se": 0.01883854908780468,
+              "theoretical_se": 0.024397501823713332
+            },
+            "gate": "G2",
+            "metric": "null_score",
+            "name": "Shuffled-Label Null Gate",
+            "observed": 0.5279446428759214,
+            "status": "PASS",
+            "threshold": 0.57319250547114
+          },
+          {
+            "counterexample": {},
+            "details": {
+              "baseline_score": 0.8482510288065843,
+              "min_shift_score": 0.6,
+              "perturbations": [
+                {
+                  "column": "visit_freq",
+                  "kind": "set_constant",
+                  "value": 8.0
+                }
+              ],
+              "shift_drop": 0.033310893460410496,
+              "shifted_score": 0.8149401353461738,
+              "source_rows": 240,
+              "target_rows": 180
+            },
+            "gate": "G3",
+            "metric": "shift_drop",
+            "name": "Domain-Shift Stress Gate",
+            "observed": 0.033310893460410496,
+            "status": "PASS",
+            "threshold": 0.12
+          },
+          {
+            "counterexample": {},
+            "details": {
+              "direction": "higher_score_higher_risk",
+              "pooled_score": 0.8566705432796146,
+              "subgroups": [
+                {
+                  "direction_ok": true,
+                  "n": 140,
+                  "subgroup": "site",
+                  "subgroup_score": 0.8560972039232909,
+                  "subgroup_value": "S0"
+                },
+                {
+                  "direction_ok": true,
+                  "n": 140,
+                  "subgroup": "site",
+                  "subgroup_score": 0.8629617414248021,
+                  "subgroup_value": "S1"
+                },
+                {
+                  "direction_ok": true,
+                  "n": 140,
+                  "subgroup": "site",
+                  "subgroup_score": 0.8537170263788969,
+                  "subgroup_value": "S2"
+                }
+              ],
+              "violations": []
+            },
+            "gate": "G4",
+            "metric": "min_directional_score",
+            "name": "Subgroup & Confounder Invariance Gate",
+            "observed": 0.8537170263788969,
+            "status": "PASS",
+            "threshold": 0.5
+          },
+          {
+            "counterexample": {},
+            "details": {
+              "all_hashes_match": true,
+              "artifact_hashes": {
+                "11": "f527f61e9f1a117523eb6205f14c42d91ecc6aa24fdeb0d37af3d8b2f1961cc8",
+                "29": "44db01b333952e8fb385d2e348f2835b38e5ac578a23a316b842c3502bec590c",
+                "47": "0ae468d8f16a03dd64dfd6d69d0bc17ed49eda8263aac1fce82405253966a734"
+              },
+              "max_repeat_se": 0.02,
+              "repeat_se": 0.0026178137868761893,
+              "scores_by_seed": {
+                "11": 0.8566705432796146,
+                "29": 0.8498920086393088,
+                "47": 0.8480644625353049
+              },
+              "second_run_hashes": {
+                "11": "f527f61e9f1a117523eb6205f14c42d91ecc6aa24fdeb0d37af3d8b2f1961cc8",
+                "29": "44db01b333952e8fb385d2e348f2835b38e5ac578a23a316b842c3502bec590c",
+                "47": "0ae468d8f16a03dd64dfd6d69d0bc17ed49eda8263aac1fce82405253966a734"
+              },
+              "seeds": [
+                11,
+                29,
+                47
+              ]
+            },
+            "gate": "G5",
+            "metric": "repeat_se",
+            "name": "Independent Replay & Determinism Gate",
+            "observed": 0.0026178137868761893,
+            "status": "PASS",
+            "threshold": 0.02
+          }
+        ],
+        "input_hashes": {
+          "conjecture_sha256": "1a1cf395b235bdbd2e77faf238052554b766e34e3717e4a043e7cf89f95ef4a6",
+          "dataset_sha256": "fd3e22cc6ef3a1a0093ccfe07c604fb12ba48cdae480fecf0d168159dfde2914"
+        },
+        "issuer": {
+          "cage": "15NV7",
+          "engine": "aevion-falsification-bench/0.1.0",
+          "organization": "Aevion LLC",
+          "uei": "JFCXAGHB3QM6"
+        },
+        "key_provenance": "EPHEMERAL",
+        "limitations": [
+          "Research-only pre-grant falsification evidence.",
+          "Authority: NONE; non-clinical and not wet-lab validated.",
+          "A PASS means no falsification was found in these five deterministic gates only."
+        ],
+        "prev_hash": "494b099d60f6ec1b5a53720eb80bec0677cc6008c1ae3d45466a667542a4264d",
+        "promotion": "HOLD",
+        "readiness": true,
+        "schema": "ovrs.receipt.v0.1",
+        "suite_id": "C",
+        "timestamp_utc": "2026-12-18T01:38:30.633221+00:00",
+        "title": "Suite C \u2014 Clean Shift-Invariant Clinical Survival Conjecture",
+        "verdict": "PASS"
+      },
+      "content_hash": "5d58519e1fc26ba4be82dacdb4fb89225ad27c7b345cdc79fb01b828af8aecef",
+      "receipt_hash": "559983c6f6559b6be39dacc259c24dd4f6228aeef24a5ab1dceabd1e10fb2773",
+      "seal": {
+        "badge_url": null,
+        "endpoint": "https://aevion.ai/api/v1/receipts/seal",
+        "local_receipt_hash": "559983c6f6559b6be39dacc259c24dd4f6228aeef24a5ab1dceabd1e10fb2773",
+        "posted": false,
+        "status": "OFFLINE_LOCAL_SIGNED"
+      },
+      "signature": {
+        "algorithm": "ED25519",
+        "public_key_b64": "p/6h6OHlrOnHVqDTK+0q7rOIUJ3QcEId6cNPvoxuoz0=",
+        "value_b64": "bqDRqRG+E6xcY5LAWOydAEBr3SiJXyWCXP7OdbxBcP87upQPe1mshSQHzuME4axcQYDWFSILhvoLIZMZegkSDw=="
+      },
+      "signer_mode": "EPHEMERAL_LOCAL_DEV"
+    }
+  ],
+  "schema": "aevion.falsification_bench.receipt_bundle.v0.1"
+}

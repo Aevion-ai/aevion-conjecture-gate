@@ -1,0 +1,12 @@
+{
+  "body_bytes": 435,
+  "body_file": "96fd172c894bf3b13f71d873f5be61139af8d9a0c5683849266a301bd9b38c5d.body",
+  "cache_key": "96fd172c894bf3b13f71d873f5be61139af8d9a0c5683849266a301bd9b38c5d",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:29Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "042317a0a539a8e7c38276fbc3089439824aae73dd9f860c7d97893c2401f640",
+  "url": "https://rest.ensembl.org/lookup/symbol/ornithorhynchus_anatinus/dhrsx?content-type=application/json"
+}

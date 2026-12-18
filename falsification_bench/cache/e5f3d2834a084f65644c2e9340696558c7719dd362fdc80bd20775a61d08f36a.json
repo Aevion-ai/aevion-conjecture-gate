@@ -1,0 +1,12 @@
+{
+  "body_bytes": 1347,
+  "body_file": "e5f3d2834a084f65644c2e9340696558c7719dd362fdc80bd20775a61d08f36a.body",
+  "cache_key": "e5f3d2834a084f65644c2e9340696558c7719dd362fdc80bd20775a61d08f36a",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:47Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "b21d1baaf593e181b11c7820d5b1cf4e22a041242f34c04d3b86d7798e91399a",
+  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/RPL27/taxon/Spea%20bombifrons"
+}

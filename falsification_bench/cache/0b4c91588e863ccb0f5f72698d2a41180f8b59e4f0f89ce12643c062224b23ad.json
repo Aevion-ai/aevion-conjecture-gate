@@ -1,0 +1,12 @@
+{
+  "body_bytes": 2,
+  "body_file": "0b4c91588e863ccb0f5f72698d2a41180f8b59e4f0f89ce12643c062224b23ad.body",
+  "cache_key": "0b4c91588e863ccb0f5f72698d2a41180f8b59e4f0f89ce12643c062224b23ad",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:44Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/PDCD1/taxon/Jaculus%20jaculus"
+}

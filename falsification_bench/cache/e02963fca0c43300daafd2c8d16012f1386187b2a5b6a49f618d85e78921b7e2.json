@@ -1,0 +1,12 @@
+{
+  "body_bytes": 257503,
+  "body_file": "e02963fca0c43300daafd2c8d16012f1386187b2a5b6a49f618d85e78921b7e2.body",
+  "cache_key": "e02963fca0c43300daafd2c8d16012f1386187b2a5b6a49f618d85e78921b7e2",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:37Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "3aa8351729eebb4781614843d92694b45ae1465e8872d8f85182bedd492ca61c",
+  "url": "https://rest.ensembl.org/sequence/region/anolis_carolinensis/3:113526371..113783751:1?content-type=application/json"
+}

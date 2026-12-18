@@ -1,0 +1,12 @@
+{
+  "body_bytes": 329,
+  "body_file": "7385e5de16cf683ecbfb384d9aeda0af46174fd772e7f8b7da4a9e5e28dacf71.body",
+  "cache_key": "7385e5de16cf683ecbfb384d9aeda0af46174fd772e7f8b7da4a9e5e28dacf71",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:15Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "21028643fbb96e0e1740ad461a41e7b7f4a080d714d28a847b3eea135d33b9c4",
+  "url": "https://gtexportal.org/api/v2/dataset/variant?snpId=rs58255304&datasetId=gtex_v8"
+}

@@ -1,0 +1,12 @@
+{
+  "body_bytes": 32999,
+  "body_file": "9ec8365e146dbb61a8a83cbee2bd03730d3bde451585bf776e73448b5cd01ad6.body",
+  "cache_key": "9ec8365e146dbb61a8a83cbee2bd03730d3bde451585bf776e73448b5cd01ad6",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:17Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "01843aa5aaa77eaca7231dcfb78aac7fb5a7a13538b8968a1495f2e70b83acea",
+  "url": "https://rest.ensembl.org/lookup/id/ENSG00000289007?expand=1;content-type=application/json"
+}

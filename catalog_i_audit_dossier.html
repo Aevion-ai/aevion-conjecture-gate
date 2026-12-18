@@ -1,0 +1,4193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aevion Falsification Bench — Catalog I Live Audit</title>
+<style>
+:root { color-scheme: light; --ink:#111827; --muted:#4b5563; --line:#d1d5db; --bg:#f8fafc;
+  --pass:#166534; --pass-bg:#dcfce7; --hold:#92400e; --hold-bg:#fef3c7; --fail:#991b1b; --fail-bg:#fee2e2; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  color:var(--ink); background:var(--bg); line-height:1.45; }
+main { max-width:1400px; margin:0 auto; padding:28px 20px 60px; }
+h1 { margin:0 0 6px; font-size:1.7rem; }
+h2 { margin:0 0 8px; font-size:1.15rem; }
+h3 { margin:18px 0 8px; font-size:1rem; }
+.sub { color:var(--muted); margin:0 0 18px; }
+.eyebrow { font-size:.78rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+.card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:18px; margin:18px 0; }
+.head { display:flex; justify-content:space-between; gap:18px; align-items:flex-start; }
+.claim { color:var(--muted); margin:0; }
+.verdict { font-weight:700; padding:8px 14px; border-radius:8px; white-space:nowrap; }
+.verdict.pass, .pass { color:var(--pass); }
+.verdict.pass { background:var(--pass-bg); }
+.verdict.hold { color:var(--hold); background:var(--hold-bg); }
+.verdict.fail { color:var(--fail); background:var(--fail-bg); }
+td.pass { background:var(--pass-bg); }
+td.hold { background:var(--hold-bg); }
+td.fail { background:var(--fail-bg); }
+.withheld { font-size:.88rem; color:var(--muted); }
+.meta { display:grid; grid-template-columns:max-content 1fr; gap:4px 14px; font-size:.9rem; }
+.meta dt { color:var(--muted); }
+.meta dd { margin:0; overflow-wrap:anywhere; }
+code, pre { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:.8rem; }
+pre { margin:0; white-space:pre-wrap; overflow-wrap:anywhere; max-height:360px; overflow:auto; }
+table { width:100%; border-collapse:collapse; font-size:.84rem; margin:8px 0; }
+th, td { border:1px solid var(--line); padding:7px 8px; vertical-align:top; text-align:left; }
+th { background:#eef2f7; }
+.notice { border-left:4px solid #1d4ed8; background:#eff6ff; padding:12px 14px; border-radius:4px; }
+details { margin-top:12px; }
+summary { cursor:pointer; color:#1d4ed8; }
+</style>
+</head>
+<body><main>
+<h1>Aevion Falsification Bench — Catalog I Live Audit</h1>
+<p class="sub">Generated 2026-12-18T01:38:33Z · 4 Claude Conjectures Catalog I claims ·
+Ed25519 receipts (ED25519, key provenance EPHEMERAL) ·
+API cache records: 39</p>
+<div class="notice"><strong>Authority: NONE · Promotion: HOLD · Research-only / non-clinical.</strong>
+A PASS means no falsification was found by the five deterministic gates on the cached public evidence only.
+Unavailable endpoints, rate limits, or missing raw-read evidence are recorded as UNMEASURED / SOURCE_UNAVAILABLE.
+No Kaggle CSVs were read, copied, or committed by this audit.</div>
+
+<section class="card">
+<h2>Audit summary</h2>
+<table><thead><tr><th>Conjecture</th><th>Verdict</th><th>Gate statuses</th><th>Receipt SHA-256</th></tr></thead>
+<tbody><tr><td>CAT1-CH8-18</td><td class="hold">HOLD</td><td>G1=PASS G2=PASS G3=UNMEASURED G4=PASS G5=PASS</td><td><code>2d64245de5986bc685924d27f1902b32892ee5e927135d530fec6eaeebfa4699</code></td></tr><tr><td>CAT1-CH8-04</td><td class="pass">PASS</td><td>G1=PASS G2=PASS G3=PASS G4=PASS G5=PASS</td><td><code>b29bca9723c35d2bf6459b88d7a63f8945a1b2b8a071f6819cf7e02219c703e4</code></td></tr><tr><td>CAT1-CH8-14</td><td class="hold">HOLD</td><td>G1=PASS G2=PASS G3=UNMEASURED G4=UNMEASURED G5=PASS</td><td><code>1c2fb9b75a78f3509876ae9df06a712dc5ce48d94ed66860cc4ddbdb7b06cede</code></td></tr><tr><td>CAT1-CH8-11</td><td class="hold">HOLD</td><td>G1=UNMEASURED G2=UNMEASURED G3=UNMEASURED G4=UNMEASURED G5=PASS</td><td><code>7b96bbb73c5259ddade1b8f44840ef74ba7bacc9cf54a01229ef9995187c68cc</code></td></tr></tbody></table>
+<p>All receipts verified: <strong>True</strong>. Signing public key:
+<code>zR/HKUfVxBZrlgtBUudU8/9LASBTFG4xzwFPj1Ne3rI=</code>.</p>
+</section>
+
+
+<section class="card">
+  <div class="head">
+    <div>
+      <div class="eyebrow">Catalog I, Chapter VIII-XVIII · CAT1-CH8-18</div>
+      <h2>A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin</h2>
+      <p class="claim">About a quarter of people in the gnomAD database carry two frameshifted alleles, which yield less mRNA for the long form of this calcium-binding protein.</p>
+    </div>
+    <div class="verdict hold">HOLD</div>
+  </div>
+  <p><span class="withheld">Badge withheld — verdict HOLD</span></p>
+  <dl class="meta">
+    <dt>Receipt hash</dt><dd><code>2d64245de5986bc685924d27f1902b32892ee5e927135d530fec6eaeebfa4699</code></dd>
+    <dt>Content hash</dt><dd><code>d4d19e079c63a08de22556524fe7e3bb1def1bc9c709ddddbcd378475d03daef</code></dd>
+    <dt>Authority / promotion</dt><dd>NONE / HOLD · research-only, non-clinical</dd>
+    <dt>Signer mode</dt><dd>EPHEMERAL_LOCAL_DEV</dd>
+    <dt>Verdict scope</dt><dd>not explicitly scoped</dd>
+    <dt>Seal status</dt><dd>WITHHELD_NOT_READY</dd>
+    <dt>Evidence digest</dt><dd><code>9ca8f1bf769df341500ee7d1ad33586b2673753027aec8b6f0e04c896622d723</code></dd>
+    <dt>Receipt verification</dt><dd>True</dd>
+  </dl>
+  <h3>Gate-by-gate verdict</h3>
+  <table>
+    <thead><tr><th>Gate</th><th>Name</th><th>Status</th><th>Metric</th><th>Observed</th><th>Threshold</th><th>Counterexample / evidence</th></tr></thead>
+    <tbody><tr><td>G1</td><td>Schema &amp; Grounding Gate</td><td class="pass">PASS</td><td>grounding_fields_present</td><td>1</td><td>1</td><td><pre>{}</pre></td></tr><tr><td>G2</td><td>Shuffled-Label Null Gate</td><td class="pass">PASS</td><td>permuted_genotype_null_correlation_max</td><td>0.116046</td><td>0.56988</td><td><pre>{}</pre></td></tr><tr><td>G3</td><td>Domain-Shift Stress Gate</td><td class="hold">UNMEASURED</td><td>long_form_isoform_direction</td><td>—</td><td>—</td><td><pre>{
+  &quot;note&quot;: &quot;sQTL association does not establish reduced long-form mRNA or shortened protein&quot;,
+  &quot;reason&quot;: &quot;NO_DIRECTIONAL_ISOFORM_RAW_READ_EVIDENCE&quot;,
+  &quot;sqtl_heart_nes&quot;: 0.636245,
+  &quot;sqtl_heart_p&quot;: 4.79939e-34,
+  &quot;sqtl_muscle_nes&quot;: 1.26858,
+  &quot;sqtl_muscle_p&quot;: 9.264249999999999e-186,
+  &quot;status&quot;: &quot;SOURCE_UNAVAILABLE&quot;
+}</pre></td></tr><tr><td>G4</td><td>Subgroup &amp; Confounder Invariance Gate</td><td class="pass">PASS</td><td>min_ancestry_alt_af</td><td>0.275461</td><td>0.01</td><td><pre>{}</pre></td></tr><tr><td>G5</td><td>Independent Replay &amp; Determinism Gate</td><td class="pass">PASS</td><td>replay_digest_match</td><td>1</td><td>1</td><td><pre>{}</pre></td></tr></tbody>
+  </table>
+  <details><summary>Parsed evidence summary</summary><pre>{
+  &quot;limitations&quot;: [
+    &quot;gnomAD v4 genome and exome cohorts are separate public summary panels; the weighted homozygote fraction is descriptive, not an individual-level genotype count.&quot;,
+    &quot;GTEx sQTL summary is an association signal; isoform direction/protein shortening is not verified without raw-read/protein evidence.&quot;
+  ],
+  &quot;population_rows&quot;: [
+    {
+      &quot;ac&quot;: 1249,
+      &quot;alt_af&quot;: 0.5044426494345718,
+      &quot;alt_hom_fraction&quot;: 0.2988691437802908,
+      &quot;an&quot;: 2476,
+      &quot;homozygote_count&quot;: 370,
+      &quot;id&quot;: &quot;1kg:XX&quot;,
+      &quot;panel&quot;: &quot;genome&quot;
+    },
+    {
+      &quot;ac&quot;: 1222,
+      &quot;alt_af&quot;: 0.49036918138041735,
+      &quot;alt_hom_fraction&quot;: 0.28651685393258425,
+      &quot;an&quot;: 2492,
+      &quot;homozygote_count&quot;: 357,
+      &quot;id&quot;: &quot;1kg:XY&quot;,
+      &quot;panel&quot;: &quot;genome&quot;
+    },
+    {
+      &quot;ac&quot;: 31304,
+      &quot;alt_af&quot;: 0.7551502870651807,
+      &quot;alt_hom_fraction&quot;: 0.5721522651613837,
+      &quot;an&quot;: 41454,
+      &quot;homozygote_count&quot;: 11859,
+      &quot;id&quot;: &quot;afr&quot;,
+      &quot;panel&quot;: &quot;genome&quot;
+    },
+    {
+      &quot;ac&quot;: 6891,
+      &quot;alt_af&quot;: 0.45092265410286614,
+      &quot;alt_hom_fraction&quot;: 0.2058631069231776,
+      &quot;an&quot;: 15282,
+      &quot;homozygote_count&quot;: 1573,
+      &quot;id&quot;: &quot;amr&quot;,
+      &quot;panel&quot;: &quot;genome&quot;
+    },
+    {
+      &quot;ac&quot;: 1576,
+      &quot;alt_af&quot;: 0.454178674351585,
+      &quot;alt_hom_fraction&quot;: 0.20922190201729107,
+      &quot;an&quot;: 3470,
+      &quot;homozygote_count&quot;: 363,
+      &quot;id&quot;: &quot;asj&quot;,
+      &quot;panel&quot;: &quot;genome&quot;
+    },
+    {
+      &quot;ac&quot;: 1439,
+      &quot;alt_af&quot;: 0.278767919411081,
+      &quot;alt_hom_fraction&quot;: 0.08020147229755908,
+      &quot;an&quot;: 5162,
+      &quot;homozygote_count&quot;: 207,
+      &quot;id&quot;: &quot;eas&quot;,
+      &quot;panel&quot;: &quot;genome&quot;
+    },
+    {
+      &quot;ac&quot;: 4788,
+      &quot;alt_af&quot;: 0.4538388625592417,
+      &quot;alt_hom_fraction&quot;: 0.2037914691943128,
+      &quot;an&quot;: 10550,
+      &quot;homozygote_count&quot;: 1075,
+      &quot;id&quot;: &quot;fin&quot;,
+      &quot;panel&quot;: &quot;genome&quot;
+    },
+    {
+      &quot;ac&quot;: 494,
+      &quot;alt_af&quot;: 0.44107142857142856,
+      &quot;alt_hom_fraction&quot;: 0.25535714285714284,
+      &quot;an&quot;: 1120,
+      &quot;homozygote_count&quot;: 143,
+      &quot;id&quot;: &quot;hgdp:XY&quot;,
+      &quot;panel&quot;: &quot;genome&quot;
+    },
+    {
+      &quot;ac&quot;: 33046,
+      &quot;alt_af&quot;: 0.48658597638189477,
+      &quot;alt_hom_fraction&quot;: 0.23788909503195219,
+      &quot;an&quot;: 67914,
+      &quot;homozygote_count&quot;: 8078,
+      &quot;id&quot;: &quot;nfe&quot;,
+      &quot;panel&quot;: &quot;genome&quot;
+    },
+    {
+      &quot;ac&quot;: 1831,
+      &quot;alt_af&quot;: 0.37987551867219915,
+      &quot;alt_hom_fraction&quot;: 0.15394190871369295,
+      &quot;an&quot;: 4820,
+      &quot;homozygote_count&quot;: 371,
+      &quot;id&quot;: &quot;sas&quot;,
+      &quot;panel&quot;: &quot;genome&quot;
+    },
+    {
+      &quot;ac&quot;: 6402,
+      &quot;alt_af&quot;: 0.7420027816411683,
+      &quot;alt_hom_fraction&quot;: 0.5523875753361149,
+      &quot;an&quot;: 8628,
+      &quot;homozygote_count&quot;: 2383,
+      &quot;id&quot;: &quot;afr&quot;,
+      &quot;panel&quot;: &quot;exome&quot;
+    },
+    {
+      &quot;ac&quot;: 10196,
+      &quot;alt_af&quot;: 0.3737536656891496,
+      &quot;alt_hom_fraction&quot;: 0.14787390029325514,
+      &quot;an&quot;: 27280,
+      &quot;homozygote_count&quot;: 2017,
+      &quot;id&quot;: &quot;amr&quot;,
+      &quot;panel&quot;: &quot;exome&quot;
+    },
+    {
+      &quot;ac&quot;: 5087,
+      &quot;alt_af&quot;: 0.47154245457916205,
+      &quot;alt_hom_fraction&quot;: 0.22246941045606228,
+      &quot;an&quot;: 10788,
+      &quot;homozygote_count&quot;: 1200,
+      &quot;id&quot;: &quot;asj&quot;,
+      &quot;panel&quot;: &quot;exome&quot;
+    },
+    {
+      &quot;ac&quot;: 2537,
+      &quot;alt_af&quot;: 0.2754614549402823,
+      &quot;alt_hom_fraction&quot;: 0.07709011943539631,
+      &quot;an&quot;: 9210,
+      &quot;homozygote_count&quot;: 355,
+      &quot;id&quot;: &quot;eas&quot;,
+      &quot;panel&quot;: &quot;exome&quot;
+    },
+    {
+      &quot;ac&quot;: 5907,
+      &quot;alt_af&quot;: 0.4582622187742436,
+      &quot;alt_hom_fraction&quot;: 0.21163692785104732,
+      &quot;an&quot;: 12890,
+      &quot;homozygote_count&quot;: 1364,
+      &quot;id&quot;: &quot;fin&quot;,
+      &quot;panel&quot;: &quot;exome&quot;
+    },
+    {
+      &quot;ac&quot;: 1662,
+      &quot;alt_af&quot;: 0.597411933860532,
+      &quot;alt_hom_fraction&quot;: 0.3616103522645579,
+      &quot;an&quot;: 2782,
+      &quot;homozygote_count&quot;: 503,
+      &quot;id&quot;: &quot;mid&quot;,
+      &quot;panel&quot;: &quot;exome&quot;
+    },
+    {
+      &quot;ac&quot;: 77067,
+      &quot;alt_af&quot;: 0.48474079478696236,
+      &quot;alt_hom_fraction&quot;: 0.23487602681997158,
+      &quot;an&quot;: 158986,
+      &quot;homozygote_count&quot;: 18671,
+      &quot;id&quot;: &quot;nfe&quot;,
+      &quot;panel&quot;: &quot;exome&quot;
+    },
+    {
+      &quot;ac&quot;: 23471,
+      &quot;alt_af&quot;: 0.3928595340117836,
+      &quot;alt_hom_fraction&quot;: 0.1607860203535083,
+      &quot;an&quot;: 59744,
+      &quot;homozygote_count&quot;: 4803,
+      &quot;id&quot;: &quot;sas&quot;,
+      &quot;panel&quot;: &quot;exome&quot;
+    }
+  ],
+  &quot;summary&quot;: {
+    &quot;alt&quot;: &quot;T&quot;,
+    &quot;chrom&quot;: &quot;16&quot;,
+    &quot;combined_alt_homozygote_fraction_weighted&quot;: 0.25033731097443446,
+    &quot;dyneqtl_muscle&quot;: {
+      &quot;hetCount&quot;: 348,
+      &quot;homoAltCount&quot;: 186,
+      &quot;homoRefCount&quot;: 172,
+      &quot;met&quot;: null,
+      &quot;nes&quot;: -0.013139735604850024,
+      &quot;pValue&quot;: 0.5548657013824562,
+      &quot;se&quot;: 0.022240659276398275
+    },
+    &quot;exome&quot;: {
+      &quot;ac&quot;: 139271,
+      &quot;af&quot;: 0.4572498883723374,
+      &quot;an&quot;: 304584,
+      &quot;homozygote_count&quot;: 33044,
+      &quot;n_populations&quot;: 29
+    },
+    &quot;exome_alt_homozygote_fraction&quot;: 0.21697791085546186,
+    &quot;exome_population_rows&quot;: [
+      {
+        &quot;ac&quot;: 6402,
+        &quot;alt_af&quot;: 0.7420027816411683,
+        &quot;alt_hom_fraction&quot;: 0.5523875753361149,
+        &quot;an&quot;: 8628,
+        &quot;homozygote_count&quot;: 2383,
+        &quot;id&quot;: &quot;afr&quot;
+      },
+      {
+        &quot;ac&quot;: 10196,
+        &quot;alt_af&quot;: 0.3737536656891496,
+        &quot;alt_hom_fraction&quot;: 0.14787390029325514,
+        &quot;an&quot;: 27280,
+        &quot;homozygote_count&quot;: 2017,
+        &quot;id&quot;: &quot;amr&quot;
+      },
+      {
+        &quot;ac&quot;: 5087,
+        &quot;alt_af&quot;: 0.47154245457916205,
+        &quot;alt_hom_fraction&quot;: 0.22246941045606228,
+        &quot;an&quot;: 10788,
+        &quot;homozygote_count&quot;: 1200,
+        &quot;id&quot;: &quot;asj&quot;
+      },
+      {
+        &quot;ac&quot;: 2537,
+        &quot;alt_af&quot;: 0.2754614549402823,
+        &quot;alt_hom_fraction&quot;: 0.07709011943539631,
+        &quot;an&quot;: 9210,
+        &quot;homozygote_count&quot;: 355,
+        &quot;id&quot;: &quot;eas&quot;
+      },
+      {
+        &quot;ac&quot;: 5907,
+        &quot;alt_af&quot;: 0.4582622187742436,
+        &quot;alt_hom_fraction&quot;: 0.21163692785104732,
+        &quot;an&quot;: 12890,
+        &quot;homozygote_count&quot;: 1364,
+        &quot;id&quot;: &quot;fin&quot;
+      },
+      {
+        &quot;ac&quot;: 1662,
+        &quot;alt_af&quot;: 0.597411933860532,
+        &quot;alt_hom_fraction&quot;: 0.3616103522645579,
+        &quot;an&quot;: 2782,
+        &quot;homozygote_count&quot;: 503,
+        &quot;id&quot;: &quot;mid&quot;
+      },
+      {
+        &quot;ac&quot;: 77067,
+        &quot;alt_af&quot;: 0.48474079478696236,
+        &quot;alt_hom_fraction&quot;: 0.23487602681997158,
+        &quot;an&quot;: 158986,
+        &quot;homozygote_count&quot;: 18671,
+        &quot;id&quot;: &quot;nfe&quot;
+      },
+      {
+        &quot;ac&quot;: 23471,
+        &quot;alt_af&quot;: 0.3928595340117836,
+        &quot;alt_hom_fraction&quot;: 0.1607860203535083,
+        &quot;an&quot;: 59744,
+        &quot;homozygote_count&quot;: 4803,
+        &quot;id&quot;: &quot;sas&quot;
+      }
+    ],
+    &quot;gene&quot;: {
+      &quot;chromosome&quot;: &quot;chr16&quot;,
+      &quot;end&quot;: 4242080,
+      &quot;gencodeId&quot;: &quot;ENSG00000185739.13&quot;,
+      &quot;geneSymbol&quot;: &quot;SRL&quot;,
+      &quot;start&quot;: 4189374,
+      &quot;strand&quot;: &quot;-&quot;
+    },
+    &quot;gene_entry&quot;: {
+      &quot;chromosome&quot;: &quot;chr16&quot;,
+      &quot;dataSource&quot;: &quot;HAVANA&quot;,
+      &quot;description&quot;: &quot;sarcalumenin [Source:HGNC Symbol;Acc:HGNC:11295]&quot;,
+      &quot;end&quot;: 4242080,
+      &quot;entrezGeneId&quot;: 6345,
+      &quot;gencodeId&quot;: &quot;ENSG00000185739.13&quot;,
+      &quot;gencodeVersion&quot;: &quot;v26&quot;,
+      &quot;geneStatus&quot;: &quot;&quot;,
+      &quot;geneSymbol&quot;: &quot;SRL&quot;,
+      &quot;geneSymbolUpper&quot;: &quot;SRL&quot;,
+      &quot;geneType&quot;: &quot;protein coding&quot;,
+      &quot;genomeBuild&quot;: &quot;GRCh38/hg38&quot;,
+      &quot;start&quot;: 4189374,
+      &quot;strand&quot;: &quot;-&quot;,
+      &quot;tss&quot;: 4242080
+    },
+    &quot;genome&quot;: {
+      &quot;ac&quot;: 82788,
+      &quot;af&quot;: 0.544772583701832,
+      &quot;an&quot;: 151968,
+      &quot;homozygote_count&quot;: 24102,
+      &quot;n_populations&quot;: 276
+    },
+    &quot;genome_alt_homozygote_fraction&quot;: 0.3171983575489577,
+    &quot;genome_population_rows&quot;: [
+      {
+        &quot;ac&quot;: 1249,
+        &quot;alt_af&quot;: 0.5044426494345718,
+        &quot;alt_hom_fraction&quot;: 0.2988691437802908,
+        &quot;an&quot;: 2476,
+        &quot;homozygote_count&quot;: 370,
+        &quot;id&quot;: &quot;1kg:XX&quot;
+      },
+      {
+        &quot;ac&quot;: 1222,
+        &quot;alt_af&quot;: 0.49036918138041735,
+        &quot;alt_hom_fraction&quot;: 0.28651685393258425,
+        &quot;an&quot;: 2492,
+        &quot;homozygote_count&quot;: 357,
+        &quot;id&quot;: &quot;1kg:XY&quot;
+      },
+      {
+        &quot;ac&quot;: 129,
+        &quot;alt_af&quot;: 0.7010869565217391,
+        &quot;alt_hom_fraction&quot;: 0.5,
+        &quot;an&quot;: 184,
+        &quot;homozygote_count&quot;: 46,
+        &quot;id&quot;: &quot;1kg:acb&quot;
+      },
+      {
+        &quot;ac&quot;: 82,
+        &quot;alt_af&quot;: 0.803921568627451,
+        &quot;alt_hom_fraction&quot;: 0.6862745098039216,
+        &quot;an&quot;: 102,
+        &quot;homozygote_count&quot;: 35,
+        &quot;id&quot;: &quot;1kg:asw&quot;
+      },
+      {
+        &quot;ac&quot;: 76,
+        &quot;alt_af&quot;: 0.3838383838383838,
+        &quot;alt_hom_fraction&quot;: 0.20202020202020202,
+        &quot;an&quot;: 198,
+        &quot;homozygote_count&quot;: 20,
+        &quot;id&quot;: &quot;1kg:beb&quot;
+      },
+      {
+        &quot;ac&quot;: 78,
+        &quot;alt_af&quot;: 0.4431818181818182,
+        &quot;alt_hom_fraction&quot;: 0.2727272727272727,
+        &quot;an&quot;: 176,
+        &quot;homozygote_count&quot;: 24,
+        &quot;id&quot;: &quot;1kg:cdx&quot;
+      },
+      {
+        &quot;ac&quot;: 113,
+        &quot;alt_af&quot;: 0.47478991596638653,
+        &quot;alt_hom_fraction&quot;: 0.24369747899159663,
+        &quot;an&quot;: 238,
+        &quot;homozygote_count&quot;: 29,
+        &quot;id&quot;: &quot;1kg:ceu&quot;
+      },
+      {
+        &quot;ac&quot;: 61,
+        &quot;alt_af&quot;: 0.29901960784313725,
+        &quot;alt_hom_fraction&quot;: 0.09803921568627451,
+        &quot;an&quot;: 204,
+        &quot;homozygote_count&quot;: 10,
+        &quot;id&quot;: &quot;1kg:chb&quot;
+      },
+      {
+        &quot;ac&quot;: 52,
+        &quot;alt_af&quot;: 0.2549019607843137,
+        &quot;alt_hom_fraction&quot;: 0.06862745098039216,
+        &quot;an&quot;: 204,
+        &quot;homozygote_count&quot;: 7,
+        &quot;id&quot;: &quot;1kg:chs&quot;
+      },
+      {
+        &quot;ac&quot;: 85,
+        &quot;alt_af&quot;: 0.4521276595744681,
+        &quot;alt_hom_fraction&quot;: 0.20212765957446807,
+        &quot;an&quot;: 188,
+        &quot;homozygote_count&quot;: 19,
+        &quot;id&quot;: &quot;1kg:clm&quot;
+      },
+      {
+        &quot;ac&quot;: 155,
+        &quot;alt_af&quot;: 0.7524271844660194,
+        &quot;alt_hom_fraction&quot;: 0.5825242718446602,
+        &quot;an&quot;: 206,
+        &quot;homozygote_count&quot;: 60,
+        &quot;id&quot;: &quot;1kg:esn&quot;
+      },
+      {
+        &quot;ac&quot;: 87,
+        &quot;alt_af&quot;: 0.44387755102040816,
+        &quot;alt_hom_fraction&quot;: 0.21428571428571427,
+        &quot;an&quot;: 196,
+        &quot;homozygote_count&quot;: 21,
+        &quot;id&quot;: &quot;1kg:fin&quot;
+      },
+      {
+        &quot;ac&quot;: 82,
+        &quot;alt_af&quot;: 0.47126436781609193,
+        &quot;alt_hom_fraction&quot;: 0.21839080459770116,
+        &quot;an&quot;: 174,
+        &quot;homozygote_count&quot;: 19,
+        &quot;id&quot;: &quot;1kg:gbr&quot;
+      },
+      {
+        &quot;ac&quot;: 62,
+        &quot;alt_af&quot;: 0.31,
+        &quot;alt_hom_fraction&quot;: 0.11,
+        &quot;an&quot;: 200,
+        &quot;homozygote_count&quot;: 11,
+        &quot;id&quot;: &quot;1kg:gih&quot;
+      },
+      {
+        &quot;ac&quot;: 176,
+        &quot;alt_af&quot;: 0.7652173913043478,
+        &quot;alt_hom_fraction&quot;: 0.5652173913043478,
+        &quot;an&quot;: 230,
+        &quot;homozygote_count&quot;: 65,
+        &quot;id&quot;: &quot;1kg:gwd&quot;
+      },
+      {
+        &quot;ac&quot;: 103,
+        &quot;alt_af&quot;: 0.4951923076923077,
+        &quot;alt_hom_fraction&quot;: 0.25961538461538464,
+        &quot;an&quot;: 208,
+        &quot;homozygote_count&quot;: 27,
+        &quot;id&quot;: &quot;1kg:ibs&quot;
+      },
+      {
+        &quot;ac&quot;: 79,
+        &quot;alt_af&quot;: 0.3872549019607843,
+        &quot;alt_hom_fraction&quot;: 0.18627450980392157,
+        &quot;an&quot;: 204,
+        &quot;homozygote_count&quot;: 19,
+        &quot;id&quot;: &quot;1kg:itu&quot;
+      },
+      {
+        &quot;ac&quot;: 38,
+        &quot;alt_af&quot;: 0.18627450980392157,
+        &quot;alt_hom_fraction&quot;: 0.00980392156862745,
+        &quot;an&quot;: 204,
+        &quot;homozygote_count&quot;: 1,
+        &quot;id&quot;: &quot;1kg:jpt&quot;
+      },
+      {
+        &quot;ac&quot;: 94,
+        &quot;alt_af&quot;: 0.46534653465346537,
+        &quot;alt_hom_fraction&quot;: 0.19801980198019803,
+        &quot;an&quot;: 202,
+        &quot;homozygote_count&quot;: 20,
+        &quot;id&quot;: &quot;1kg:khv&quot;
+      },
+      {
+        &quot;ac&quot;: 151,
+        &quot;alt_af&quot;: 0.877906976744186,
+        &quot;alt_hom_fraction&quot;: 0.7674418604651163,
+        &quot;an&quot;: 172,
+        &quot;homozygote_count&quot;: 66,
+        &quot;id&quot;: &quot;1kg:lwk&quot;
+      },
+      {
+        &quot;ac&quot;: 134,
+        &quot;alt_af&quot;: 0.8375,
+        &quot;alt_hom_fraction&quot;: 0.7375,
+        &quot;an&quot;: 160,
+        &quot;homozygote_count&quot;: 59,
+        &quot;id&quot;: &quot;1kg:msl&quot;
+      },
+      {
+        &quot;ac&quot;: 47,
+        &quot;alt_af&quot;: 0.3790322580645161,
+        &quot;alt_hom_fraction&quot;: 0.0967741935483871,
+        &quot;an&quot;: 124,
+        &quot;homozygote_count&quot;: 6,
+        &quot;id&quot;: &quot;1kg:mxl&quot;
+      },
+      {
+        &quot;ac&quot;: 40,
+        &quot;alt_af&quot;: 0.23529411764705882,
+        &quot;alt_hom_fraction&quot;: 0.08235294117647059,
+        &quot;an&quot;: 170,
+        &quot;homozygote_count&quot;: 7,
+        &quot;id&quot;: &quot;1kg:pel&quot;
+      },
+      {
+        &quot;ac&quot;: 69,
+        &quot;alt_af&quot;: 0.359375,
+        &quot;alt_hom_fraction&quot;: 0.11458333333333333,
+        &quot;an&quot;: 192,
+        &quot;homozygote_count&quot;: 11,
+        &quot;id&quot;: &quot;1kg:pjl&quot;
+      },
+      {
+        &quot;ac&quot;: 90,
+        &quot;alt_af&quot;: 0.45454545454545453,
+        &quot;alt_hom_fraction&quot;: 0.20202020202020202,
+        &quot;an&quot;: 198,
+        &quot;homozygote_count&quot;: 20,
+        &quot;id&quot;: &quot;1kg:pur&quot;
+      },
+      {
+        &quot;ac&quot;: 88,
+        &quot;alt_af&quot;: 0.4489795918367347,
+        &quot;alt_hom_fraction&quot;: 0.21428571428571427,
+        &quot;an&quot;: 196,
+        &quot;homozygote_count&quot;: 21,
+        &quot;id&quot;: &quot;1kg:stu&quot;
+      },
+      {
+        &quot;ac&quot;: 118,
+        &quot;alt_af&quot;: 0.5728155339805825,
+        &quot;alt_hom_fraction&quot;: 0.34951456310679613,
+        &quot;an&quot;: 206,
+        &quot;homozygote_count&quot;: 36,
+        &quot;id&quot;: &quot;1kg:tsi&quot;
+      },
+      {
+        &quot;ac&quot;: 182,
+        &quot;alt_af&quot;: 0.7844827586206896,
+        &quot;alt_hom_fraction&quot;: 0.5862068965517241,
+        &quot;an&quot;: 232,
+        &quot;homozygote_count&quot;: 68,
+        &quot;id&quot;: &quot;1kg:yri&quot;
+      },
+      {
+        &quot;ac&quot;: 31304,
+        &quot;alt_af&quot;: 0.7551502870651807,
+        &quot;alt_hom_fraction&quot;: 0.5721522651613837,
+        &quot;an&quot;: 41454,
+        &quot;homozygote_count&quot;: 11859,
+        &quot;id&quot;: &quot;afr&quot;
+      },
+      {
+        &quot;ac&quot;: 572,
+        &quot;alt_af&quot;: 0.6285714285714286,
+        &quot;alt_hom_fraction&quot;: 0.4087912087912088,
+        &quot;an&quot;: 910,
+        &quot;homozygote_count&quot;: 186,
+        &quot;id&quot;: &quot;ami&quot;
+      },
+      {
+        &quot;ac&quot;: 6891,
+        &quot;alt_af&quot;: 0.45092265410286614,
+        &quot;alt_hom_fraction&quot;: 0.2058631069231776,
+        &quot;an&quot;: 15282,
+        &quot;homozygote_count&quot;: 1573,
+        &quot;id&quot;: &quot;amr&quot;
+      },
+      {
+        &quot;ac&quot;: 1576,
+        &quot;alt_af&quot;: 0.454178674351585,
+        &quot;alt_hom_fraction&quot;: 0.20922190201729107,
+        &quot;an&quot;: 3470,
+        &quot;homozygote_count&quot;: 363,
+        &quot;id&quot;: &quot;asj&quot;
+      },
+      {
+        &quot;ac&quot;: 1439,
+        &quot;alt_af&quot;: 0.278767919411081,
+        &quot;alt_hom_fraction&quot;: 0.08020147229755908,
+        &quot;an&quot;: 5162,
+        &quot;homozygote_count&quot;: 207,
+        &quot;id&quot;: &quot;eas&quot;
+      },
+      {
+        &quot;ac&quot;: 4788,
+        &quot;alt_af&quot;: 0.4538388625592417,
+        &quot;alt_hom_fraction&quot;: 0.2037914691943128,
+        &quot;an&quot;: 10550,
+        &quot;homozygote_count&quot;: 1075,
+        &quot;id&quot;: &quot;fin&quot;
+      },
+      {
+        &quot;ac&quot;: 270,
+        &quot;alt_af&quot;: 0.45918367346938777,
+        &quot;alt_hom_fraction&quot;: 0.24489795918367346,
+        &quot;an&quot;: 588,
+        &quot;homozygote_count&quot;: 72,
+        &quot;id&quot;: &quot;hgdp:XX&quot;
+      },
+      {
+        &quot;ac&quot;: 494,
+        &quot;alt_af&quot;: 0.44107142857142856,
+        &quot;alt_hom_fraction&quot;: 0.25535714285714284,
+        &quot;an&quot;: 1120,
+        &quot;homozygote_count&quot;: 143,
+        &quot;id&quot;: &quot;hgdp:XY&quot;
+      },
+      {
+        &quot;ac&quot;: 13,
+        &quot;alt_af&quot;: 0.38235294117647056,
+        &quot;alt_hom_fraction&quot;: 0.058823529411764705,
+        &quot;an&quot;: 34,
+        &quot;homozygote_count&quot;: 1,
+        &quot;id&quot;: &quot;hgdp:adygei&quot;
+      },
+      {
+        &quot;ac&quot;: 23,
+        &quot;alt_af&quot;: 0.5,
+        &quot;alt_hom_fraction&quot;: 0.2608695652173913,
+        &quot;an&quot;: 46,
+        &quot;homozygote_count&quot;: 6,
+        &quot;id&quot;: &quot;hgdp:balochi&quot;
+      },
+      {
+        &quot;ac&quot;: 15,
+        &quot;alt_af&quot;: 0.75,
+        &quot;alt_hom_fraction&quot;: 0.6,
+        &quot;an&quot;: 20,
+        &quot;homozygote_count&quot;: 6,
+        &quot;id&quot;: &quot;hgdp:bantukenya&quot;
+      },
+      {
+        &quot;ac&quot;: 15,
+        &quot;alt_af&quot;: 0.9375,
+        &quot;alt_hom_fraction&quot;: 0.875,
+        &quot;an&quot;: 16,
+        &quot;homozygote_count&quot;: 7,
+        &quot;id&quot;: &quot;hgdp:bantusouthafrica&quot;
+      },
+      {
+        &quot;ac&quot;: 21,
+        &quot;alt_af&quot;: 0.4772727272727273,
+        &quot;alt_hom_fraction&quot;: 0.18181818181818182,
+        &quot;an&quot;: 44,
+        &quot;homozygote_count&quot;: 4,
+        &quot;id&quot;: &quot;hgdp:basque&quot;
+      },
+      {
+        &quot;ac&quot;: 57,
+        &quot;alt_af&quot;: 0.6785714285714286,
+        &quot;alt_hom_fraction&quot;: 0.5238095238095238,
+        &quot;an&quot;: 84,
+        &quot;homozygote_count&quot;: 22,
+        &quot;id&quot;: &quot;hgdp:bedouin&quot;
+      },
+      {
+        &quot;ac&quot;: 12,
+        &quot;alt_af&quot;: 0.5454545454545454,
+        &quot;alt_hom_fraction&quot;: 0.36363636363636365,
+        &quot;an&quot;: 22,
+        &quot;homozygote_count&quot;: 4,
+        &quot;id&quot;: &quot;hgdp:bergamoitalian&quot;
+      },
+      {
+        &quot;ac&quot;: 39,
+        &quot;alt_af&quot;: 0.8863636363636364,
+        &quot;alt_hom_fraction&quot;: 0.7727272727272727,
+        &quot;an&quot;: 44,
+        &quot;homozygote_count&quot;: 17,
+        &quot;id&quot;: &quot;hgdp:biaka&quot;
+      },
+      {
+        &quot;ac&quot;: 7,
+        &quot;alt_af&quot;: 0.3181818181818182,
+        &quot;alt_hom_fraction&quot;: 0.09090909090909091,
+        &quot;an&quot;: 22,
+        &quot;homozygote_count&quot;: 1,
+        &quot;id&quot;: &quot;hgdp:bougainville&quot;
+      },
+      {
+        &quot;ac&quot;: 20,
+        &quot;alt_af&quot;: 0.43478260869565216,
+        &quot;alt_hom_fraction&quot;: 0.21739130434782608,
+        &quot;an&quot;: 46,
+        &quot;homozygote_count&quot;: 5,
+        &quot;id&quot;: &quot;hgdp:brahui&quot;
+      },
+      {
+        &quot;ac&quot;: 11,
+        &quot;alt_af&quot;: 0.22916666666666666,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 48,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:burusho&quot;
+      },
+      {
+        &quot;ac&quot;: 9,
+        &quot;alt_af&quot;: 0.45,
+        &quot;alt_hom_fraction&quot;: 0.2,
+        &quot;an&quot;: 20,
+        &quot;homozygote_count&quot;: 2,
+        &quot;id&quot;: &quot;hgdp:cambodian&quot;
+      },
+      {
+        &quot;ac&quot;: 0,
+        &quot;alt_af&quot;: 0.0,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 6,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:colombian&quot;
+      },
+      {
+        &quot;ac&quot;: 5,
+        &quot;alt_af&quot;: 0.2777777777777778,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 18,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:dai&quot;
+      },
+      {
+        &quot;ac&quot;: 3,
+        &quot;alt_af&quot;: 0.16666666666666666,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 18,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:daur&quot;
+      },
+      {
+        &quot;ac&quot;: 44,
+        &quot;alt_af&quot;: 0.6285714285714286,
+        &quot;alt_hom_fraction&quot;: 0.37142857142857144,
+        &quot;an&quot;: 70,
+        &quot;homozygote_count&quot;: 13,
+        &quot;id&quot;: &quot;hgdp:druze&quot;
+      },
+      {
+        &quot;ac&quot;: 29,
+        &quot;alt_af&quot;: 0.5370370370370371,
+        &quot;alt_hom_fraction&quot;: 0.2222222222222222,
+        &quot;an&quot;: 54,
+        &quot;homozygote_count&quot;: 6,
+        &quot;id&quot;: &quot;hgdp:french&quot;
+      },
+      {
+        &quot;ac&quot;: 20,
+        &quot;alt_af&quot;: 0.30303030303030304,
+        &quot;alt_hom_fraction&quot;: 0.09090909090909091,
+        &quot;an&quot;: 66,
+        &quot;homozygote_count&quot;: 3,
+        &quot;id&quot;: &quot;hgdp:han&quot;
+      },
+      {
+        &quot;ac&quot;: 11,
+        &quot;alt_af&quot;: 0.34375,
+        &quot;alt_hom_fraction&quot;: 0.125,
+        &quot;an&quot;: 32,
+        &quot;homozygote_count&quot;: 2,
+        &quot;id&quot;: &quot;hgdp:hazara&quot;
+      },
+      {
+        &quot;ac&quot;: 5,
+        &quot;alt_af&quot;: 0.3125,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 16,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:hezhen&quot;
+      },
+      {
+        &quot;ac&quot;: 9,
+        &quot;alt_af&quot;: 0.16666666666666666,
+        &quot;alt_hom_fraction&quot;: 0.037037037037037035,
+        &quot;an&quot;: 54,
+        &quot;homozygote_count&quot;: 1,
+        &quot;id&quot;: &quot;hgdp:japanese&quot;
+      },
+      {
+        &quot;ac&quot;: 15,
+        &quot;alt_af&quot;: 0.35714285714285715,
+        &quot;alt_hom_fraction&quot;: 0.09523809523809523,
+        &quot;an&quot;: 42,
+        &quot;homozygote_count&quot;: 2,
+        &quot;id&quot;: &quot;hgdp:kalash&quot;
+      },
+      {
+        &quot;ac&quot;: 3,
+        &quot;alt_af&quot;: 0.15,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 20,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:karitiana&quot;
+      },
+      {
+        &quot;ac&quot;: 2,
+        &quot;alt_af&quot;: 0.2,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 10,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:lahu&quot;
+      },
+      {
+        &quot;ac&quot;: 16,
+        &quot;alt_af&quot;: 0.36363636363636365,
+        &quot;alt_hom_fraction&quot;: 0.13636363636363635,
+        &quot;an&quot;: 44,
+        &quot;homozygote_count&quot;: 3,
+        &quot;id&quot;: &quot;hgdp:makrani&quot;
+      },
+      {
+        &quot;ac&quot;: 35,
+        &quot;alt_af&quot;: 0.875,
+        &quot;alt_hom_fraction&quot;: 0.75,
+        &quot;an&quot;: 40,
+        &quot;homozygote_count&quot;: 15,
+        &quot;id&quot;: &quot;hgdp:mandenka&quot;
+      },
+      {
+        &quot;ac&quot;: 11,
+        &quot;alt_af&quot;: 0.2894736842105263,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 38,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:maya&quot;
+      },
+      {
+        &quot;ac&quot;: 24,
+        &quot;alt_af&quot;: 1.0,
+        &quot;alt_hom_fraction&quot;: 1.0,
+        &quot;an&quot;: 24,
+        &quot;homozygote_count&quot;: 12,
+        &quot;id&quot;: &quot;hgdp:mbuti&quot;
+      },
+      {
+        &quot;ac&quot;: 7,
+        &quot;alt_af&quot;: 0.35,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 20,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:miao&quot;
+      },
+      {
+        &quot;ac&quot;: 4,
+        &quot;alt_af&quot;: 0.2,
+        &quot;alt_hom_fraction&quot;: 0.1,
+        &quot;an&quot;: 20,
+        &quot;homozygote_count&quot;: 1,
+        &quot;id&quot;: &quot;hgdp:mongolian&quot;
+      },
+      {
+        &quot;ac&quot;: 42,
+        &quot;alt_af&quot;: 0.84,
+        &quot;alt_hom_fraction&quot;: 0.72,
+        &quot;an&quot;: 50,
+        &quot;homozygote_count&quot;: 18,
+        &quot;id&quot;: &quot;hgdp:mozabite&quot;
+      },
+      {
+        &quot;ac&quot;: 3,
+        &quot;alt_af&quot;: 0.21428571428571427,
+        &quot;alt_hom_fraction&quot;: 0.14285714285714285,
+        &quot;an&quot;: 14,
+        &quot;homozygote_count&quot;: 1,
+        &quot;id&quot;: &quot;hgdp:naxi&quot;
+      },
+      {
+        &quot;ac&quot;: 2,
+        &quot;alt_af&quot;: 0.1,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 20,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:northernhan&quot;
+      },
+      {
+        &quot;ac&quot;: 9,
+        &quot;alt_af&quot;: 0.32142857142857145,
+        &quot;alt_hom_fraction&quot;: 0.14285714285714285,
+        &quot;an&quot;: 28,
+        &quot;homozygote_count&quot;: 2,
+        &quot;id&quot;: &quot;hgdp:orcadian&quot;
+      },
+      {
+        &quot;ac&quot;: 4,
+        &quot;alt_af&quot;: 0.25,
+        &quot;alt_hom_fraction&quot;: 0.125,
+        &quot;an&quot;: 16,
+        &quot;homozygote_count&quot;: 1,
+        &quot;id&quot;: &quot;hgdp:oroqen&quot;
+      },
+      {
+        &quot;ac&quot;: 54,
+        &quot;alt_af&quot;: 0.7105263157894737,
+        &quot;alt_hom_fraction&quot;: 0.47368421052631576,
+        &quot;an&quot;: 76,
+        &quot;homozygote_count&quot;: 18,
+        &quot;id&quot;: &quot;hgdp:palestinian&quot;
+      },
+      {
+        &quot;ac&quot;: 1,
+        &quot;alt_af&quot;: 0.25,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 4,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:papuanhighlands&quot;
+      },
+      {
+        &quot;ac&quot;: 0,
+        &quot;alt_af&quot;: 0.0,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 2,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:papuansepik&quot;
+      },
+      {
+        &quot;ac&quot;: 15,
+        &quot;alt_af&quot;: 0.3125,
+        &quot;alt_hom_fraction&quot;: 0.16666666666666666,
+        &quot;an&quot;: 48,
+        &quot;homozygote_count&quot;: 4,
+        &quot;id&quot;: &quot;hgdp:pathan&quot;
+      },
+      {
+        &quot;ac&quot;: 2,
+        &quot;alt_af&quot;: 0.09090909090909091,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 22,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:pima&quot;
+      },
+      {
+        &quot;ac&quot;: 20,
+        &quot;alt_af&quot;: 0.4,
+        &quot;alt_hom_fraction&quot;: 0.16,
+        &quot;an&quot;: 50,
+        &quot;homozygote_count&quot;: 4,
+        &quot;id&quot;: &quot;hgdp:russian&quot;
+      },
+      {
+        &quot;ac&quot;: 11,
+        &quot;alt_af&quot;: 0.9166666666666666,
+        &quot;alt_hom_fraction&quot;: 0.8333333333333334,
+        &quot;an&quot;: 12,
+        &quot;homozygote_count&quot;: 5,
+        &quot;id&quot;: &quot;hgdp:san&quot;
+      },
+      {
+        &quot;ac&quot;: 26,
+        &quot;alt_af&quot;: 0.48148148148148145,
+        &quot;alt_hom_fraction&quot;: 0.18518518518518517,
+        &quot;an&quot;: 54,
+        &quot;homozygote_count&quot;: 5,
+        &quot;id&quot;: &quot;hgdp:sardinian&quot;
+      },
+      {
+        &quot;ac&quot;: 6,
+        &quot;alt_af&quot;: 0.3333333333333333,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 18,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:she&quot;
+      },
+      {
+        &quot;ac&quot;: 11,
+        &quot;alt_af&quot;: 0.25,
+        &quot;alt_hom_fraction&quot;: 0.045454545454545456,
+        &quot;an&quot;: 44,
+        &quot;homozygote_count&quot;: 1,
+        &quot;id&quot;: &quot;hgdp:sindhi&quot;
+      },
+      {
+        &quot;ac&quot;: 0,
+        &quot;alt_af&quot;: 0.0,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 14,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:surui&quot;
+      },
+      {
+        &quot;ac&quot;: 9,
+        &quot;alt_af&quot;: 0.45,
+        &quot;alt_hom_fraction&quot;: 0.3,
+        &quot;an&quot;: 20,
+        &quot;homozygote_count&quot;: 3,
+        &quot;id&quot;: &quot;hgdp:tu&quot;
+      },
+      {
+        &quot;ac&quot;: 7,
+        &quot;alt_af&quot;: 0.35,
+        &quot;alt_hom_fraction&quot;: 0.1,
+        &quot;an&quot;: 20,
+        &quot;homozygote_count&quot;: 1,
+        &quot;id&quot;: &quot;hgdp:tujia&quot;
+      },
+      {
+        &quot;ac&quot;: 11,
+        &quot;alt_af&quot;: 0.6875,
+        &quot;alt_hom_fraction&quot;: 0.625,
+        &quot;an&quot;: 16,
+        &quot;homozygote_count&quot;: 5,
+        &quot;id&quot;: &quot;hgdp:tuscan&quot;
+      },
+      {
+        &quot;ac&quot;: 3,
+        &quot;alt_af&quot;: 0.25,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 12,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:uygur&quot;
+      },
+      {
+        &quot;ac&quot;: 0,
+        &quot;alt_af&quot;: 0.0,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 18,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:xibo&quot;
+      },
+      {
+        &quot;ac&quot;: 5,
+        &quot;alt_af&quot;: 0.1,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 50,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:yakut&quot;
+      },
+      {
+        &quot;ac&quot;: 4,
+        &quot;alt_af&quot;: 0.2,
+        &quot;alt_hom_fraction&quot;: 0.0,
+        &quot;an&quot;: 20,
+        &quot;homozygote_count&quot;: 0,
+        &quot;id&quot;: &quot;hgdp:yi&quot;
+      },
+      {
+        &quot;ac&quot;: 34,
+        &quot;alt_af&quot;: 0.8095238095238095,
+        &quot;alt_hom_fraction&quot;: 0.6666666666666666,
+        &quot;an&quot;: 42,
+        &quot;homozygote_count&quot;: 14,
+        &quot;id&quot;: &quot;hgdp:yoruba&quot;
+      },
+      {
+        &quot;ac&quot;: 204,
+        &quot;alt_af&quot;: 0.6938775510204082,
+        &quot;alt_hom_fraction&quot;: 0.4965986394557823,
+        &quot;an&quot;: 294,
+        &quot;homozygote_count&quot;: 73,
+        &quot;id&quot;: &quot;mid&quot;
+      },
+      {
+        &quot;ac&quot;: 33046,
+        &quot;alt_af&quot;: 0.48658597638189477,
+        &quot;alt_hom_fraction&quot;: 0.23788909503195219,
+        &quot;an&quot;: 67914,
+        &quot;homozygote_count&quot;: 8078,
+        &quot;id&quot;: &quot;nfe&quot;
+      },
+      {
+        &quot;ac&quot;: 1831,
+        &quot;alt_af&quot;: 0.37987551867219915,
+        &quot;alt_hom_fraction&quot;: 0.15394190871369295,
+        &quot;an&quot;: 4820,
+        &quot;homozygote_count&quot;: 371,
+        &quot;id&quot;: &quot;sas&quot;
+      }
+    ],
+    &quot;gtex_variant&quot;: {
+      &quot;alt&quot;: &quot;T&quot;,
+      &quot;pos&quot;: 4206754,
+      &quot;ref&quot;: &quot;TC&quot;,
+      &quot;snpId&quot;: &quot;rs58255304&quot;,
+      &quot;variantId&quot;: &quot;chr16_4206754_TC_T_b38&quot;
+    },
+    &quot;median_entry&quot;: {
+      &quot;datasetId&quot;: &quot;gtex_v8&quot;,
+      &quot;gencodeId&quot;: &quot;ENSG00000185739.13&quot;,
+      &quot;geneSymbol&quot;: &quot;SRL&quot;,
+      &quot;median&quot;: 235.505,
+      &quot;ontologyId&quot;: &quot;UBERON:0011907&quot;,
+      &quot;tissueSiteDetailId&quot;: &quot;Muscle_Skeletal&quot;,
+      &quot;unit&quot;: &quot;TPM&quot;
+    },
+    &quot;median_muscle&quot;: {
+      &quot;datasetId&quot;: &quot;gtex_v8&quot;,
+      &quot;median&quot;: 235.505,
+      &quot;tissueSiteDetailId&quot;: &quot;Muscle_Skeletal&quot;
+    },
+    &quot;pos&quot;: 4206754,
+    &quot;ref&quot;: &quot;TC&quot;,
+    &quot;reference_genome&quot;: &quot;GRCh38&quot;,
+    &quot;sqtl_heart&quot;: {
+      &quot;chromosome&quot;: &quot;chr16&quot;,
+      &quot;datasetId&quot;: &quot;gtex_v8&quot;,
+      &quot;gencodeId&quot;: &quot;ENSG00000185739.13&quot;,
+      &quot;geneSymbol&quot;: &quot;SRL&quot;,
+      &quot;nes&quot;: 0.636245,
+      &quot;num_records&quot;: 1,
+      &quot;pValue&quot;: 4.79939e-34,
+      &quot;phenotype&quot;: &quot;chr16:4204634:4206727:clu_13456:ENSG00000185739.13&quot;,
+      &quot;pos&quot;: 4206754,
+      &quot;snpId&quot;: &quot;rs58255304&quot;,
+      &quot;tissueSiteDetailId&quot;: &quot;Heart_Left_Ventricle&quot;,
+      &quot;variantId&quot;: &quot;chr16_4206754_TC_T_b38&quot;
+    },
+    &quot;sqtl_muscle&quot;: {
+      &quot;chromosome&quot;: &quot;chr16&quot;,
+      &quot;datasetId&quot;: &quot;gtex_v8&quot;,
+      &quot;gencodeId&quot;: &quot;ENSG00000185739.13&quot;,
+      &quot;geneSymbol&quot;: &quot;SRL&quot;,
+      &quot;nes&quot;: 1.26858,
+      &quot;num_records&quot;: 1,
+      &quot;pValue&quot;: 9.264249999999999e-186,
+      &quot;phenotype&quot;: &quot;chr16:4204634:4206727:clu_15033:ENSG00000185739.13&quot;,
+      &quot;pos&quot;: 4206754,
+      &quot;snpId&quot;: &quot;rs58255304&quot;,
+      &quot;tissueSiteDetailId&quot;: &quot;Muscle_Skeletal&quot;,
+      &quot;variantId&quot;: &quot;chr16_4206754_TC_T_b38&quot;
+    },
+    &quot;variant&quot;: {
+      &quot;alt&quot;: &quot;T&quot;,
+      &quot;chrom&quot;: &quot;16&quot;,
+      &quot;exome&quot;: {
+        &quot;ac&quot;: 139271,
+        &quot;af&quot;: 0.4572498883723374,
+        &quot;an&quot;: 304584,
+        &quot;homozygote_count&quot;: 33044,
+        &quot;populations&quot;: [
+          {
+            &quot;ac&quot;: 6942,
+            &quot;an&quot;: 14276,
+            &quot;homozygote_count&quot;: 1748,
+            &quot;id&quot;: &quot;remaining&quot;
+          },
+          {
+            &quot;ac&quot;: 3329,
+            &quot;an&quot;: 6908,
+            &quot;homozygote_count&quot;: 859,
+            &quot;id&quot;: &quot;remaining_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 3613,
+            &quot;an&quot;: 7368,
+            &quot;homozygote_count&quot;: 889,
+            &quot;id&quot;: &quot;remaining_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 10196,
+            &quot;an&quot;: 27280,
+            &quot;homozygote_count&quot;: 2017,
+            &quot;id&quot;: &quot;amr&quot;
+          },
+          {
+            &quot;ac&quot;: 5743,
+            &quot;an&quot;: 15616,
+            &quot;homozygote_count&quot;: 1131,
+            &quot;id&quot;: &quot;amr_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 4453,
+            &quot;an&quot;: 11664,
+            &quot;homozygote_count&quot;: 886,
+            &quot;id&quot;: &quot;amr_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 5907,
+            &quot;an&quot;: 12890,
+            &quot;homozygote_count&quot;: 1364,
+            &quot;id&quot;: &quot;fin&quot;
+          },
+          {
+            &quot;ac&quot;: 3047,
+            &quot;an&quot;: 6654,
+            &quot;homozygote_count&quot;: 701,
+            &quot;id&quot;: &quot;fin_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 2860,
+            &quot;an&quot;: 6236,
+            &quot;homozygote_count&quot;: 663,
+            &quot;id&quot;: &quot;fin_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 1662,
+            &quot;an&quot;: 2782,
+            &quot;homozygote_count&quot;: 503,
+            &quot;id&quot;: &quot;mid&quot;
+          },
+          {
+            &quot;ac&quot;: 818,
+            &quot;an&quot;: 1350,
+            &quot;homozygote_count&quot;: 251,
+            &quot;id&quot;: &quot;mid_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 844,
+            &quot;an&quot;: 1432,
+            &quot;homozygote_count&quot;: 252,
+            &quot;id&quot;: &quot;mid_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 77067,
+            &quot;an&quot;: 158986,
+            &quot;homozygote_count&quot;: 18671,
+            &quot;id&quot;: &quot;nfe&quot;
+          },
+          {
+            &quot;ac&quot;: 36080,
+            &quot;an&quot;: 74498,
+            &quot;homozygote_count&quot;: 8716,
+            &quot;id&quot;: &quot;nfe_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 40987,
+            &quot;an&quot;: 84488,
+            &quot;homozygote_count&quot;: 9955,
+            &quot;id&quot;: &quot;nfe_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 23471,
+            &quot;an&quot;: 59744,
+            &quot;homozygote_count&quot;: 4803,
+            &quot;id&quot;: &quot;sas&quot;
+          },
+          {
+            &quot;ac&quot;: 4505,
+            &quot;an&quot;: 11660,
+            &quot;homozygote_count&quot;: 906,
+            &quot;id&quot;: &quot;sas_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 18966,
+            &quot;an&quot;: 48084,
+            &quot;homozygote_count&quot;: 3897,
+            &quot;id&quot;: &quot;sas_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 5087,
+            &quot;an&quot;: 10788,
+            &quot;homozygote_count&quot;: 1200,
+            &quot;id&quot;: &quot;asj&quot;
+          },
+          {
+            &quot;ac&quot;: 2422,
+            &quot;an&quot;: 5164,
+            &quot;homozygote_count&quot;: 577,
+            &quot;id&quot;: &quot;asj_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 2665,
+            &quot;an&quot;: 5624,
+            &quot;homozygote_count&quot;: 623,
+            &quot;id&quot;: &quot;asj_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 2537,
+            &quot;an&quot;: 9210,
+            &quot;homozygote_count&quot;: 355,
+            &quot;id&quot;: &quot;eas&quot;
+          },
+          {
+            &quot;ac&quot;: 1166,
+            &quot;an&quot;: 4158,
+            &quot;homozygote_count&quot;: 176,
+            &quot;id&quot;: &quot;eas_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 1371,
+            &quot;an&quot;: 5052,
+            &quot;homozygote_count&quot;: 179,
+            &quot;id&quot;: &quot;eas_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 6402,
+            &quot;an&quot;: 8628,
+            &quot;homozygote_count&quot;: 2383,
+            &quot;id&quot;: &quot;afr&quot;
+          },
+          {
+            &quot;ac&quot;: 3786,
+            &quot;an&quot;: 5152,
+            &quot;homozygote_count&quot;: 1404,
+            &quot;id&quot;: &quot;afr_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 2616,
+            &quot;an&quot;: 3476,
+            &quot;homozygote_count&quot;: 979,
+            &quot;id&quot;: &quot;afr_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 60896,
+            &quot;an&quot;: 131160,
+            &quot;homozygote_count&quot;: 14721,
+            &quot;id&quot;: &quot;XX&quot;
+          },
+          {
+            &quot;ac&quot;: 78375,
+            &quot;an&quot;: 173424,
+            &quot;homozygote_count&quot;: 18323,
+            &quot;id&quot;: &quot;XY&quot;
+          }
+        ]
+      },
+      &quot;genome&quot;: {
+        &quot;ac&quot;: 82788,
+        &quot;af&quot;: 0.544772583701832,
+        &quot;an&quot;: 151968,
+        &quot;homozygote_count&quot;: 24102,
+        &quot;populations&quot;: [
+          {
+            &quot;ac&quot;: 1137,
+            &quot;an&quot;: 2112,
+            &quot;homozygote_count&quot;: 317,
+            &quot;id&quot;: &quot;remaining&quot;
+          },
+          {
+            &quot;ac&quot;: 578,
+            &quot;an&quot;: 1046,
+            &quot;homozygote_count&quot;: 174,
+            &quot;id&quot;: &quot;remaining_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 559,
+            &quot;an&quot;: 1066,
+            &quot;homozygote_count&quot;: 143,
+            &quot;id&quot;: &quot;remaining_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 6891,
+            &quot;an&quot;: 15282,
+            &quot;homozygote_count&quot;: 1573,
+            &quot;id&quot;: &quot;amr&quot;
+          },
+          {
+            &quot;ac&quot;: 3044,
+            &quot;an&quot;: 6784,
+            &quot;homozygote_count&quot;: 691,
+            &quot;id&quot;: &quot;amr_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 3847,
+            &quot;an&quot;: 8498,
+            &quot;homozygote_count&quot;: 882,
+            &quot;id&quot;: &quot;amr_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 4788,
+            &quot;an&quot;: 10550,
+            &quot;homozygote_count&quot;: 1075,
+            &quot;id&quot;: &quot;fin&quot;
+          },
+          {
+            &quot;ac&quot;: 1186,
+            &quot;an&quot;: 2568,
+            &quot;homozygote_count&quot;: 269,
+            &quot;id&quot;: &quot;fin_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 3602,
+            &quot;an&quot;: 7982,
+            &quot;homozygote_count&quot;: 806,
+            &quot;id&quot;: &quot;fin_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 572,
+            &quot;an&quot;: 910,
+            &quot;homozygote_count&quot;: 186,
+            &quot;id&quot;: &quot;ami&quot;
+          },
+          {
+            &quot;ac&quot;: 295,
+            &quot;an&quot;: 468,
+            &quot;homozygote_count&quot;: 97,
+            &quot;id&quot;: &quot;ami_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 277,
+            &quot;an&quot;: 442,
+            &quot;homozygote_count&quot;: 89,
+            &quot;id&quot;: &quot;ami_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 1439,
+            &quot;an&quot;: 5162,
+            &quot;homozygote_count&quot;: 207,
+            &quot;id&quot;: &quot;eas&quot;
+          },
+          {
+            &quot;ac&quot;: 641,
+            &quot;an&quot;: 2266,
+            &quot;homozygote_count&quot;: 95,
+            &quot;id&quot;: &quot;eas_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 798,
+            &quot;an&quot;: 2896,
+            &quot;homozygote_count&quot;: 112,
+            &quot;id&quot;: &quot;eas_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 204,
+            &quot;an&quot;: 294,
+            &quot;homozygote_count&quot;: 73,
+            &quot;id&quot;: &quot;mid&quot;
+          },
+          {
+            &quot;ac&quot;: 99,
+            &quot;an&quot;: 144,
+            &quot;homozygote_count&quot;: 36,
+            &quot;id&quot;: &quot;mid_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 105,
+            &quot;an&quot;: 150,
+            &quot;homozygote_count&quot;: 37,
+            &quot;id&quot;: &quot;mid_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 1831,
+            &quot;an&quot;: 4820,
+            &quot;homozygote_count&quot;: 371,
+            &quot;id&quot;: &quot;sas&quot;
+          },
+          {
+            &quot;ac&quot;: 454,
+            &quot;an&quot;: 1150,
+            &quot;homozygote_count&quot;: 92,
+            &quot;id&quot;: &quot;sas_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 1377,
+            &quot;an&quot;: 3670,
+            &quot;homozygote_count&quot;: 279,
+            &quot;id&quot;: &quot;sas_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 1576,
+            &quot;an&quot;: 3470,
+            &quot;homozygote_count&quot;: 363,
+            &quot;id&quot;: &quot;asj&quot;
+          },
+          {
+            &quot;ac&quot;: 845,
+            &quot;an&quot;: 1868,
+            &quot;homozygote_count&quot;: 195,
+            &quot;id&quot;: &quot;asj_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 731,
+            &quot;an&quot;: 1602,
+            &quot;homozygote_count&quot;: 168,
+            &quot;id&quot;: &quot;asj_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 31304,
+            &quot;an&quot;: 41454,
+            &quot;homozygote_count&quot;: 11859,
+            &quot;id&quot;: &quot;afr&quot;
+          },
+          {
+            &quot;ac&quot;: 16653,
+            &quot;an&quot;: 22106,
+            &quot;homozygote_count&quot;: 6307,
+            &quot;id&quot;: &quot;afr_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 14651,
+            &quot;an&quot;: 19348,
+            &quot;homozygote_count&quot;: 5552,
+            &quot;id&quot;: &quot;afr_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 33046,
+            &quot;an&quot;: 67914,
+            &quot;homozygote_count&quot;: 8078,
+            &quot;id&quot;: &quot;nfe&quot;
+          },
+          {
+            &quot;ac&quot;: 19206,
+            &quot;an&quot;: 39284,
+            &quot;homozygote_count&quot;: 4705,
+            &quot;id&quot;: &quot;nfe_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 13840,
+            &quot;an&quot;: 28630,
+            &quot;homozygote_count&quot;: 3373,
+            &quot;id&quot;: &quot;nfe_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 43001,
+            &quot;an&quot;: 77684,
+            &quot;homozygote_count&quot;: 12661,
+            &quot;id&quot;: &quot;XX&quot;
+          },
+          {
+            &quot;ac&quot;: 39787,
+            &quot;an&quot;: 74284,
+            &quot;homozygote_count&quot;: 11441,
+            &quot;id&quot;: &quot;XY&quot;
+          },
+          {
+            &quot;ac&quot;: 9,
+            &quot;an&quot;: 54,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:japanese&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 16,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:japanese_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 6,
+            &quot;an&quot;: 38,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:japanese_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 13,
+            &quot;an&quot;: 34,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:adygei&quot;
+          },
+          {
+            &quot;ac&quot;: 10,
+            &quot;an&quot;: 20,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:adygei_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 14,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:adygei_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 9,
+            &quot;an&quot;: 28,
+            &quot;homozygote_count&quot;: 2,
+            &quot;id&quot;: &quot;hgdp:orcadian&quot;
+          },
+          {
+            &quot;ac&quot;: 5,
+            &quot;an&quot;: 16,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:orcadian_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 4,
+            &quot;an&quot;: 12,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:orcadian_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 15,
+            &quot;an&quot;: 16,
+            &quot;homozygote_count&quot;: 7,
+            &quot;id&quot;: &quot;hgdp:bantusouthafrica&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 0,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:bantusouthafrica_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 15,
+            &quot;an&quot;: 16,
+            &quot;homozygote_count&quot;: 7,
+            &quot;id&quot;: &quot;hgdp:bantusouthafrica_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 5,
+            &quot;an&quot;: 50,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:yakut&quot;
+          },
+          {
+            &quot;ac&quot;: 2,
+            &quot;an&quot;: 14,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:yakut_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 36,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:yakut_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 20,
+            &quot;an&quot;: 66,
+            &quot;homozygote_count&quot;: 3,
+            &quot;id&quot;: &quot;hgdp:han&quot;
+          },
+          {
+            &quot;ac&quot;: 11,
+            &quot;an&quot;: 36,
+            &quot;homozygote_count&quot;: 2,
+            &quot;id&quot;: &quot;hgdp:han_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 9,
+            &quot;an&quot;: 30,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:han_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 12,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:uygur&quot;
+          },
+          {
+            &quot;ac&quot;: 1,
+            &quot;an&quot;: 4,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:uygur_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 2,
+            &quot;an&quot;: 8,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:uygur_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 23,
+            &quot;an&quot;: 46,
+            &quot;homozygote_count&quot;: 6,
+            &quot;id&quot;: &quot;hgdp:balochi&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 0,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:balochi_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 23,
+            &quot;an&quot;: 46,
+            &quot;homozygote_count&quot;: 6,
+            &quot;id&quot;: &quot;hgdp:balochi_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 57,
+            &quot;an&quot;: 84,
+            &quot;homozygote_count&quot;: 22,
+            &quot;id&quot;: &quot;hgdp:bedouin&quot;
+          },
+          {
+            &quot;ac&quot;: 22,
+            &quot;an&quot;: 34,
+            &quot;homozygote_count&quot;: 8,
+            &quot;id&quot;: &quot;hgdp:bedouin_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 35,
+            &quot;an&quot;: 50,
+            &quot;homozygote_count&quot;: 14,
+            &quot;id&quot;: &quot;hgdp:bedouin_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 20,
+            &quot;an&quot;: 50,
+            &quot;homozygote_count&quot;: 4,
+            &quot;id&quot;: &quot;hgdp:russian&quot;
+          },
+          {
+            &quot;ac&quot;: 10,
+            &quot;an&quot;: 18,
+            &quot;homozygote_count&quot;: 2,
+            &quot;id&quot;: &quot;hgdp:russian_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 10,
+            &quot;an&quot;: 32,
+            &quot;homozygote_count&quot;: 2,
+            &quot;id&quot;: &quot;hgdp:russian_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 18,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:daur&quot;
+          },
+          {
+            &quot;ac&quot;: 1,
+            &quot;an&quot;: 4,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:daur_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 2,
+            &quot;an&quot;: 14,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:daur_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 2,
+            &quot;an&quot;: 22,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:pima&quot;
+          },
+          {
+            &quot;ac&quot;: 2,
+            &quot;an&quot;: 10,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:pima_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 12,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:pima_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 5,
+            &quot;an&quot;: 16,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:hezhen&quot;
+          },
+          {
+            &quot;ac&quot;: 2,
+            &quot;an&quot;: 4,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:hezhen_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 12,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:hezhen_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 39,
+            &quot;an&quot;: 44,
+            &quot;homozygote_count&quot;: 17,
+            &quot;id&quot;: &quot;hgdp:biaka&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 0,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:biaka_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 39,
+            &quot;an&quot;: 44,
+            &quot;homozygote_count&quot;: 17,
+            &quot;id&quot;: &quot;hgdp:biaka_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 7,
+            &quot;an&quot;: 20,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:miao&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 6,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:miao_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 4,
+            &quot;an&quot;: 14,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:miao_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 11,
+            &quot;an&quot;: 44,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:sindhi&quot;
+          },
+          {
+            &quot;ac&quot;: 1,
+            &quot;an&quot;: 8,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:sindhi_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 10,
+            &quot;an&quot;: 36,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:sindhi_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 2,
+            &quot;an&quot;: 20,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:northernhan&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 4,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:northernhan_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 2,
+            &quot;an&quot;: 16,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:northernhan_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 4,
+            &quot;an&quot;: 16,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:oroqen&quot;
+          },
+          {
+            &quot;ac&quot;: 1,
+            &quot;an&quot;: 6,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:oroqen_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 10,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:oroqen_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 11,
+            &quot;an&quot;: 12,
+            &quot;homozygote_count&quot;: 5,
+            &quot;id&quot;: &quot;hgdp:san&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 0,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:san_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 11,
+            &quot;an&quot;: 12,
+            &quot;homozygote_count&quot;: 5,
+            &quot;id&quot;: &quot;hgdp:san_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 9,
+            &quot;an&quot;: 20,
+            &quot;homozygote_count&quot;: 3,
+            &quot;id&quot;: &quot;hgdp:tu&quot;
+          },
+          {
+            &quot;ac&quot;: 2,
+            &quot;an&quot;: 6,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:tu_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 7,
+            &quot;an&quot;: 14,
+            &quot;homozygote_count&quot;: 2,
+            &quot;id&quot;: &quot;hgdp:tu_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 11,
+            &quot;an&quot;: 16,
+            &quot;homozygote_count&quot;: 5,
+            &quot;id&quot;: &quot;hgdp:tuscan&quot;
+          },
+          {
+            &quot;ac&quot;: 1,
+            &quot;an&quot;: 4,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:tuscan_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 10,
+            &quot;an&quot;: 12,
+            &quot;homozygote_count&quot;: 5,
+            &quot;id&quot;: &quot;hgdp:tuscan_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 24,
+            &quot;an&quot;: 24,
+            &quot;homozygote_count&quot;: 12,
+            &quot;id&quot;: &quot;hgdp:mbuti&quot;
+          },
+          {
+            &quot;ac&quot;: 4,
+            &quot;an&quot;: 4,
+            &quot;homozygote_count&quot;: 2,
+            &quot;id&quot;: &quot;hgdp:mbuti_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 20,
+            &quot;an&quot;: 20,
+            &quot;homozygote_count&quot;: 10,
+            &quot;id&quot;: &quot;hgdp:mbuti_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 54,
+            &quot;an&quot;: 76,
+            &quot;homozygote_count&quot;: 18,
+            &quot;id&quot;: &quot;hgdp:palestinian&quot;
+          },
+          {
+            &quot;ac&quot;: 34,
+            &quot;an&quot;: 50,
+            &quot;homozygote_count&quot;: 11,
+            &quot;id&quot;: &quot;hgdp:palestinian_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 20,
+            &quot;an&quot;: 26,
+            &quot;homozygote_count&quot;: 7,
+            &quot;id&quot;: &quot;hgdp:palestinian_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 7,
+            &quot;an&quot;: 20,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:tujia&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 2,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:tujia_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 7,
+            &quot;an&quot;: 18,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:tujia_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 44,
+            &quot;an&quot;: 70,
+            &quot;homozygote_count&quot;: 13,
+            &quot;id&quot;: &quot;hgdp:druze&quot;
+          },
+          {
+            &quot;ac&quot;: 31,
+            &quot;an&quot;: 48,
+            &quot;homozygote_count&quot;: 10,
+            &quot;id&quot;: &quot;hgdp:druze_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 13,
+            &quot;an&quot;: 22,
+            &quot;homozygote_count&quot;: 3,
+            &quot;id&quot;: &quot;hgdp:druze_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 15,
+            &quot;an&quot;: 48,
+            &quot;homozygote_count&quot;: 4,
+            &quot;id&quot;: &quot;hgdp:pathan&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 10,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:pathan_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 12,
+            &quot;an&quot;: 38,
+            &quot;homozygote_count&quot;: 4,
+            &quot;id&quot;: &quot;hgdp:pathan_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 21,
+            &quot;an&quot;: 44,
+            &quot;homozygote_count&quot;: 4,
+            &quot;id&quot;: &quot;hgdp:basque&quot;
+          },
+          {
+            &quot;ac&quot;: 7,
+            &quot;an&quot;: 14,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:basque_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 14,
+            &quot;an&quot;: 30,
+            &quot;homozygote_count&quot;: 3,
+            &quot;id&quot;: &quot;hgdp:basque_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 16,
+            &quot;an&quot;: 44,
+            &quot;homozygote_count&quot;: 3,
+            &quot;id&quot;: &quot;hgdp:makrani&quot;
+          },
+          {
+            &quot;ac&quot;: 1,
+            &quot;an&quot;: 8,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:makrani_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 15,
+            &quot;an&quot;: 36,
+            &quot;homozygote_count&quot;: 3,
+            &quot;id&quot;: &quot;hgdp:makrani_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 11,
+            &quot;an&quot;: 48,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:burusho&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 8,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:burusho_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 8,
+            &quot;an&quot;: 40,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:burusho_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 4,
+            &quot;an&quot;: 20,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:mongolian&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 6,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:mongolian_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 4,
+            &quot;an&quot;: 14,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:mongolian_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 7,
+            &quot;an&quot;: 22,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:bougainville&quot;
+          },
+          {
+            &quot;ac&quot;: 4,
+            &quot;an&quot;: 14,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:bougainville_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 8,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:bougainville_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 2,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:papuansepik&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 2,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:papuansepik_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 0,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:papuansepik_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 4,
+            &quot;an&quot;: 20,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:yi&quot;
+          },
+          {
+            &quot;ac&quot;: 1,
+            &quot;an&quot;: 2,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:yi_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 18,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:yi_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 14,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:naxi&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 4,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:naxi_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 10,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:naxi_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 2,
+            &quot;an&quot;: 10,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:lahu&quot;
+          },
+          {
+            &quot;ac&quot;: 1,
+            &quot;an&quot;: 2,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:lahu_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 1,
+            &quot;an&quot;: 8,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:lahu_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 26,
+            &quot;an&quot;: 54,
+            &quot;homozygote_count&quot;: 5,
+            &quot;id&quot;: &quot;hgdp:sardinian&quot;
+          },
+          {
+            &quot;ac&quot;: 13,
+            &quot;an&quot;: 24,
+            &quot;homozygote_count&quot;: 3,
+            &quot;id&quot;: &quot;hgdp:sardinian_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 13,
+            &quot;an&quot;: 30,
+            &quot;homozygote_count&quot;: 2,
+            &quot;id&quot;: &quot;hgdp:sardinian_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 20,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:karitiana&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 12,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:karitiana_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 8,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:karitiana_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 42,
+            &quot;an&quot;: 50,
+            &quot;homozygote_count&quot;: 18,
+            &quot;id&quot;: &quot;hgdp:mozabite&quot;
+          },
+          {
+            &quot;ac&quot;: 14,
+            &quot;an&quot;: 14,
+            &quot;homozygote_count&quot;: 7,
+            &quot;id&quot;: &quot;hgdp:mozabite_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 28,
+            &quot;an&quot;: 36,
+            &quot;homozygote_count&quot;: 11,
+            &quot;id&quot;: &quot;hgdp:mozabite_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 34,
+            &quot;an&quot;: 42,
+            &quot;homozygote_count&quot;: 14,
+            &quot;id&quot;: &quot;hgdp:yoruba&quot;
+          },
+          {
+            &quot;ac&quot;: 16,
+            &quot;an&quot;: 20,
+            &quot;homozygote_count&quot;: 7,
+            &quot;id&quot;: &quot;hgdp:yoruba_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 18,
+            &quot;an&quot;: 22,
+            &quot;homozygote_count&quot;: 7,
+            &quot;id&quot;: &quot;hgdp:yoruba_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 5,
+            &quot;an&quot;: 18,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:dai&quot;
+          },
+          {
+            &quot;ac&quot;: 1,
+            &quot;an&quot;: 6,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:dai_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 4,
+            &quot;an&quot;: 12,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:dai_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 12,
+            &quot;an&quot;: 22,
+            &quot;homozygote_count&quot;: 4,
+            &quot;id&quot;: &quot;hgdp:bergamoitalian&quot;
+          },
+          {
+            &quot;ac&quot;: 5,
+            &quot;an&quot;: 8,
+            &quot;homozygote_count&quot;: 2,
+            &quot;id&quot;: &quot;hgdp:bergamoitalian_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 7,
+            &quot;an&quot;: 14,
+            &quot;homozygote_count&quot;: 2,
+            &quot;id&quot;: &quot;hgdp:bergamoitalian_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 9,
+            &quot;an&quot;: 20,
+            &quot;homozygote_count&quot;: 2,
+            &quot;id&quot;: &quot;hgdp:cambodian&quot;
+          },
+          {
+            &quot;ac&quot;: 4,
+            &quot;an&quot;: 8,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:cambodian_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 5,
+            &quot;an&quot;: 12,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:cambodian_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 29,
+            &quot;an&quot;: 54,
+            &quot;homozygote_count&quot;: 6,
+            &quot;id&quot;: &quot;hgdp:french&quot;
+          },
+          {
+            &quot;ac&quot;: 17,
+            &quot;an&quot;: 32,
+            &quot;homozygote_count&quot;: 3,
+            &quot;id&quot;: &quot;hgdp:french_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 12,
+            &quot;an&quot;: 22,
+            &quot;homozygote_count&quot;: 3,
+            &quot;id&quot;: &quot;hgdp:french_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 35,
+            &quot;an&quot;: 40,
+            &quot;homozygote_count&quot;: 15,
+            &quot;id&quot;: &quot;hgdp:mandenka&quot;
+          },
+          {
+            &quot;ac&quot;: 13,
+            &quot;an&quot;: 14,
+            &quot;homozygote_count&quot;: 6,
+            &quot;id&quot;: &quot;hgdp:mandenka_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 22,
+            &quot;an&quot;: 26,
+            &quot;homozygote_count&quot;: 9,
+            &quot;id&quot;: &quot;hgdp:mandenka_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 14,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:surui&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 8,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:surui_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 6,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:surui_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 20,
+            &quot;an&quot;: 46,
+            &quot;homozygote_count&quot;: 5,
+            &quot;id&quot;: &quot;hgdp:brahui&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 0,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:brahui_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 20,
+            &quot;an&quot;: 46,
+            &quot;homozygote_count&quot;: 5,
+            &quot;id&quot;: &quot;hgdp:brahui_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 11,
+            &quot;an&quot;: 32,
+            &quot;homozygote_count&quot;: 2,
+            &quot;id&quot;: &quot;hgdp:hazara&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 0,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:hazara_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 11,
+            &quot;an&quot;: 32,
+            &quot;homozygote_count&quot;: 2,
+            &quot;id&quot;: &quot;hgdp:hazara_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 15,
+            &quot;an&quot;: 42,
+            &quot;homozygote_count&quot;: 2,
+            &quot;id&quot;: &quot;hgdp:kalash&quot;
+          },
+          {
+            &quot;ac&quot;: 5,
+            &quot;an&quot;: 8,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:kalash_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 10,
+            &quot;an&quot;: 34,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:kalash_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 1,
+            &quot;an&quot;: 4,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:papuanhighlands&quot;
+          },
+          {
+            &quot;ac&quot;: 1,
+            &quot;an&quot;: 2,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:papuanhighlands_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 2,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:papuanhighlands_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 18,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:xibo&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 2,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:xibo_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 16,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:xibo_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 6,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:colombian&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 4,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:colombian_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 0,
+            &quot;an&quot;: 2,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:colombian_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 15,
+            &quot;an&quot;: 20,
+            &quot;homozygote_count&quot;: 6,
+            &quot;id&quot;: &quot;hgdp:bantukenya&quot;
+          },
+          {
+            &quot;ac&quot;: 2,
+            &quot;an&quot;: 2,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;hgdp:bantukenya_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 13,
+            &quot;an&quot;: 18,
+            &quot;homozygote_count&quot;: 5,
+            &quot;id&quot;: &quot;hgdp:bantukenya_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 6,
+            &quot;an&quot;: 18,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:she&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 6,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:she_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 3,
+            &quot;an&quot;: 12,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:she_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 11,
+            &quot;an&quot;: 38,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:maya&quot;
+          },
+          {
+            &quot;ac&quot;: 10,
+            &quot;an&quot;: 34,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:maya_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 1,
+            &quot;an&quot;: 4,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;hgdp:maya_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 270,
+            &quot;an&quot;: 588,
+            &quot;homozygote_count&quot;: 72,
+            &quot;id&quot;: &quot;hgdp:XX&quot;
+          },
+          {
+            &quot;ac&quot;: 494,
+            &quot;an&quot;: 1120,
+            &quot;homozygote_count&quot;: 143,
+            &quot;id&quot;: &quot;hgdp:XY&quot;
+          },
+          {
+            &quot;ac&quot;: 155,
+            &quot;an&quot;: 206,
+            &quot;homozygote_count&quot;: 60,
+            &quot;id&quot;: &quot;1kg:esn&quot;
+          },
+          {
+            &quot;ac&quot;: 67,
+            &quot;an&quot;: 94,
+            &quot;homozygote_count&quot;: 26,
+            &quot;id&quot;: &quot;1kg:esn_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 88,
+            &quot;an&quot;: 112,
+            &quot;homozygote_count&quot;: 34,
+            &quot;id&quot;: &quot;1kg:esn_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 90,
+            &quot;an&quot;: 198,
+            &quot;homozygote_count&quot;: 20,
+            &quot;id&quot;: &quot;1kg:pur&quot;
+          },
+          {
+            &quot;ac&quot;: 40,
+            &quot;an&quot;: 94,
+            &quot;homozygote_count&quot;: 8,
+            &quot;id&quot;: &quot;1kg:pur_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 50,
+            &quot;an&quot;: 104,
+            &quot;homozygote_count&quot;: 12,
+            &quot;id&quot;: &quot;1kg:pur_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 69,
+            &quot;an&quot;: 192,
+            &quot;homozygote_count&quot;: 11,
+            &quot;id&quot;: &quot;1kg:pjl&quot;
+          },
+          {
+            &quot;ac&quot;: 32,
+            &quot;an&quot;: 92,
+            &quot;homozygote_count&quot;: 4,
+            &quot;id&quot;: &quot;1kg:pjl_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 37,
+            &quot;an&quot;: 100,
+            &quot;homozygote_count&quot;: 7,
+            &quot;id&quot;: &quot;1kg:pjl_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 85,
+            &quot;an&quot;: 188,
+            &quot;homozygote_count&quot;: 19,
+            &quot;id&quot;: &quot;1kg:clm&quot;
+          },
+          {
+            &quot;ac&quot;: 47,
+            &quot;an&quot;: 102,
+            &quot;homozygote_count&quot;: 11,
+            &quot;id&quot;: &quot;1kg:clm_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 38,
+            &quot;an&quot;: 86,
+            &quot;homozygote_count&quot;: 8,
+            &quot;id&quot;: &quot;1kg:clm_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 38,
+            &quot;an&quot;: 204,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;1kg:jpt&quot;
+          },
+          {
+            &quot;ac&quot;: 24,
+            &quot;an&quot;: 92,
+            &quot;homozygote_count&quot;: 1,
+            &quot;id&quot;: &quot;1kg:jpt_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 14,
+            &quot;an&quot;: 112,
+            &quot;homozygote_count&quot;: 0,
+            &quot;id&quot;: &quot;1kg:jpt_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 61,
+            &quot;an&quot;: 204,
+            &quot;homozygote_count&quot;: 10,
+            &quot;id&quot;: &quot;1kg:chb&quot;
+          },
+          {
+            &quot;ac&quot;: 32,
+            &quot;an&quot;: 114,
+            &quot;homozygote_count&quot;: 5,
+            &quot;id&quot;: &quot;1kg:chb_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 29,
+            &quot;an&quot;: 90,
+            &quot;homozygote_count&quot;: 5,
+            &quot;id&quot;: &quot;1kg:chb_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 88,
+            &quot;an&quot;: 196,
+            &quot;homozygote_count&quot;: 21,
+            &quot;id&quot;: &quot;1kg:stu&quot;
+          },
+          {
+            &quot;ac&quot;: 43,
+            &quot;an&quot;: 84,
+            &quot;homozygote_count&quot;: 13,
+            &quot;id&quot;: &quot;1kg:stu_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 45,
+            &quot;an&quot;: 112,
+            &quot;homozygote_count&quot;: 8,
+            &quot;id&quot;: &quot;1kg:stu_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 79,
+            &quot;an&quot;: 204,
+            &quot;homozygote_count&quot;: 19,
+            &quot;id&quot;: &quot;1kg:itu&quot;
+          },
+          {
+            &quot;ac&quot;: 31,
+            &quot;an&quot;: 84,
+            &quot;homozygote_count&quot;: 7,
+            &quot;id&quot;: &quot;1kg:itu_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 48,
+            &quot;an&quot;: 120,
+            &quot;homozygote_count&quot;: 12,
+            &quot;id&quot;: &quot;1kg:itu_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 118,
+            &quot;an&quot;: 206,
+            &quot;homozygote_count&quot;: 36,
+            &quot;id&quot;: &quot;1kg:tsi&quot;
+          },
+          {
+            &quot;ac&quot;: 56,
+            &quot;an&quot;: 100,
+            &quot;homozygote_count&quot;: 17,
+            &quot;id&quot;: &quot;1kg:tsi_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 62,
+            &quot;an&quot;: 106,
+            &quot;homozygote_count&quot;: 19,
+            &quot;id&quot;: &quot;1kg:tsi_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 47,
+            &quot;an&quot;: 124,
+            &quot;homozygote_count&quot;: 6,
+            &quot;id&quot;: &quot;1kg:mxl&quot;
+          },
+          {
+            &quot;ac&quot;: 20,
+            &quot;an&quot;: 60,
+            &quot;homozygote_count&quot;: 3,
+            &quot;id&quot;: &quot;1kg:mxl_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 27,
+            &quot;an&quot;: 64,
+            &quot;homozygote_count&quot;: 3,
+            &quot;id&quot;: &quot;1kg:mxl_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 113,
+            &quot;an&quot;: 238,
+            &quot;homozygote_count&quot;: 29,
+            &quot;id&quot;: &quot;1kg:ceu&quot;
+          },
+          {
+            &quot;ac&quot;: 63,
+            &quot;an&quot;: 118,
+            &quot;homozygote_count&quot;: 19,
+            &quot;id&quot;: &quot;1kg:ceu_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 50,
+            &quot;an&quot;: 120,
+            &quot;homozygote_count&quot;: 10,
+            &quot;id&quot;: &quot;1kg:ceu_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 134,
+            &quot;an&quot;: 160,
+            &quot;homozygote_count&quot;: 59,
+            &quot;id&quot;: &quot;1kg:msl&quot;
+          },
+          {
+            &quot;ac&quot;: 67,
+            &quot;an&quot;: 80,
+            &quot;homozygote_count&quot;: 30,
+            &quot;id&quot;: &quot;1kg:msl_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 67,
+            &quot;an&quot;: 80,
+            &quot;homozygote_count&quot;: 29,
+            &quot;id&quot;: &quot;1kg:msl_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 76,
+            &quot;an&quot;: 198,
+            &quot;homozygote_count&quot;: 20,
+            &quot;id&quot;: &quot;1kg:beb&quot;
+          },
+          {
+            &quot;ac&quot;: 42,
+            &quot;an&quot;: 102,
+            &quot;homozygote_count&quot;: 11,
+            &quot;id&quot;: &quot;1kg:beb_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 34,
+            &quot;an&quot;: 96,
+            &quot;homozygote_count&quot;: 9,
+            &quot;id&quot;: &quot;1kg:beb_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 182,
+            &quot;an&quot;: 232,
+            &quot;homozygote_count&quot;: 68,
+            &quot;id&quot;: &quot;1kg:yri&quot;
+          },
+          {
+            &quot;ac&quot;: 92,
+            &quot;an&quot;: 114,
+            &quot;homozygote_count&quot;: 36,
+            &quot;id&quot;: &quot;1kg:yri_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 90,
+            &quot;an&quot;: 118,
+            &quot;homozygote_count&quot;: 32,
+            &quot;id&quot;: &quot;1kg:yri_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 87,
+            &quot;an&quot;: 196,
+            &quot;homozygote_count&quot;: 21,
+            &quot;id&quot;: &quot;1kg:fin&quot;
+          },
+          {
+            &quot;ac&quot;: 54,
+            &quot;an&quot;: 120,
+            &quot;homozygote_count&quot;: 14,
+            &quot;id&quot;: &quot;1kg:fin_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 33,
+            &quot;an&quot;: 76,
+            &quot;homozygote_count&quot;: 7,
+            &quot;id&quot;: &quot;1kg:fin_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 94,
+            &quot;an&quot;: 202,
+            &quot;homozygote_count&quot;: 20,
+            &quot;id&quot;: &quot;1kg:khv&quot;
+          },
+          {
+            &quot;ac&quot;: 55,
+            &quot;an&quot;: 108,
+            &quot;homozygote_count&quot;: 14,
+            &quot;id&quot;: &quot;1kg:khv_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 39,
+            &quot;an&quot;: 94,
+            &quot;homozygote_count&quot;: 6,
+            &quot;id&quot;: &quot;1kg:khv_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 78,
+            &quot;an&quot;: 176,
+            &quot;homozygote_count&quot;: 24,
+            &quot;id&quot;: &quot;1kg:cdx&quot;
+          },
+          {
+            &quot;ac&quot;: 37,
+            &quot;an&quot;: 92,
+            &quot;homozygote_count&quot;: 8,
+            &quot;id&quot;: &quot;1kg:cdx_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 41,
+            &quot;an&quot;: 84,
+            &quot;homozygote_count&quot;: 16,
+            &quot;id&quot;: &quot;1kg:cdx_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 151,
+            &quot;an&quot;: 172,
+            &quot;homozygote_count&quot;: 66,
+            &quot;id&quot;: &quot;1kg:lwk&quot;
+          },
+          {
+            &quot;ac&quot;: 79,
+            &quot;an&quot;: 92,
+            &quot;homozygote_count&quot;: 33,
+            &quot;id&quot;: &quot;1kg:lwk_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 72,
+            &quot;an&quot;: 80,
+            &quot;homozygote_count&quot;: 33,
+            &quot;id&quot;: &quot;1kg:lwk_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 129,
+            &quot;an&quot;: 184,
+            &quot;homozygote_count&quot;: 46,
+            &quot;id&quot;: &quot;1kg:acb&quot;
+          },
+          {
+            &quot;ac&quot;: 63,
+            &quot;an&quot;: 94,
+            &quot;homozygote_count&quot;: 21,
+            &quot;id&quot;: &quot;1kg:acb_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 66,
+            &quot;an&quot;: 90,
+            &quot;homozygote_count&quot;: 25,
+            &quot;id&quot;: &quot;1kg:acb_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 82,
+            &quot;an&quot;: 102,
+            &quot;homozygote_count&quot;: 35,
+            &quot;id&quot;: &quot;1kg:asw&quot;
+          },
+          {
+            &quot;ac&quot;: 44,
+            &quot;an&quot;: 56,
+            &quot;homozygote_count&quot;: 18,
+            &quot;id&quot;: &quot;1kg:asw_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 38,
+            &quot;an&quot;: 46,
+            &quot;homozygote_count&quot;: 17,
+            &quot;id&quot;: &quot;1kg:asw_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 103,
+            &quot;an&quot;: 208,
+            &quot;homozygote_count&quot;: 27,
+            &quot;id&quot;: &quot;1kg:ibs&quot;
+          },
+          {
+            &quot;ac&quot;: 56,
+            &quot;an&quot;: 104,
+            &quot;homozygote_count&quot;: 17,
+            &quot;id&quot;: &quot;1kg:ibs_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 47,
+            &quot;an&quot;: 104,
+            &quot;homozygote_count&quot;: 10,
+            &quot;id&quot;: &quot;1kg:ibs_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 82,
+            &quot;an&quot;: 174,
+            &quot;homozygote_count&quot;: 19,
+            &quot;id&quot;: &quot;1kg:gbr&quot;
+          },
+          {
+            &quot;ac&quot;: 40,
+            &quot;an&quot;: 84,
+            &quot;homozygote_count&quot;: 8,
+            &quot;id&quot;: &quot;1kg:gbr_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 42,
+            &quot;an&quot;: 90,
+            &quot;homozygote_count&quot;: 11,
+            &quot;id&quot;: &quot;1kg:gbr_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 40,
+            &quot;an&quot;: 170,
+            &quot;homozygote_count&quot;: 7,
+            &quot;id&quot;: &quot;1kg:pel&quot;
+          },
+          {
+            &quot;ac&quot;: 25,
+            &quot;an&quot;: 86,
+            &quot;homozygote_count&quot;: 4,
+            &quot;id&quot;: &quot;1kg:pel_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 15,
+            &quot;an&quot;: 84,
+            &quot;homozygote_count&quot;: 3,
+            &quot;id&quot;: &quot;1kg:pel_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 62,
+            &quot;an&quot;: 200,
+            &quot;homozygote_count&quot;: 11,
+            &quot;id&quot;: &quot;1kg:gih&quot;
+          },
+          {
+            &quot;ac&quot;: 29,
+            &quot;an&quot;: 92,
+            &quot;homozygote_count&quot;: 5,
+            &quot;id&quot;: &quot;1kg:gih_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 33,
+            &quot;an&quot;: 108,
+            &quot;homozygote_count&quot;: 6,
+            &quot;id&quot;: &quot;1kg:gih_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 52,
+            &quot;an&quot;: 204,
+            &quot;homozygote_count&quot;: 7,
+            &quot;id&quot;: &quot;1kg:chs&quot;
+          },
+          {
+            &quot;ac&quot;: 22,
+            &quot;an&quot;: 102,
+            &quot;homozygote_count&quot;: 3,
+            &quot;id&quot;: &quot;1kg:chs_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 30,
+            &quot;an&quot;: 102,
+            &quot;homozygote_count&quot;: 4,
+            &quot;id&quot;: &quot;1kg:chs_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 176,
+            &quot;an&quot;: 230,
+            &quot;homozygote_count&quot;: 65,
+            &quot;id&quot;: &quot;1kg:gwd&quot;
+          },
+          {
+            &quot;ac&quot;: 89,
+            &quot;an&quot;: 116,
+            &quot;homozygote_count&quot;: 34,
+            &quot;id&quot;: &quot;1kg:gwd_XX&quot;
+          },
+          {
+            &quot;ac&quot;: 87,
+            &quot;an&quot;: 114,
+            &quot;homozygote_count&quot;: 31,
+            &quot;id&quot;: &quot;1kg:gwd_XY&quot;
+          },
+          {
+            &quot;ac&quot;: 1249,
+            &quot;an&quot;: 2476,
+            &quot;homozygote_count&quot;: 370,
+            &quot;id&quot;: &quot;1kg:XX&quot;
+          },
+          {
+            &quot;ac&quot;: 1222,
+            &quot;an&quot;: 2492,
+            &quot;homozygote_count&quot;: 357,
+            &quot;id&quot;: &quot;1kg:XY&quot;
+          }
+        ]
+      },
+      &quot;pos&quot;: 4206754,
+      &quot;ref&quot;: &quot;TC&quot;,
+      &quot;reference_genome&quot;: &quot;GRCh38&quot;,
+      &quot;variant_id&quot;: &quot;16-4206754-TC-T&quot;
+    },
+    &quot;variant_entry&quot;: {
+      &quot;alt&quot;: &quot;T&quot;,
+      &quot;b37VariantId&quot;: &quot;16_4256755_TC_T_b37&quot;,
+      &quot;chromosome&quot;: &quot;chr16&quot;,
+      &quot;datasetId&quot;: &quot;gtex_v8&quot;,
+      &quot;maf01&quot;: true,
+      &quot;pos&quot;: 4206754,
+      &quot;ref&quot;: &quot;TC&quot;,
+      &quot;shorthand&quot;: null,
+      &quot;snpId&quot;: &quot;rs58255304&quot;,
+      &quot;snpIdUpper&quot;: &quot;RS58255304&quot;,
+      &quot;variantId&quot;: &quot;chr16_4206754_TC_T_b38&quot;
+    },
+    &quot;variant_id&quot;: &quot;16-4206754-TC-T&quot;
+  }
+}</pre></details>
+</section>
+
+<section class="card">
+  <div class="head">
+    <div>
+      <div class="eyebrow">Catalog I, Chapter VIII-IV · CAT1-CH8-04</div>
+      <h2>The human noncoding RNA LINC03112 may encode a peptide conserved across jawed vertebrates</h2>
+      <p class="claim">The predicted 42-residue peptide is identical in humans, zebrafish and hundreds of other vertebrate species, although the DNA that specifies it has diverged.</p>
+    </div>
+    <div class="verdict pass">PASS</div>
+  </div>
+  <p><span class="withheld">Badge withheld — online seal required for PASS</span></p>
+  <dl class="meta">
+    <dt>Receipt hash</dt><dd><code>b29bca9723c35d2bf6459b88d7a63f8945a1b2b8a071f6819cf7e02219c703e4</code></dd>
+    <dt>Content hash</dt><dd><code>4aad2bbd66b956876b21882e859d8fdbc35c31a98ee2becb954c7f11b1351702</code></dd>
+    <dt>Authority / promotion</dt><dd>NONE / HOLD · research-only, non-clinical</dd>
+    <dt>Signer mode</dt><dd>EPHEMERAL_LOCAL_DEV</dd>
+    <dt>Verdict scope</dt><dd>SEQUENCE_SUBSET_4_TAXA_NO_TRANSLATION_EVIDENCE</dd>
+    <dt>Seal status</dt><dd>OFFLINE_LOCAL_SIGNED</dd>
+    <dt>Evidence digest</dt><dd><code>ac9035407a9ee299bbbdc773c97e11cecf517b1b68be51e97568c99af3c8f2a9</code></dd>
+    <dt>Receipt verification</dt><dd>True</dd>
+  </dl>
+  <h3>Gate-by-gate verdict</h3>
+  <table>
+    <thead><tr><th>Gate</th><th>Name</th><th>Status</th><th>Metric</th><th>Observed</th><th>Threshold</th><th>Counterexample / evidence</th></tr></thead>
+    <tbody><tr><td>G1</td><td>Schema &amp; Grounding Gate</td><td class="pass">PASS</td><td>grounding_fields_present</td><td>1</td><td>1</td><td><pre>{}</pre></td></tr><tr><td>G2</td><td>Shuffled-Label Null Gate</td><td class="pass">PASS</td><td>codon_permutation_p_value</td><td>0.00497512</td><td>0.01</td><td><pre>{}</pre></td></tr><tr><td>G3</td><td>Domain-Shift Stress Gate</td><td class="pass">PASS</td><td>min_cross_lineage_codon_identity</td><td>1</td><td>0.9</td><td><pre>{}</pre></td></tr><tr><td>G4</td><td>Subgroup &amp; Confounder Invariance Gate</td><td class="pass">PASS</td><td>subgroup_identity_spread</td><td>0</td><td>0.05</td><td><pre>{}</pre></td></tr><tr><td>G5</td><td>Independent Replay &amp; Determinism Gate</td><td class="pass">PASS</td><td>replay_digest_match</td><td>1</td><td>1</td><td><pre>{}</pre></td></tr></tbody>
+  </table>
+  <details><summary>Parsed evidence summary</summary><pre>{
+  &quot;codon_permutation&quot;: {
+    &quot;dnds_rows&quot;: [
+      {
+        &quot;dN&quot;: 0.0,
+        &quot;dN_dS&quot;: 0.0,
+        &quot;dS&quot;: 0.9775280898876406,
+        &quot;label&quot;: &quot;zebrafish&quot;,
+        &quot;nonsyn_diff&quot;: 0.0,
+        &quot;nonsyn_sites&quot;: 96.33333333333336,
+        &quot;species&quot;: &quot;danio_rerio&quot;,
+        &quot;syn_diff&quot;: 29.0,
+        &quot;syn_sites&quot;: 29.66666666666666
+      },
+      {
+        &quot;dN&quot;: 0.0,
+        &quot;dN_dS&quot;: 0.0,
+        &quot;dS&quot;: 0.33149171270718236,
+        &quot;label&quot;: &quot;chicken&quot;,
+        &quot;nonsyn_diff&quot;: 0.0,
+        &quot;nonsyn_sites&quot;: 95.83333333333337,
+        &quot;species&quot;: &quot;gallus_gallus&quot;,
+        &quot;syn_diff&quot;: 10.0,
+        &quot;syn_sites&quot;: 30.166666666666664
+      },
+      {
+        &quot;dN&quot;: 0.0,
+        &quot;dN_dS&quot;: 0.0,
+        &quot;dS&quot;: 0.2983425414364641,
+        &quot;label&quot;: &quot;platypus&quot;,
+        &quot;nonsyn_diff&quot;: 0.0,
+        &quot;nonsyn_sites&quot;: 95.83333333333336,
+        &quot;species&quot;: &quot;ornithorhynchus_anatinus&quot;,
+        &quot;syn_diff&quot;: 9.0,
+        &quot;syn_sites&quot;: 30.166666666666664
+      },
+      {
+        &quot;dN&quot;: 0.0,
+        &quot;dN_dS&quot;: 0.0,
+        &quot;dS&quot;: 0.23463687150837992,
+        &quot;label&quot;: &quot;lizard&quot;,
+        &quot;nonsyn_diff&quot;: 0.0,
+        &quot;nonsyn_sites&quot;: 96.1666666666667,
+        &quot;species&quot;: &quot;anolis_carolinensis&quot;,
+        &quot;syn_diff&quot;: 7.0,
+        &quot;syn_sites&quot;: 29.83333333333333
+      }
+    ],
+    &quot;max_dnds&quot;: 0.0,
+    &quot;mean_dnds&quot;: 0.0,
+    &quot;n_perm&quot;: 200,
+    &quot;null_max_identity&quot;: 0.16666666666666666,
+    &quot;null_mean_identity&quot;: 0.09880952380952379,
+    &quot;observed_mean_identity&quot;: 1.0,
+    &quot;p_value&quot;: 0.004975124378109453,
+    &quot;seed&quot;: 2026
+  },
+  &quot;limitations&quot;: [
+    &quot;Four representative orthologs were tested, not the hundreds claimed in the catalog entry.&quot;,
+    &quot;No experimental peptide evidence was downloaded; this is sequence-level computational falsification only.&quot;,
+    &quot;G3 tests 4-taxon codon/peptide identity only, not proteomics or translation evidence.&quot;
+  ],
+  &quot;summary&quot;: {
+    &quot;ensembl_gene&quot;: {
+      &quot;biotype&quot;: &quot;lncRNA&quot;,
+      &quot;canonical_transcript&quot;: &quot;ENST00000686824.2&quot;,
+      &quot;display_name&quot;: &quot;LINC03112&quot;,
+      &quot;end&quot;: 2609292,
+      &quot;id&quot;: &quot;ENSG00000289007&quot;,
+      &quot;seq_region_name&quot;: &quot;X&quot;,
+      &quot;start&quot;: 2566022,
+      &quot;strand&quot;: -1
+    },
+    &quot;human_orf&quot;: {
+      &quot;codons&quot;: [
+        &quot;ATG&quot;,
+        &quot;CAG&quot;,
+        &quot;TCT&quot;,
+        &quot;CTC&quot;,
+        &quot;ATC&quot;,
+        &quot;TCG&quot;,
+        &quot;CCG&quot;,
+        &quot;GTG&quot;,
+        &quot;ACC&quot;,
+        &quot;AAG&quot;,
+        &quot;GCG&quot;,
+        &quot;ATC&quot;,
+        &quot;CTG&quot;,
+        &quot;GTG&quot;,
+        &quot;GCC&quot;,
+        &quot;CTC&quot;,
+        &quot;TTC&quot;,
+        &quot;ATC&quot;,
+        &quot;TTC&quot;,
+        &quot;GCC&quot;,
+        &quot;ATC&quot;,
+        &quot;CTC&quot;,
+        &quot;CTC&quot;,
+        &quot;ATC&quot;,
+        &quot;CTC&quot;,
+        &quot;TAC&quot;,
+        &quot;GTG&quot;,
+        &quot;ATC&quot;,
+        &quot;CTC&quot;,
+        &quot;TGG&quot;,
+        &quot;TAC&quot;,
+        &quot;ATC&quot;,
+        &quot;TGC&quot;,
+        &quot;CGC&quot;,
+        &quot;GAT&quot;,
+        &quot;GTG&quot;,
+        &quot;GAC&quot;,
+        &quot;TGT&quot;,
+        &quot;GAC&quot;,
+        &quot;CAC&quot;,
+        &quot;GGC&quot;,
+        &quot;ATC&quot;
+      ],
+      &quot;dna&quot;: &quot;ATGCAGTCTCTCATCTCGCCGGTGACCAAGGCGATCCTGGTGGCCCTCTTCATCTTCGCCATCCTCCTCATCCTCTACGTGATCCTCTGGTACATCTGCCGCGATGTGGACTGTGACCACGGCATCTGA&quot;,
+      &quot;frame&quot;: 0,
+      &quot;offset&quot;: 0,
+      &quot;peptide&quot;: &quot;MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI&quot;,
+      &quot;stop_codon&quot;: &quot;TGA&quot;,
+      &quot;strand&quot;: &quot;-&quot;
+    },
+    &quot;human_peptide&quot;: &quot;MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI&quot;,
+    &quot;human_sequence_dna&quot;: &quot;TCAGATGCCGTGGTCACAGTCCACATCGCGGCAGATGTACCAGAGGATCACGTAGAGGATGAGGAGGATGGCGAAGATGAAGAGGGCCACCAGGATCGCCTTGGTCACCGGCGAGATGAGAGACTGCAT&quot;,
+    &quot;ncbi_gene&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_000001405.40-RS_2026_11&quot;,
+      &quot;annotation_release_date&quot;: &quot;2026-11-07&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_000001405.40&quot;,
+      &quot;assembly_name&quot;: &quot;GRCh38.p14&quot;,
+      &quot;begin&quot;: &quot;2566029&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;X&quot;,
+        &quot;Y&quot;
+      ],
+      &quot;description&quot;: &quot;long independently transcribed non-coding RNA 3112&quot;,
+      &quot;end&quot;: &quot;2609167&quot;,
+      &quot;gene_groups&quot;: [],
+      &quot;gene_id&quot;: &quot;101928092&quot;,
+      &quot;genomic_accession&quot;: &quot;NC_000023.11&quot;,
+      &quot;location_orientation&quot;: &quot;minus&quot;,
+      &quot;orientation&quot;: &quot;minus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: null,
+      &quot;sequence_name&quot;: &quot;X&quot;,
+      &quot;symbol&quot;: &quot;LINC03112&quot;,
+      &quot;tax_id&quot;: &quot;9606&quot;,
+      &quot;taxname&quot;: &quot;Homo sapiens&quot;,
+      &quot;transcript_count&quot;: 4,
+      &quot;transcript_type_counts&quot;: [
+        {
+          &quot;count&quot;: 4,
+          &quot;type&quot;: &quot;NON_CODING&quot;
+        }
+      ],
+      &quot;type&quot;: &quot;ncRNA&quot;
+    },
+    &quot;ortholog_errors&quot;: [],
+    &quot;orthologs&quot;: [
+      {
+        &quot;chrom&quot;: &quot;1&quot;,
+        &quot;codons&quot;: [
+          &quot;ATG&quot;,
+          &quot;CAG&quot;,
+          &quot;TCT&quot;,
+          &quot;TTA&quot;,
+          &quot;ATA&quot;,
+          &quot;TCC&quot;,
+          &quot;CCA&quot;,
+          &quot;GTC&quot;,
+          &quot;ACC&quot;,
+          &quot;AAA&quot;,
+          &quot;GCA&quot;,
+          &quot;ATA&quot;,
+          &quot;CTG&quot;,
+          &quot;GTT&quot;,
+          &quot;GCA&quot;,
+          &quot;CTG&quot;,
+          &quot;TTT&quot;,
+          &quot;ATT&quot;,
+          &quot;TTT&quot;,
+          &quot;GCG&quot;,
+          &quot;ATT&quot;,
+          &quot;CTG&quot;,
+          &quot;CTC&quot;,
+          &quot;ATT&quot;,
+          &quot;TTG&quot;,
+          &quot;TAC&quot;,
+          &quot;GTG&quot;,
+          &quot;ATA&quot;,
+          &quot;TTA&quot;,
+          &quot;TGG&quot;,
+          &quot;TAT&quot;,
+          &quot;ATA&quot;,
+          &quot;TGT&quot;,
+          &quot;CGA&quot;,
+          &quot;GAT&quot;,
+          &quot;GTG&quot;,
+          &quot;GAT&quot;,
+          &quot;TGT&quot;,
+          &quot;GAT&quot;,
+          &quot;CAC&quot;,
+          &quot;GGA&quot;,
+          &quot;ATT&quot;
+        ],
+        &quot;end&quot;: 33487375,
+        &quot;gene_id&quot;: &quot;ENSDARG00000079280&quot;,
+        &quot;identity&quot;: 1.0,
+        &quot;label&quot;: &quot;zebrafish&quot;,
+        &quot;ortholog_strand&quot;: &quot;+&quot;,
+        &quot;peptide&quot;: &quot;MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI&quot;,
+        &quot;region_end&quot;: 33497375,
+        &quot;region_start&quot;: 33323644,
+        &quot;species&quot;: &quot;danio_rerio&quot;,
+        &quot;start&quot;: 33383644,
+        &quot;strand&quot;: 1
+      },
+      {
+        &quot;chrom&quot;: &quot;1&quot;,
+        &quot;codons&quot;: [
+          &quot;ATG&quot;,
+          &quot;CAG&quot;,
+          &quot;TCC&quot;,
+          &quot;CTC&quot;,
+          &quot;ATC&quot;,
+          &quot;TCT&quot;,
+          &quot;CCG&quot;,
+          &quot;GTG&quot;,
+          &quot;ACC&quot;,
+          &quot;AAG&quot;,
+          &quot;GCT&quot;,
+          &quot;ATC&quot;,
+          &quot;CTG&quot;,
+          &quot;GTG&quot;,
+          &quot;GCT&quot;,
+          &quot;CTG&quot;,
+          &quot;TTC&quot;,
+          &quot;ATC&quot;,
+          &quot;TTC&quot;,
+          &quot;GCC&quot;,
+          &quot;ATC&quot;,
+          &quot;CTG&quot;,
+          &quot;CTG&quot;,
+          &quot;ATC&quot;,
+          &quot;CTC&quot;,
+          &quot;TAC&quot;,
+          &quot;GTG&quot;,
+          &quot;ATC&quot;,
+          &quot;CTC&quot;,
+          &quot;TGG&quot;,
+          &quot;TAC&quot;,
+          &quot;ATC&quot;,
+          &quot;TGC&quot;,
+          &quot;CGC&quot;,
+          &quot;GAT&quot;,
+          &quot;GTG&quot;,
+          &quot;GAT&quot;,
+          &quot;TGC&quot;,
+          &quot;GAC&quot;,
+          &quot;CAC&quot;,
+          &quot;GGG&quot;,
+          &quot;ATC&quot;
+        ],
+        &quot;end&quot;: 128953305,
+        &quot;gene_id&quot;: &quot;ENSGALG00010002360&quot;,
+        &quot;identity&quot;: 1.0,
+        &quot;label&quot;: &quot;chicken&quot;,
+        &quot;ortholog_strand&quot;: &quot;+&quot;,
+        &quot;peptide&quot;: &quot;MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI&quot;,
+        &quot;region_end&quot;: 128963305,
+        &quot;region_start&quot;: 128724991,
+        &quot;species&quot;: &quot;gallus_gallus&quot;,
+        &quot;start&quot;: 128784991,
+        &quot;strand&quot;: 1
+      },
+      {
+        &quot;chrom&quot;: &quot;15&quot;,
+        &quot;codons&quot;: [
+          &quot;ATG&quot;,
+          &quot;CAG&quot;,
+          &quot;TCC&quot;,
+          &quot;CTG&quot;,
+          &quot;ATC&quot;,
+          &quot;TCT&quot;,
+          &quot;CCG&quot;,
+          &quot;GTG&quot;,
+          &quot;ACC&quot;,
+          &quot;AAG&quot;,
+          &quot;GCC&quot;,
+          &quot;ATC&quot;,
+          &quot;CTG&quot;,
+          &quot;GTG&quot;,
+          &quot;GCC&quot;,
+          &quot;CTC&quot;,
+          &quot;TTC&quot;,
+          &quot;ATC&quot;,
+          &quot;TTC&quot;,
+          &quot;GCC&quot;,
+          &quot;ATC&quot;,
+          &quot;CTG&quot;,
+          &quot;CTC&quot;,
+          &quot;ATC&quot;,
+          &quot;CTC&quot;,
+          &quot;TAC&quot;,
+          &quot;GTG&quot;,
+          &quot;ATC&quot;,
+          &quot;CTC&quot;,
+          &quot;TGG&quot;,
+          &quot;TAC&quot;,
+          &quot;ATC&quot;,
+          &quot;TGC&quot;,
+          &quot;CGG&quot;,
+          &quot;GAC&quot;,
+          &quot;GTC&quot;,
+          &quot;GAC&quot;,
+          &quot;TGC&quot;,
+          &quot;GAC&quot;,
+          &quot;CAC&quot;,
+          &quot;GGC&quot;,
+          &quot;ATC&quot;
+        ],
+        &quot;end&quot;: 25270703,
+        &quot;gene_id&quot;: &quot;ENSOANG00000041947&quot;,
+        &quot;identity&quot;: 1.0,
+        &quot;label&quot;: &quot;platypus&quot;,
+        &quot;ortholog_strand&quot;: &quot;+&quot;,
+        &quot;peptide&quot;: &quot;MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI&quot;,
+        &quot;region_end&quot;: 25280703,
+        &quot;region_start&quot;: 25137910,
+        &quot;species&quot;: &quot;ornithorhynchus_anatinus&quot;,
+        &quot;start&quot;: 25197910,
+        &quot;strand&quot;: 1
+      },
+      {
+        &quot;chrom&quot;: &quot;3&quot;,
+        &quot;codons&quot;: [
+          &quot;ATG&quot;,
+          &quot;CAG&quot;,
+          &quot;TCC&quot;,
+          &quot;CTC&quot;,
+          &quot;ATC&quot;,
+          &quot;TCG&quot;,
+          &quot;CCG&quot;,
+          &quot;GTG&quot;,
+          &quot;ACC&quot;,
+          &quot;AAG&quot;,
+          &quot;GCG&quot;,
+          &quot;ATT&quot;,
+          &quot;CTG&quot;,
+          &quot;GTG&quot;,
+          &quot;GCC&quot;,
+          &quot;CTC&quot;,
+          &quot;TTC&quot;,
+          &quot;ATC&quot;,
+          &quot;TTC&quot;,
+          &quot;GCC&quot;,
+          &quot;ATT&quot;,
+          &quot;CTG&quot;,
+          &quot;CTC&quot;,
+          &quot;ATC&quot;,
+          &quot;CTC&quot;,
+          &quot;TAC&quot;,
+          &quot;GTG&quot;,
+          &quot;ATC&quot;,
+          &quot;CTC&quot;,
+          &quot;TGG&quot;,
+          &quot;TAC&quot;,
+          &quot;ATC&quot;,
+          &quot;TGC&quot;,
+          &quot;CGC&quot;,
+          &quot;GAC&quot;,
+          &quot;GTG&quot;,
+          &quot;GAC&quot;,
+          &quot;TGC&quot;,
+          &quot;GAC&quot;,
+          &quot;CAT&quot;,
+          &quot;GGC&quot;,
+          &quot;ATC&quot;
+        ],
+        &quot;end&quot;: 113723751,
+        &quot;gene_id&quot;: &quot;ENSACAG00000005917&quot;,
+        &quot;identity&quot;: 1.0,
+        &quot;label&quot;: &quot;lizard&quot;,
+        &quot;ortholog_strand&quot;: &quot;-&quot;,
+        &quot;peptide&quot;: &quot;MQSLISPVTKAILVALFIFAILLILYVILWYICRDVDCDHGI&quot;,
+        &quot;region_end&quot;: 113783751,
+        &quot;region_start&quot;: 113526371,
+        &quot;species&quot;: &quot;anolis_carolinensis&quot;,
+        &quot;start&quot;: 113536371,
+        &quot;strand&quot;: -1
+      }
+    ],
+    &quot;transcript&quot;: {
+      &quot;id&quot;: &quot;ENST00000686824.2&quot;,
+      &quot;length&quot;: 1458,
+      &quot;starts_with&quot;: &quot;GGGGAGCAGCCCTGCAAACTCAGCCCAGGC&quot;
+    }
+  }
+}</pre></details>
+</section>
+
+<section class="card">
+  <div class="head">
+    <div>
+      <div class="eyebrow">Catalog I, Chapter VIII-XIV · CAT1-CH8-14</div>
+      <h2>Some pangolins and jerboas may have independently lost the widely conserved immune checkpoint receptor PD-1</h2>
+      <p class="claim">Loss of PD-1 can cause fatal autoimmunity in mice, yet the gene is disrupted in all 124 genotyped Sunda pangolins and in three jerboa species.</p>
+    </div>
+    <div class="verdict hold">HOLD</div>
+  </div>
+  <p><span class="withheld">Badge withheld — verdict HOLD</span></p>
+  <dl class="meta">
+    <dt>Receipt hash</dt><dd><code>1c2fb9b75a78f3509876ae9df06a712dc5ce48d94ed66860cc4ddbdb7b06cede</code></dd>
+    <dt>Content hash</dt><dd><code>dba76dac3370acbf17847a842a10f79e13d7618a390999d63a0663054547614a</code></dd>
+    <dt>Authority / promotion</dt><dd>NONE / HOLD · research-only, non-clinical</dd>
+    <dt>Signer mode</dt><dd>EPHEMERAL_LOCAL_DEV</dd>
+    <dt>Verdict scope</dt><dd>not explicitly scoped</dd>
+    <dt>Seal status</dt><dd>WITHHELD_NOT_READY</dd>
+    <dt>Evidence digest</dt><dd><code>cc9f0b7fd875be2fda6b16bb9f081fec3381be047d130d32e67d3a98148b9b1b</code></dd>
+    <dt>Receipt verification</dt><dd>True</dd>
+  </dl>
+  <h3>Gate-by-gate verdict</h3>
+  <table>
+    <thead><tr><th>Gate</th><th>Name</th><th>Status</th><th>Metric</th><th>Observed</th><th>Threshold</th><th>Counterexample / evidence</th></tr></thead>
+    <tbody><tr><td>G1</td><td>Schema &amp; Grounding Gate</td><td class="pass">PASS</td><td>grounding_fields_present</td><td>1</td><td>1</td><td><pre>{}</pre></td></tr><tr><td>G2</td><td>Shuffled-Label Null Gate</td><td class="pass">PASS</td><td>positive_control_gene_detection</td><td>1</td><td>1</td><td><pre>{}</pre></td></tr><tr><td>G3</td><td>Domain-Shift Stress Gate</td><td class="hold">UNMEASURED</td><td>assembly_synteny_disruption_resolution</td><td>—</td><td>—</td><td><pre>{
+  &quot;evidence&quot;: [
+    &quot;Manis javanica: PDCD1 annotated PROTEIN_CODING on chr12 between RTP5 and NEU4&quot;,
+    &quot;Jaculus jaculus: PDCD1 not annotated; Neu4 present&quot;
+  ],
+  &quot;jaculus_assembly&quot;: {
+    &quot;accession&quot;: &quot;GCF_020740685.1&quot;,
+    &quot;assembly_level&quot;: &quot;Chromosome&quot;,
+    &quot;busco_complete&quot;: 0.9794173,
+    &quot;contig_n50&quot;: 22104564
+  },
+  &quot;manis_assembly&quot;: {
+    &quot;accession&quot;: &quot;GCF_040802235.1&quot;,
+    &quot;annotation_status&quot;: &quot;Full annotation&quot;,
+    &quot;assembly_level&quot;: &quot;Chromosome&quot;,
+    &quot;busco_complete&quot;: 0.97515124,
+    &quot;contig_n50&quot;: 61244301
+  },
+  &quot;manis_gene_table_lines&quot;: [
+    &quot;Reference MJ_LKY Primary Assembly NC_133167.1  from: 151271 to: 154382&quot;,
+    &quot;mRNA  XM_037009765.1, 5 exons,  total annotated spliced exon length: 820&quot;,
+    &quot;protein  XP_036865660.1, 5 coding  exons,  annotated AA length: 272&quot;,
+    &quot;Exon table for  mRNA  XM_037009765.1 and protein XP_036865660.1&quot;
+  ],
+  &quot;reason&quot;: &quot;RAW_READ_AND_TRANSCRIPT_EVIDENCE_UNAVAILABLE&quot;,
+  &quot;status&quot;: &quot;SOURCE_UNAVAILABLE&quot;
+}</pre></td></tr><tr><td>G4</td><td>Subgroup &amp; Confounder Invariance Gate</td><td class="hold">UNMEASURED</td><td>lineage_disruption_concordance</td><td>—</td><td>—</td><td><pre>{
+  &quot;jaculus_pdcd1&quot;: &quot;not annotated&quot;,
+  &quot;manis_pdcd1&quot;: &quot;annotated PROTEIN_CODING (5 exons; 272-aa model)&quot;,
+  &quot;note&quot;: &quot;Subgroup direction consistency cannot be asserted when the pangolin disruption status is unresolved by public raw-read evidence.&quot;,
+  &quot;reason&quot;: &quot;UNRESOLVED_DISRUPTION_STATUS_BETWEEN_LINEAGES&quot;,
+  &quot;status&quot;: &quot;SOURCE_UNAVAILABLE&quot;
+}</pre></td></tr><tr><td>G5</td><td>Independent Replay &amp; Determinism Gate</td><td class="pass">PASS</td><td>replay_digest_match</td><td>1</td><td>1</td><td><pre>{}</pre></td></tr></tbody>
+  </table>
+  <details><summary>Parsed evidence summary</summary><pre>{
+  &quot;limitations&quot;: [
+    &quot;Public NCBI annotation is not equivalent to population-scale genotyping of 124 pangolins.&quot;,
+    &quot;No raw reads, BAMs, or transcriptome evidence were downloaded; gene-loss vs assembly/annotation artifact remains unresolved.&quot;
+  ],
+  &quot;summary&quot;: {
+    &quot;human_pdcd1&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_000001405.40-RS_2026_11&quot;,
+      &quot;annotation_release_date&quot;: &quot;2026-11-07&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_000001405.40&quot;,
+      &quot;assembly_name&quot;: &quot;GRCh38.p14&quot;,
+      &quot;begin&quot;: &quot;241849884&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;2&quot;
+      ],
+      &quot;description&quot;: &quot;programmed cell death 1&quot;,
+      &quot;end&quot;: &quot;241858894&quot;,
+      &quot;gene_id&quot;: &quot;5133&quot;,
+      &quot;genomic_accession&quot;: &quot;NC_000002.12&quot;,
+      &quot;location_orientation&quot;: &quot;minus&quot;,
+      &quot;orientation&quot;: &quot;minus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 4,
+      &quot;sequence_name&quot;: &quot;2&quot;,
+      &quot;symbol&quot;: &quot;PDCD1&quot;,
+      &quot;tax_id&quot;: &quot;9606&quot;,
+      &quot;taxname&quot;: &quot;Homo sapiens&quot;,
+      &quot;transcript_count&quot;: 4,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    },
+    &quot;jaculus_genome&quot;: {
+      &quot;accession&quot;: &quot;GCF_020740685.1&quot;,
+      &quot;annotation_name&quot;: &quot;NCBI Jaculus jaculus Annotation Release 102&quot;,
+      &quot;annotation_provider&quot;: &quot;NCBI RefSeq&quot;,
+      &quot;annotation_release_date&quot;: &quot;2021-11-09&quot;,
+      &quot;annotation_status&quot;: &quot;Full annotation&quot;,
+      &quot;assembly_level&quot;: &quot;Chromosome&quot;,
+      &quot;assembly_name&quot;: &quot;mJacJac1.mat.Y.cur&quot;,
+      &quot;assembly_status&quot;: &quot;current&quot;,
+      &quot;busco_complete&quot;: 0.9794173,
+      &quot;busco_lineage&quot;: &quot;glires_odb10&quot;,
+      &quot;contig_n50&quot;: 22104564,
+      &quot;gene_counts&quot;: {
+        &quot;non_coding&quot;: 6128,
+        &quot;other&quot;: 53,
+        &quot;protein_coding&quot;: 20913,
+        &quot;pseudogene&quot;: 8011,
+        &quot;total&quot;: 35105
+      },
+      &quot;number_of_contigs&quot;: 715,
+      &quot;number_of_scaffolds&quot;: 159,
+      &quot;organism_name&quot;: &quot;Jaculus jaculus&quot;,
+      &quot;refseq_category&quot;: &quot;reference genome&quot;,
+      &quot;release_date&quot;: &quot;2021-11-04&quot;,
+      &quot;scaffold_n50&quot;: 158244790,
+      &quot;tax_id&quot;: 51337,
+      &quot;total_sequence_length&quot;: &quot;2863848715&quot;
+    },
+    &quot;jaculus_neu4&quot;: {
+      &quot;annotation_name&quot;: &quot;NCBI Jaculus jaculus Annotation Release 102&quot;,
+      &quot;annotation_release_date&quot;: &quot;2021-11-09&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_020740685.1&quot;,
+      &quot;assembly_name&quot;: &quot;mJacJac1.mat.Y.cur&quot;,
+      &quot;begin&quot;: &quot;93630&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;4&quot;
+      ],
+      &quot;description&quot;: &quot;neuraminidase 4&quot;,
+      &quot;end&quot;: &quot;98476&quot;,
+      &quot;gene_id&quot;: &quot;101614914&quot;,
+      &quot;genomic_accession&quot;: &quot;NC_059105.1&quot;,
+      &quot;location_orientation&quot;: &quot;plus&quot;,
+      &quot;orientation&quot;: &quot;plus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 3,
+      &quot;sequence_name&quot;: &quot;4&quot;,
+      &quot;symbol&quot;: &quot;Neu4&quot;,
+      &quot;tax_id&quot;: &quot;51337&quot;,
+      &quot;taxname&quot;: &quot;Jaculus jaculus&quot;,
+      &quot;transcript_count&quot;: 3,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    },
+    &quot;jaculus_pdcd1&quot;: null,
+    &quot;manis_chr12_order&quot;: [
+      {
+        &quot;begin&quot;: 137991,
+        &quot;end&quot;: 141651,
+        &quot;symbol&quot;: &quot;RTP5&quot;
+      },
+      {
+        &quot;begin&quot;: 151271,
+        &quot;end&quot;: 154382,
+        &quot;symbol&quot;: &quot;PDCD1&quot;
+      },
+      {
+        &quot;begin&quot;: 158918,
+        &quot;end&quot;: 163551,
+        &quot;symbol&quot;: &quot;NEU4&quot;
+      }
+    ],
+    &quot;manis_gene_table_lines&quot;: [
+      &quot;Reference MJ_LKY Primary Assembly NC_133167.1  from: 151271 to: 154382&quot;,
+      &quot;mRNA  XM_037009765.1, 5 exons,  total annotated spliced exon length: 820&quot;,
+      &quot;protein  XP_036865660.1, 5 coding  exons,  annotated AA length: 272&quot;,
+      &quot;Exon table for  mRNA  XM_037009765.1 and protein XP_036865660.1&quot;
+    ],
+    &quot;manis_genome&quot;: {
+      &quot;accession&quot;: &quot;GCF_040802235.1&quot;,
+      &quot;annotation_name&quot;: &quot;GCF_040802235.1-RS_2025_04&quot;,
+      &quot;annotation_provider&quot;: &quot;NCBI RefSeq&quot;,
+      &quot;annotation_release_date&quot;: &quot;2025-04-14&quot;,
+      &quot;annotation_status&quot;: &quot;Full annotation&quot;,
+      &quot;assembly_level&quot;: &quot;Chromosome&quot;,
+      &quot;assembly_name&quot;: &quot;MJ_LKY&quot;,
+      &quot;assembly_status&quot;: &quot;current&quot;,
+      &quot;busco_complete&quot;: 0.97515124,
+      &quot;busco_lineage&quot;: &quot;laurasiatheria_odb10&quot;,
+      &quot;contig_n50&quot;: 61244301,
+      &quot;gene_counts&quot;: {
+        &quot;non_coding&quot;: 9226,
+        &quot;other&quot;: 61,
+        &quot;protein_coding&quot;: 20586,
+        &quot;pseudogene&quot;: 3145,
+        &quot;total&quot;: 33018
+      },
+      &quot;number_of_contigs&quot;: 150,
+      &quot;number_of_scaffolds&quot;: 62,
+      &quot;organism_name&quot;: &quot;Manis javanica&quot;,
+      &quot;refseq_category&quot;: &quot;reference genome&quot;,
+      &quot;release_date&quot;: &quot;2024-07-22&quot;,
+      &quot;scaffold_n50&quot;: 141798549,
+      &quot;tax_id&quot;: 9974,
+      &quot;total_sequence_length&quot;: &quot;2559979548&quot;
+    },
+    &quot;manis_neu4&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_040802235.1-RS_2025_04&quot;,
+      &quot;annotation_release_date&quot;: &quot;2025-04-14&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_040802235.1&quot;,
+      &quot;assembly_name&quot;: &quot;MJ_LKY&quot;,
+      &quot;begin&quot;: &quot;158918&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;12&quot;
+      ],
+      &quot;description&quot;: &quot;neuraminidase 4&quot;,
+      &quot;end&quot;: &quot;163551&quot;,
+      &quot;gene_id&quot;: &quot;108388596&quot;,
+      &quot;genomic_accession&quot;: &quot;NC_133167.1&quot;,
+      &quot;location_orientation&quot;: &quot;minus&quot;,
+      &quot;orientation&quot;: &quot;minus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 1,
+      &quot;sequence_name&quot;: &quot;12&quot;,
+      &quot;symbol&quot;: &quot;NEU4&quot;,
+      &quot;tax_id&quot;: &quot;9974&quot;,
+      &quot;taxname&quot;: &quot;Manis javanica&quot;,
+      &quot;transcript_count&quot;: 1,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    },
+    &quot;manis_pdcd1&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_040802235.1-RS_2025_04&quot;,
+      &quot;annotation_release_date&quot;: &quot;2025-04-14&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_040802235.1&quot;,
+      &quot;assembly_name&quot;: &quot;MJ_LKY&quot;,
+      &quot;begin&quot;: &quot;151271&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;12&quot;
+      ],
+      &quot;description&quot;: &quot;programmed cell death 1&quot;,
+      &quot;end&quot;: &quot;154382&quot;,
+      &quot;gene_id&quot;: &quot;118970805&quot;,
+      &quot;genomic_accession&quot;: &quot;NC_133167.1&quot;,
+      &quot;location_orientation&quot;: &quot;plus&quot;,
+      &quot;orientation&quot;: &quot;plus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 1,
+      &quot;sequence_name&quot;: &quot;12&quot;,
+      &quot;symbol&quot;: &quot;PDCD1&quot;,
+      &quot;tax_id&quot;: &quot;9974&quot;,
+      &quot;taxname&quot;: &quot;Manis javanica&quot;,
+      &quot;transcript_count&quot;: 1,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    },
+    &quot;manis_rtp5&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_040802235.1-RS_2025_04&quot;,
+      &quot;annotation_release_date&quot;: &quot;2025-04-14&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_040802235.1&quot;,
+      &quot;assembly_name&quot;: &quot;MJ_LKY&quot;,
+      &quot;begin&quot;: &quot;137991&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;12&quot;
+      ],
+      &quot;description&quot;: &quot;receptor transporter protein 5 (putative)&quot;,
+      &quot;end&quot;: &quot;141651&quot;,
+      &quot;gene_id&quot;: &quot;108388598&quot;,
+      &quot;genomic_accession&quot;: &quot;NC_133167.1&quot;,
+      &quot;location_orientation&quot;: &quot;minus&quot;,
+      &quot;orientation&quot;: &quot;minus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 1,
+      &quot;sequence_name&quot;: &quot;12&quot;,
+      &quot;symbol&quot;: &quot;RTP5&quot;,
+      &quot;tax_id&quot;: &quot;9974&quot;,
+      &quot;taxname&quot;: &quot;Manis javanica&quot;,
+      &quot;transcript_count&quot;: 1,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    }
+  }
+}</pre></details>
+</section>
+
+<section class="card">
+  <div class="head">
+    <div>
+      <div class="eyebrow">Catalog I, Chapter VIII-XI · CAT1-CH8-11</div>
+      <h2>Spadefoots and mustache toads may have lost BRCA1, a DNA repair gene essential in mice</h2>
+      <p class="claim">Frogs that lack the BRCA1 gene could reveal backup pathways for repairing broken DNA.</p>
+    </div>
+    <div class="verdict hold">HOLD</div>
+  </div>
+  <p><span class="withheld">Badge withheld — verdict HOLD</span></p>
+  <dl class="meta">
+    <dt>Receipt hash</dt><dd><code>7b96bbb73c5259ddade1b8f44840ef74ba7bacc9cf54a01229ef9995187c68cc</code></dd>
+    <dt>Content hash</dt><dd><code>1031de5e6a3197e2a2d0e9c3c620c3a2c4a57ab1e961788fae9790208aa8797d</code></dd>
+    <dt>Authority / promotion</dt><dd>NONE / HOLD · research-only, non-clinical</dd>
+    <dt>Signer mode</dt><dd>EPHEMERAL_LOCAL_DEV</dd>
+    <dt>Verdict scope</dt><dd>not explicitly scoped</dd>
+    <dt>Seal status</dt><dd>WITHHELD_NOT_READY</dd>
+    <dt>Evidence digest</dt><dd><code>65f258f4a4980a1aa6b5fd2ff595a5e2f9a9ea91735d1e56f2e66ed253833d34</code></dd>
+    <dt>Receipt verification</dt><dd>True</dd>
+  </dl>
+  <h3>Gate-by-gate verdict</h3>
+  <table>
+    <thead><tr><th>Gate</th><th>Name</th><th>Status</th><th>Metric</th><th>Observed</th><th>Threshold</th><th>Counterexample / evidence</th></tr></thead>
+    <tbody><tr><td>G1</td><td>Schema &amp; Grounding Gate</td><td class="hold">UNMEASURED</td><td>grounding_fields_present</td><td>—</td><td>—</td><td><pre>{
+  &quot;detail_reason&quot;: &quot;NCBI assembly GCA_054131545.1 exists but has no RefSeq annotation; gene-symbol queries return empty objects for BRCA1/BRCA2/TP53.&quot;,
+  &quot;errors&quot;: [],
+  &quot;http_statuses&quot;: [],
+  &quot;observations&quot;: {
+    &quot;human_brca1&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_000001405.40-RS_2026_11&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_000001405.40&quot;,
+      &quot;assembly_name&quot;: &quot;GRCh38.p14&quot;,
+      &quot;begin&quot;: &quot;43044295&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;17&quot;
+      ],
+      &quot;description&quot;: &quot;BRCA1 DNA repair associated&quot;,
+      &quot;end&quot;: &quot;43170327&quot;,
+      &quot;gene_id&quot;: &quot;672&quot;,
+      &quot;orientation&quot;: &quot;minus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 368,
+      &quot;sequence_name&quot;: &quot;17&quot;,
+      &quot;symbol&quot;: &quot;BRCA1&quot;,
+      &quot;transcript_count&quot;: 368,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    },
+    &quot;lepto_brca1&quot;: null,
+    &quot;lepto_brca2&quot;: null,
+    &quot;lepto_genome&quot;: {
+      &quot;accession&quot;: &quot;GCA_054131545.1&quot;,
+      &quot;annotation_name&quot;: null,
+      &quot;annotation_provider&quot;: null,
+      &quot;annotation_release_date&quot;: null,
+      &quot;annotation_status&quot;: null,
+      &quot;assembly_level&quot;: &quot;Chromosome&quot;,
+      &quot;assembly_name&quot;: &quot;ASM5413154v1&quot;,
+      &quot;assembly_status&quot;: &quot;current&quot;,
+      &quot;busco_complete&quot;: null,
+      &quot;busco_lineage&quot;: null,
+      &quot;contig_n50&quot;: 6397514,
+      &quot;gene_counts&quot;: null,
+      &quot;number_of_contigs&quot;: 1492,
+      &quot;number_of_scaffolds&quot;: 13,
+      &quot;organism_name&quot;: &quot;Leptobrachium boringii&quot;,
+      &quot;refseq_category&quot;: &quot;reference genome&quot;,
+      &quot;release_date&quot;: &quot;2025-12-22&quot;,
+      &quot;scaffold_n50&quot;: 406887571,
+      &quot;tax_id&quot;: 265040,
+      &quot;total_sequence_length&quot;: &quot;3372468942&quot;
+    },
+    &quot;lepto_tp53&quot;: null,
+    &quot;spea_brca1&quot;: null,
+    &quot;spea_brca2&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_027358695.1-RS_2023_03&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_027358695.1&quot;,
+      &quot;assembly_name&quot;: &quot;aSpeBom1.2.pri&quot;,
+      &quot;begin&quot;: &quot;123626250&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;2&quot;
+      ],
+      &quot;description&quot;: &quot;BRCA2 DNA repair associated&quot;,
+      &quot;end&quot;: &quot;123654287&quot;,
+      &quot;gene_id&quot;: &quot;128474099&quot;,
+      &quot;orientation&quot;: &quot;minus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 1,
+      &quot;sequence_name&quot;: &quot;2&quot;,
+      &quot;symbol&quot;: &quot;BRCA2&quot;,
+      &quot;transcript_count&quot;: 1,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    },
+    &quot;spea_genome&quot;: {
+      &quot;accession&quot;: &quot;GCF_027358695.1&quot;,
+      &quot;annotation_name&quot;: &quot;GCF_027358695.1-RS_2023_03&quot;,
+      &quot;annotation_provider&quot;: &quot;NCBI RefSeq&quot;,
+      &quot;annotation_release_date&quot;: &quot;2023-03-03&quot;,
+      &quot;annotation_status&quot;: &quot;Updated annotation&quot;,
+      &quot;assembly_level&quot;: &quot;Chromosome&quot;,
+      &quot;assembly_name&quot;: &quot;aSpeBom1.2.pri&quot;,
+      &quot;assembly_status&quot;: &quot;current&quot;,
+      &quot;busco_complete&quot;: 0.9625235,
+      &quot;busco_lineage&quot;: &quot;tetrapoda_odb10&quot;,
+      &quot;contig_n50&quot;: 21170366,
+      &quot;gene_counts&quot;: {
+        &quot;non_coding&quot;: 20773,
+        &quot;other&quot;: 34,
+        &quot;protein_coding&quot;: 19086,
+        &quot;pseudogene&quot;: 3065,
+        &quot;total&quot;: 42958
+      },
+      &quot;number_of_contigs&quot;: 119,
+      &quot;number_of_scaffolds&quot;: 17,
+      &quot;organism_name&quot;: &quot;Spea bombifrons&quot;,
+      &quot;refseq_category&quot;: &quot;reference genome&quot;,
+      &quot;release_date&quot;: &quot;2022-12-27&quot;,
+      &quot;scaffold_n50&quot;: 114150385,
+      &quot;tax_id&quot;: 233779,
+      &quot;total_sequence_length&quot;: &quot;987655159&quot;
+    },
+    &quot;spea_ifi35&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_027358695.1-RS_2023_03&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_027358695.1&quot;,
+      &quot;assembly_name&quot;: &quot;aSpeBom1.2.pri&quot;,
+      &quot;begin&quot;: &quot;6665446&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;13&quot;
+      ],
+      &quot;description&quot;: &quot;interferon induced protein 35&quot;,
+      &quot;end&quot;: &quot;6765648&quot;,
+      &quot;gene_id&quot;: &quot;128471670&quot;,
+      &quot;orientation&quot;: &quot;minus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 1,
+      &quot;sequence_name&quot;: &quot;13&quot;,
+      &quot;symbol&quot;: &quot;IFI35&quot;,
+      &quot;transcript_count&quot;: 1,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    },
+    &quot;spea_rpl27&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_027358695.1-RS_2023_03&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_027358695.1&quot;,
+      &quot;assembly_name&quot;: &quot;aSpeBom1.2.pri&quot;,
+      &quot;begin&quot;: &quot;7003986&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;13&quot;
+      ],
+      &quot;description&quot;: &quot;ribosomal protein L27&quot;,
+      &quot;end&quot;: &quot;7014319&quot;,
+      &quot;gene_id&quot;: &quot;128471941&quot;,
+      &quot;orientation&quot;: &quot;plus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 1,
+      &quot;sequence_name&quot;: &quot;13&quot;,
+      &quot;symbol&quot;: &quot;RPL27&quot;,
+      &quot;transcript_count&quot;: 1,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    },
+    &quot;spea_synteny&quot;: [
+      {
+        &quot;begin&quot;: &quot;6665446&quot;,
+        &quot;end&quot;: &quot;6765648&quot;,
+        &quot;sequence_name&quot;: &quot;13&quot;,
+        &quot;symbol&quot;: &quot;IFI35&quot;
+      },
+      {
+        &quot;begin&quot;: &quot;7003986&quot;,
+        &quot;end&quot;: &quot;7014319&quot;,
+        &quot;sequence_name&quot;: &quot;13&quot;,
+        &quot;symbol&quot;: &quot;RPL27&quot;
+      }
+    ],
+    &quot;spea_tp53&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_027358695.1-RS_2023_03&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_027358695.1&quot;,
+      &quot;assembly_name&quot;: &quot;aSpeBom1.2.pri&quot;,
+      &quot;begin&quot;: &quot;112940025&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;4&quot;
+      ],
+      &quot;description&quot;: &quot;tumor protein p53&quot;,
+      &quot;end&quot;: &quot;112948487&quot;,
+      &quot;gene_id&quot;: &quot;128491950&quot;,
+      &quot;orientation&quot;: &quot;minus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 1,
+      &quot;sequence_name&quot;: &quot;4&quot;,
+      &quot;symbol&quot;: &quot;TP53&quot;,
+      &quot;transcript_count&quot;: 1,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    }
+  },
+  &quot;reason&quot;: &quot;MUSTACHE_TOAD_ANNOTATION_UNAVAILABLE&quot;,
+  &quot;status&quot;: &quot;SOURCE_UNAVAILABLE&quot;
+}</pre></td></tr><tr><td>G2</td><td>Shuffled-Label Null Gate</td><td class="hold">UNMEASURED</td><td>positive_control_gene_detection</td><td>—</td><td>—</td><td><pre>{
+  &quot;controls&quot;: {
+    &quot;human_brca1_detected&quot;: true,
+    &quot;lepto_brca1_annotated&quot;: false,
+    &quot;lepto_brca2_annotated&quot;: false,
+    &quot;lepto_tp53_annotated&quot;: false,
+    &quot;spea_brca1_annotated&quot;: false,
+    &quot;spea_brca2_detected&quot;: true,
+    &quot;spea_tp53_detected&quot;: true
+  },
+  &quot;detail_reason&quot;: &quot;Spea positive controls pass, but mustache toad has no annotated gene models, so the assay control cannot be evaluated in that lineage.&quot;,
+  &quot;errors&quot;: [],
+  &quot;http_statuses&quot;: [],
+  &quot;reason&quot;: &quot;MUSTACHE_TOAD_ANNOTATION_UNAVAILABLE&quot;,
+  &quot;status&quot;: &quot;SOURCE_UNAVAILABLE&quot;
+}</pre></td></tr><tr><td>G3</td><td>Domain-Shift Stress Gate</td><td class="hold">UNMEASURED</td><td>assembly_synteny_absence_resolution</td><td>—</td><td>—</td><td><pre>{
+  &quot;leptobrachium&quot;: {
+    &quot;annotation_status&quot;: null,
+    &quot;assembly_accession&quot;: &quot;GCA_054131545.1&quot;,
+    &quot;assembly_level&quot;: &quot;Chromosome&quot;,
+    &quot;contig_n50&quot;: 6397514,
+    &quot;gene_annotation_present&quot;: false
+  },
+  &quot;note&quot;: &quot;Spadefoot has a chromosome-level annotated assembly with BRCA2/TP53 controls and flanking IFI35/RPL27 on chr13, but no BRCA1 annotation; mustache toad has a chromosome-level assembly with no RefSeq annotation. Neither absence can be distinguished from assembly/annotation dropout without raw-read evidence.&quot;,
+  &quot;reason&quot;: &quot;RAW_READ_AND_MUSTACHE_TOAD_ANNOTATION_UNAVAILABLE&quot;,
+  &quot;spea&quot;: {
+    &quot;annotation_status&quot;: &quot;Updated annotation&quot;,
+    &quot;assembly_accession&quot;: &quot;GCF_027358695.1&quot;,
+    &quot;assembly_level&quot;: &quot;Chromosome&quot;,
+    &quot;brca1_annotated&quot;: false,
+    &quot;busco_complete&quot;: 0.9625235,
+    &quot;contig_n50&quot;: 21170366,
+    &quot;positive_controls&quot;: {
+      &quot;BRCA2&quot;: true,
+      &quot;TP53&quot;: true
+    },
+    &quot;syntenic_genes&quot;: [
+      {
+        &quot;begin&quot;: &quot;6665446&quot;,
+        &quot;end&quot;: &quot;6765648&quot;,
+        &quot;sequence_name&quot;: &quot;13&quot;,
+        &quot;symbol&quot;: &quot;IFI35&quot;
+      },
+      {
+        &quot;begin&quot;: &quot;7003986&quot;,
+        &quot;end&quot;: &quot;7014319&quot;,
+        &quot;sequence_name&quot;: &quot;13&quot;,
+        &quot;symbol&quot;: &quot;RPL27&quot;
+      }
+    ]
+  },
+  &quot;status&quot;: &quot;SOURCE_UNAVAILABLE&quot;
+}</pre></td></tr><tr><td>G4</td><td>Subgroup &amp; Confounder Invariance Gate</td><td class="hold">UNMEASURED</td><td>lineage_brca1_absence_concordance</td><td>—</td><td>—</td><td><pre>{
+  &quot;mustache_toad_annotation_status&quot;: null,
+  &quot;mustache_toad_brca1_annotated&quot;: false,
+  &quot;note&quot;: &quot;Cross-lineage absence concordance is underdetermined for the unannotated mustache toad assembly.&quot;,
+  &quot;reason&quot;: &quot;MUSTACHE_TOAD_ANNOTATION_UNAVAILABLE&quot;,
+  &quot;spadefoot_brca1_annotated&quot;: false,
+  &quot;spadefoot_positive_controls&quot;: {
+    &quot;BRCA2&quot;: true,
+    &quot;TP53&quot;: true
+  },
+  &quot;status&quot;: &quot;SOURCE_UNAVAILABLE&quot;
+}</pre></td></tr><tr><td>G5</td><td>Independent Replay &amp; Determinism Gate</td><td class="pass">PASS</td><td>replay_digest_match</td><td>1</td><td>1</td><td><pre>{}</pre></td></tr></tbody>
+  </table>
+  <details><summary>Parsed evidence summary</summary><pre>{
+  &quot;limitations&quot;: [
+    &quot;Gene absence in an unannotated assembly is not evidence of biological gene loss.&quot;,
+    &quot;No raw-read depth/coverage analysis was performed; distinguishing true loss from assembly dropout remains UNMEASURED.&quot;
+  ],
+  &quot;summary&quot;: {
+    &quot;human_brca1&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_000001405.40-RS_2026_11&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_000001405.40&quot;,
+      &quot;assembly_name&quot;: &quot;GRCh38.p14&quot;,
+      &quot;begin&quot;: &quot;43044295&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;17&quot;
+      ],
+      &quot;description&quot;: &quot;BRCA1 DNA repair associated&quot;,
+      &quot;end&quot;: &quot;43170327&quot;,
+      &quot;gene_id&quot;: &quot;672&quot;,
+      &quot;orientation&quot;: &quot;minus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 368,
+      &quot;sequence_name&quot;: &quot;17&quot;,
+      &quot;symbol&quot;: &quot;BRCA1&quot;,
+      &quot;transcript_count&quot;: 368,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    },
+    &quot;lepto_brca1&quot;: null,
+    &quot;lepto_brca2&quot;: null,
+    &quot;lepto_genome&quot;: {
+      &quot;accession&quot;: &quot;GCA_054131545.1&quot;,
+      &quot;annotation_name&quot;: null,
+      &quot;annotation_provider&quot;: null,
+      &quot;annotation_release_date&quot;: null,
+      &quot;annotation_status&quot;: null,
+      &quot;assembly_level&quot;: &quot;Chromosome&quot;,
+      &quot;assembly_name&quot;: &quot;ASM5413154v1&quot;,
+      &quot;assembly_status&quot;: &quot;current&quot;,
+      &quot;busco_complete&quot;: null,
+      &quot;busco_lineage&quot;: null,
+      &quot;contig_n50&quot;: 6397514,
+      &quot;gene_counts&quot;: null,
+      &quot;number_of_contigs&quot;: 1492,
+      &quot;number_of_scaffolds&quot;: 13,
+      &quot;organism_name&quot;: &quot;Leptobrachium boringii&quot;,
+      &quot;refseq_category&quot;: &quot;reference genome&quot;,
+      &quot;release_date&quot;: &quot;2025-12-22&quot;,
+      &quot;scaffold_n50&quot;: 406887571,
+      &quot;tax_id&quot;: 265040,
+      &quot;total_sequence_length&quot;: &quot;3372468942&quot;
+    },
+    &quot;lepto_tp53&quot;: null,
+    &quot;spea_brca1&quot;: null,
+    &quot;spea_brca2&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_027358695.1-RS_2023_03&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_027358695.1&quot;,
+      &quot;assembly_name&quot;: &quot;aSpeBom1.2.pri&quot;,
+      &quot;begin&quot;: &quot;123626250&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;2&quot;
+      ],
+      &quot;description&quot;: &quot;BRCA2 DNA repair associated&quot;,
+      &quot;end&quot;: &quot;123654287&quot;,
+      &quot;gene_id&quot;: &quot;128474099&quot;,
+      &quot;orientation&quot;: &quot;minus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 1,
+      &quot;sequence_name&quot;: &quot;2&quot;,
+      &quot;symbol&quot;: &quot;BRCA2&quot;,
+      &quot;transcript_count&quot;: 1,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    },
+    &quot;spea_genome&quot;: {
+      &quot;accession&quot;: &quot;GCF_027358695.1&quot;,
+      &quot;annotation_name&quot;: &quot;GCF_027358695.1-RS_2023_03&quot;,
+      &quot;annotation_provider&quot;: &quot;NCBI RefSeq&quot;,
+      &quot;annotation_release_date&quot;: &quot;2023-03-03&quot;,
+      &quot;annotation_status&quot;: &quot;Updated annotation&quot;,
+      &quot;assembly_level&quot;: &quot;Chromosome&quot;,
+      &quot;assembly_name&quot;: &quot;aSpeBom1.2.pri&quot;,
+      &quot;assembly_status&quot;: &quot;current&quot;,
+      &quot;busco_complete&quot;: 0.9625235,
+      &quot;busco_lineage&quot;: &quot;tetrapoda_odb10&quot;,
+      &quot;contig_n50&quot;: 21170366,
+      &quot;gene_counts&quot;: {
+        &quot;non_coding&quot;: 20773,
+        &quot;other&quot;: 34,
+        &quot;protein_coding&quot;: 19086,
+        &quot;pseudogene&quot;: 3065,
+        &quot;total&quot;: 42958
+      },
+      &quot;number_of_contigs&quot;: 119,
+      &quot;number_of_scaffolds&quot;: 17,
+      &quot;organism_name&quot;: &quot;Spea bombifrons&quot;,
+      &quot;refseq_category&quot;: &quot;reference genome&quot;,
+      &quot;release_date&quot;: &quot;2022-12-27&quot;,
+      &quot;scaffold_n50&quot;: 114150385,
+      &quot;tax_id&quot;: 233779,
+      &quot;total_sequence_length&quot;: &quot;987655159&quot;
+    },
+    &quot;spea_ifi35&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_027358695.1-RS_2023_03&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_027358695.1&quot;,
+      &quot;assembly_name&quot;: &quot;aSpeBom1.2.pri&quot;,
+      &quot;begin&quot;: &quot;6665446&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;13&quot;
+      ],
+      &quot;description&quot;: &quot;interferon induced protein 35&quot;,
+      &quot;end&quot;: &quot;6765648&quot;,
+      &quot;gene_id&quot;: &quot;128471670&quot;,
+      &quot;orientation&quot;: &quot;minus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 1,
+      &quot;sequence_name&quot;: &quot;13&quot;,
+      &quot;symbol&quot;: &quot;IFI35&quot;,
+      &quot;transcript_count&quot;: 1,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    },
+    &quot;spea_rpl27&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_027358695.1-RS_2023_03&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_027358695.1&quot;,
+      &quot;assembly_name&quot;: &quot;aSpeBom1.2.pri&quot;,
+      &quot;begin&quot;: &quot;7003986&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;13&quot;
+      ],
+      &quot;description&quot;: &quot;ribosomal protein L27&quot;,
+      &quot;end&quot;: &quot;7014319&quot;,
+      &quot;gene_id&quot;: &quot;128471941&quot;,
+      &quot;orientation&quot;: &quot;plus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 1,
+      &quot;sequence_name&quot;: &quot;13&quot;,
+      &quot;symbol&quot;: &quot;RPL27&quot;,
+      &quot;transcript_count&quot;: 1,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    },
+    &quot;spea_synteny&quot;: [
+      {
+        &quot;begin&quot;: &quot;6665446&quot;,
+        &quot;end&quot;: &quot;6765648&quot;,
+        &quot;sequence_name&quot;: &quot;13&quot;,
+        &quot;symbol&quot;: &quot;IFI35&quot;
+      },
+      {
+        &quot;begin&quot;: &quot;7003986&quot;,
+        &quot;end&quot;: &quot;7014319&quot;,
+        &quot;sequence_name&quot;: &quot;13&quot;,
+        &quot;symbol&quot;: &quot;RPL27&quot;
+      }
+    ],
+    &quot;spea_tp53&quot;: {
+      &quot;annotation_name&quot;: &quot;GCF_027358695.1-RS_2023_03&quot;,
+      &quot;assembly_accession&quot;: &quot;GCF_027358695.1&quot;,
+      &quot;assembly_name&quot;: &quot;aSpeBom1.2.pri&quot;,
+      &quot;begin&quot;: &quot;112940025&quot;,
+      &quot;chromosomes&quot;: [
+        &quot;4&quot;
+      ],
+      &quot;description&quot;: &quot;tumor protein p53&quot;,
+      &quot;end&quot;: &quot;112948487&quot;,
+      &quot;gene_id&quot;: &quot;128491950&quot;,
+      &quot;orientation&quot;: &quot;minus&quot;,
+      &quot;present&quot;: true,
+      &quot;protein_count&quot;: 1,
+      &quot;sequence_name&quot;: &quot;4&quot;,
+      &quot;symbol&quot;: &quot;TP53&quot;,
+      &quot;transcript_count&quot;: 1,
+      &quot;type&quot;: &quot;PROTEIN_CODING&quot;
+    }
+  }
+}</pre></details>
+</section>
+
+
+<section class="card">
+<h2>API evidence ledger (39 cached responses)</h2>
+<p>Every live API response is stored under <code>falsification_bench/cache/</code> with URL, HTTP status,
+UTC timestamp, SHA-256 and raw body. Cache-hash verification column confirms the on-disk body matches
+the recorded SHA-256.</p>
+<table>
+<thead><tr><th>URL</th><th>HTTP</th><th>UTC timestamp</th><th>SHA-256</th><th>Bytes</th><th>Body verified</th><th>Metadata file</th></tr></thead>
+<tbody><tr><td><code>https://gnomad.broadinstitute.org/api</code></td><td>200</td><td>2026-12-18T01:17:13Z</td><td><code>9d4325f2f08665a7554bea21dc3305b2943534317fea587297e079549f5548f5</code></td><td>18350</td><td>True</td><td><code>b2467ceacfe5ff67ca89008ac39dd31f1467cddd3ff9d2e47d5548a7f6344a33.json</code></td></tr><tr><td><code>https://gtexportal.org/api/v2/dataset/variant?snpId=rs58255304&amp;datasetId=gtex_v8</code></td><td>200</td><td>2026-12-18T01:17:15Z</td><td><code>21028643fbb96e0e1740ad461a41e7b7f4a080d714d28a847b3eea135d33b9c4</code></td><td>329</td><td>True</td><td><code>7385e5de16cf683ecbfb384d9aeda0af46174fd772e7f8b7da4a9e5e28dacf71.json</code></td></tr><tr><td><code>https://gtexportal.org/api/v2/reference/gene?geneId=SRL&amp;datasetId=gtex_v8</code></td><td>200</td><td>2026-12-18T01:17:15Z</td><td><code>5c876be279f0316316d37f449e6e1b19c17367d86cd2e619162277633e17b54a</code></td><td>456</td><td>True</td><td><code>b1e31bc22544a75eb9c74df273d2149b4e123a5e346c19cecac49b8b1301ad2d.json</code></td></tr><tr><td><code>https://gtexportal.org/api/v2/association/dyneqtl?gencodeId=ENSG00000185739.13&amp;variantId=chr16_4206754_TC_T_b38&amp;tissueSiteDetailId=Muscle_Skeletal&amp;datasetId=gtex_v8</code></td><td>200</td><td>2026-12-18T01:17:16Z</td><td><code>8743a4536bc40f29df71bf0dedeeab990026b46534d0ba5d249dbb7bd3930a86</code></td><td>15617</td><td>True</td><td><code>4d0d64a1d806d5cda1638e9fbdd2683e6dad9768079b0cd4d00fb84675210769.json</code></td></tr><tr><td><code>https://gtexportal.org/api/v2/association/singleTissueSqtl?gencodeId=ENSG00000185739.13&amp;variantId=chr16_4206754_TC_T_b38&amp;tissueSiteDetailId=Heart_Left_Ventricle&amp;datasetId=gtex_v8</code></td><td>200</td><td>2026-12-18T01:17:16Z</td><td><code>fa5714c8412129cb1eeaf7786d0117a8e51883747c10f14995f660ff11fbbbb6</code></td><td>494</td><td>True</td><td><code>89e253db3afb4fe3fdc07ab7290166f971d8e0aaba15b5ac85d6bb2ff336b3f8.json</code></td></tr><tr><td><code>https://gtexportal.org/api/v2/association/singleTissueSqtl?gencodeId=ENSG00000185739.13&amp;variantId=chr16_4206754_TC_T_b38&amp;tissueSiteDetailId=Muscle_Skeletal&amp;datasetId=gtex_v8</code></td><td>200</td><td>2026-12-18T01:17:16Z</td><td><code>de4917ce95c144eb19dd0ac83a4d6b6d8d0cb9b6b69988934959bd85ac31237f</code></td><td>499</td><td>True</td><td><code>e540ec0b5c54d125374dd4247ed5181982fd384571af45c0505aea528e15cf80.json</code></td></tr><tr><td><code>https://api.genome.ucsc.edu/getData/sequence?genome=hg38;chrom=chrX;start=2584025;end=2584154</code></td><td>200</td><td>2026-12-18T01:17:17Z</td><td><code>a439e251dbcf64bbed55da1ced6d072faff877ede3fecf6bffb44a6d64ed94d7</code></td><td>284</td><td>True</td><td><code>642b746cbb24460c0f1c484e95b531c8d60beeb6c79dff49a41d0ef8e90a5859.json</code></td></tr><tr><td><code>https://rest.ensembl.org/lookup/id/ENSG00000289007?expand=1;content-type=application/json</code></td><td>200</td><td>2026-12-18T01:17:17Z</td><td><code>01843aa5aaa77eaca7231dcfb78aac7fb5a7a13538b8968a1495f2e70b83acea</code></td><td>32999</td><td>True</td><td><code>9ec8365e146dbb61a8a83cbee2bd03730d3bde451585bf776e73448b5cd01ad6.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/LINC03112/taxon/Homo%20sapiens</code></td><td>200</td><td>2026-12-18T01:17:18Z</td><td><code>bb384c7ee020ab27c4fcd9bd2c11b0776d8a70efd32489cbe23aeb2df7574372</code></td><td>1518</td><td>True</td><td><code>5ff9d867f05149eb7de6a0f4578f9b9e6465180e4e7ebbacecc41e6eb471b4b6.json</code></td></tr><tr><td><code>https://rest.ensembl.org/lookup/symbol/danio_rerio/dhrsx?content-type=application/json</code></td><td>200</td><td>2026-12-18T01:17:19Z</td><td><code>8b1f89a637803806465dfe8ed168e42570a6417695760f6048b51abd57ec81fc</code></td><td>446</td><td>True</td><td><code>555b36795790bdb19c90e412ebe0bd07c63d94d663292b64de5038bd907ea0d6.json</code></td></tr><tr><td><code>https://rest.ensembl.org/sequence/id/ENST00000686824?content-type=application/json;type=cdna</code></td><td>200</td><td>2026-12-18T01:17:19Z</td><td><code>2ff0acae19a580e6f85d863491a1e9be1b1618731d4f961902c6bdbe393a5dfd</code></td><td>1558</td><td>True</td><td><code>2638d91cb13ac9cef20e7bf089dd0a3a64187c3949c3fc7c3f1e6dcf60f942ce.json</code></td></tr><tr><td><code>https://rest.ensembl.org/sequence/region/danio_rerio/1:33323644..33497375:1?content-type=application/json</code></td><td>200</td><td>2026-12-18T01:17:25Z</td><td><code>44870d2bdbc5b275d429bca6c4e1346d0a01feaaa1cf4ab5a648ab8612aa482d</code></td><td>173839</td><td>True</td><td><code>5d65e723b51cf769dcc8430291035af864c13bf3b5fd5580a59e56ac690f3216.json</code></td></tr><tr><td><code>https://rest.ensembl.org/lookup/symbol/gallus_gallus/dhrsx?content-type=application/json</code></td><td>200</td><td>2026-12-18T01:17:27Z</td><td><code>44413010bc3b2c12f3823f5a613cfc377eac3b836207c8784a9e2a5709c622e3</code></td><td>439</td><td>True</td><td><code>135c0c0c7faaebc2f60f70c5696ac4fc2f42ede043cb1c5f05d1b07e7c4bab66.json</code></td></tr><tr><td><code>https://rest.ensembl.org/sequence/region/gallus_gallus/1:128724991..128963305:1?content-type=application/json</code></td><td>200</td><td>2026-12-18T01:17:28Z</td><td><code>5a5ee1e8c78ed5ff0a811701222ac0295cabff99a6dde0b7c2b17e0d944847f3</code></td><td>238453</td><td>True</td><td><code>64be6541a09ffd33642301500a172074f8c4b8c527f179a2c40192fd3d0e92a9.json</code></td></tr><tr><td><code>https://rest.ensembl.org/lookup/symbol/ornithorhynchus_anatinus/dhrsx?content-type=application/json</code></td><td>200</td><td>2026-12-18T01:17:29Z</td><td><code>042317a0a539a8e7c38276fbc3089439824aae73dd9f860c7d97893c2401f640</code></td><td>435</td><td>True</td><td><code>96fd172c894bf3b13f71d873f5be61139af8d9a0c5683849266a301bd9b38c5d.json</code></td></tr><tr><td><code>https://rest.ensembl.org/sequence/region/ornithorhynchus_anatinus/15:25137910..25280703:1?content-type=application/json</code></td><td>200</td><td>2026-12-18T01:17:30Z</td><td><code>05f0f864082e35d0c1a1b64e41f13e927110e7f44219a50290477825e8cfb8e7</code></td><td>142916</td><td>True</td><td><code>e3db827208d73d29c280744849b7d61bff8b30d37b330ef4a5effe90e9059d41.json</code></td></tr><tr><td><code>https://rest.ensembl.org/lookup/symbol/anolis_carolinensis/dhrsx?content-type=application/json</code></td><td>200</td><td>2026-12-18T01:17:31Z</td><td><code>8832e0f49636e2a8ee2b70fe86dfcc29ae9a6538cd32e63001d7d82e142937b1</code></td><td>430</td><td>True</td><td><code>c944ad603e9d97e6a6fb077f4f428ba8b8535c61c9d401476f4dee5aba6c4c11.json</code></td></tr><tr><td><code>https://rest.ensembl.org/sequence/region/anolis_carolinensis/3:113526371..113783751:1?content-type=application/json</code></td><td>200</td><td>2026-12-18T01:17:37Z</td><td><code>3aa8351729eebb4781614843d92694b45ae1465e8872d8f85182bedd492ca61c</code></td><td>257503</td><td>True</td><td><code>e02963fca0c43300daafd2c8d16012f1386187b2a5b6a49f618d85e78921b7e2.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/NEU4/taxon/Manis%20javanica</code></td><td>200</td><td>2026-12-18T01:17:43Z</td><td><code>8df6555bd45e90c74e8cb05af1ae69b066477025b20e45352483541b42a1193c</code></td><td>1536</td><td>True</td><td><code>f08cda0ceda9949d7763da6b4298674f852df0e21dc583d90f4d32898f949c64.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/PDCD1/taxon/Homo%20sapiens</code></td><td>200</td><td>2026-12-18T01:17:43Z</td><td><code>0103a84b9813e4b0ba79387ae64e2b7987d472eb4dd776ef31e82706eedbc338</code></td><td>5508</td><td>True</td><td><code>eff18a453617d7cdd4bdefdd8b9257118f600b3529effdd0874c91e718991576.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/PDCD1/taxon/Manis%20javanica</code></td><td>200</td><td>2026-12-18T01:17:43Z</td><td><code>838abde0afe03885cc5ce4f756731ad3a306fce68391e5552370bc7119507c7d</code></td><td>1359</td><td>True</td><td><code>0276af7455d75ff373db30279f724528b73673d597ec934137daeeff95d04945.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/Neu4/taxon/Jaculus%20jaculus</code></td><td>200</td><td>2026-12-18T01:17:44Z</td><td><code>04832baab6b3a95cca416f1ca4bec505c67412d3c1a803e2432044941848e7d1</code></td><td>1577</td><td>True</td><td><code>844484bc6cc23512b659fb0aa31d6c1b6abbd6a3bfa65b1e1bceb42c248ea376.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/PDCD1/taxon/Jaculus%20jaculus</code></td><td>200</td><td>2026-12-18T01:17:44Z</td><td><code>44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a</code></td><td>2</td><td>True</td><td><code>0b4c91588e863ccb0f5f72698d2a41180f8b59e4f0f89ce12643c062224b23ad.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/RTP5/taxon/Manis%20javanica</code></td><td>200</td><td>2026-12-18T01:17:44Z</td><td><code>ec1f7e92245bf24e7d92ad3a7d9ed12a0b53b86d4e5a776f5a2eae90bb4b77ee</code></td><td>1415</td><td>True</td><td><code>ea7aa5e24f7225d29d3d99bc42837e184fa853fa4a0b22cc62553068155f0098.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/genome/accession/GCF_020740685.1/dataset_report</code></td><td>200</td><td>2026-12-18T01:17:45Z</td><td><code>887f5db84dadfc6d7bc422a1a1b5de6f32bb05447d08ce02979495a76747750a</code></td><td>5759</td><td>True</td><td><code>cd4def3ee1c32f9c2960a0517f87f246e16fb631c4749ed6df534ff4b41adc26.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/genome/accession/GCF_040802235.1/dataset_report</code></td><td>200</td><td>2026-12-18T01:17:45Z</td><td><code>24171c3a191011104d04b92e23d4622f211363e13c6574c3901002ce02f6dca8</code></td><td>3942</td><td>True</td><td><code>7397602e2351d12954d4f0213c23aa643b0b2203a5ea21afab579e007a46fb13.json</code></td></tr><tr><td><code>https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=gene&amp;id=118970805&amp;retmode=text&amp;rettype=gene_table</code></td><td>200</td><td>2026-12-18T01:17:45Z</td><td><code>68708e9ec3809a2c5102cc8e74c7995527f27e1a4307cb759f1eb9f05a97f576</code></td><td>982</td><td>True</td><td><code>58c6b12ab36a19329badc95631dfeb2ce73284d4296cd375fd36a30e8a5fb06e.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/BRCA1/taxon/Homo%20sapiens</code></td><td>200</td><td>2026-12-18T01:17:46Z</td><td><code>56bcec7421a1cd69c9491ed11061972f1c7276c4a9d2f516936d1ebcd4d07452</code></td><td>20008</td><td>True</td><td><code>82a95c4ed1cc47ac596084a0968b180611c8cc5af326d60f8bc08c2c4af7cb97.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/BRCA1/taxon/Spea%20bombifrons</code></td><td>200</td><td>2026-12-18T01:17:46Z</td><td><code>44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a</code></td><td>2</td><td>True</td><td><code>d7f64ad1ec68e699feab05b935fc5517e4fd5450f1c76589c34c3c48bc215b5c.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/BRCA2/taxon/Spea%20bombifrons</code></td><td>200</td><td>2026-12-18T01:17:46Z</td><td><code>fa39003626c509ad8391ef8c2fc967faab5e11f3d4903d5c9fc44e0a95a3db93</code></td><td>1294</td><td>True</td><td><code>58812a182e5ffa59829f4031dc3f5fca62eb66fdaafcbeadf35618bd9adff4f0.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/IFI35/taxon/Spea%20bombifrons</code></td><td>200</td><td>2026-12-18T01:17:47Z</td><td><code>2d2d0bb1d7c9013379f75228a4678502676b6cf93d43346f6a5ac89a97eb3722</code></td><td>1002</td><td>True</td><td><code>f275f3b51078d6f3b1d842b26127e61e69d556caca1eb7b94bf3134c52be58b0.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/RPL27/taxon/Spea%20bombifrons</code></td><td>200</td><td>2026-12-18T01:17:47Z</td><td><code>b21d1baaf593e181b11c7820d5b1cf4e22a041242f34c04d3b86d7798e91399a</code></td><td>1347</td><td>True</td><td><code>e5f3d2834a084f65644c2e9340696558c7719dd362fdc80bd20775a61d08f36a.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/TP53/taxon/Spea%20bombifrons</code></td><td>200</td><td>2026-12-18T01:17:47Z</td><td><code>fcf788c5ae4e148ba3ddecff57b5f78837815838efc916b61520dd51fd1d90bc</code></td><td>1747</td><td>True</td><td><code>f37d23d11445f31fdc25d69b4b10a0a409de3e0707c3d980b0a2d878c3474422.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/BRCA1/taxon/Leptobrachium%20boringii</code></td><td>200</td><td>2026-12-18T01:17:48Z</td><td><code>44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a</code></td><td>2</td><td>True</td><td><code>f07500d46a57833082f555b7d957cff2391b3dd940a1b1869f5e07098bb73534.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/genome/accession/GCF_027358695.1/dataset_report</code></td><td>200</td><td>2026-12-18T01:17:48Z</td><td><code>60130f00d782fe1c4b03ecd9b1fffe9588eb869919dbc15a5719970b9559b788</code></td><td>5315</td><td>True</td><td><code>06ba37a428a91debc036f711bd746cb1eded4bbd60929deaa55307b479e8471d.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/genome/taxon/Leptobrachium%20boringii/dataset_report</code></td><td>200</td><td>2026-12-18T01:17:48Z</td><td><code>cd726e17447b3207f9fbf689358eb0c28eae77c4f24ae12b4ee389639b8ca711</code></td><td>3157</td><td>True</td><td><code>16ee52b41f179c08ba8957b1b8fcb83e79d5a9a6cdef0c29b93fa046ef2bb838.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/BRCA2/taxon/Leptobrachium%20boringii</code></td><td>200</td><td>2026-12-18T01:17:49Z</td><td><code>44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a</code></td><td>2</td><td>True</td><td><code>635b63a68e938e7e6d93120833cd2b365fb1b21a1226bda7346053faa49faf38.json</code></td></tr><tr><td><code>https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/TP53/taxon/Leptobrachium%20boringii</code></td><td>200</td><td>2026-12-18T01:17:49Z</td><td><code>44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a</code></td><td>2</td><td>True</td><td><code>3588b5772dbd989a507a4635b974be29aa092401128d6de242ab67ca1a2ffa20.json</code></td></tr><tr><td><code>https://gtexportal.org/api/v2/expression/medianGeneExpression?gencodeId=ENSG00000185739.13&amp;tissueSiteDetailId=Muscle_Skeletal&amp;datasetId=gtex_v8</code></td><td>200</td><td>2026-12-18T01:18:31Z</td><td><code>810d4f1ced651c40546aeb60d34ca0dbfbb776f5be9c310fd80d02f84ad341a7</code></td><td>273</td><td>True</td><td><code>c01dd09df30e53e0f755f649ce4d489f75e112dd0879c684f3051a77ae3a69bf.json</code></td></tr></tbody>
+</table>
+</section>
+</main></body></html>

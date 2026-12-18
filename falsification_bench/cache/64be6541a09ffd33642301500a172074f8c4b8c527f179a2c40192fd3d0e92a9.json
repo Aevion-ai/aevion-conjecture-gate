@@ -1,0 +1,12 @@
+{
+  "body_bytes": 238453,
+  "body_file": "64be6541a09ffd33642301500a172074f8c4b8c527f179a2c40192fd3d0e92a9.body",
+  "cache_key": "64be6541a09ffd33642301500a172074f8c4b8c527f179a2c40192fd3d0e92a9",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:28Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "5a5ee1e8c78ed5ff0a811701222ac0295cabff99a6dde0b7c2b17e0d944847f3",
+  "url": "https://rest.ensembl.org/sequence/region/gallus_gallus/1:128724991..128963305:1?content-type=application/json"
+}

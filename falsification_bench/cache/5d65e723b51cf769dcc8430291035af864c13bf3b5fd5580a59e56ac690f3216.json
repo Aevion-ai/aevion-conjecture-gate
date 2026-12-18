@@ -1,0 +1,12 @@
+{
+  "body_bytes": 173839,
+  "body_file": "5d65e723b51cf769dcc8430291035af864c13bf3b5fd5580a59e56ac690f3216.body",
+  "cache_key": "5d65e723b51cf769dcc8430291035af864c13bf3b5fd5580a59e56ac690f3216",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:25Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "44870d2bdbc5b275d429bca6c4e1346d0a01feaaa1cf4ab5a648ab8612aa482d",
+  "url": "https://rest.ensembl.org/sequence/region/danio_rerio/1:33323644..33497375:1?content-type=application/json"
+}

@@ -1,0 +1,12 @@
+{
+  "body_bytes": 456,
+  "body_file": "b1e31bc22544a75eb9c74df273d2149b4e123a5e346c19cecac49b8b1301ad2d.body",
+  "cache_key": "b1e31bc22544a75eb9c74df273d2149b4e123a5e346c19cecac49b8b1301ad2d",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:15Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "5c876be279f0316316d37f449e6e1b19c17367d86cd2e619162277633e17b54a",
+  "url": "https://gtexportal.org/api/v2/reference/gene?geneId=SRL&datasetId=gtex_v8"
+}

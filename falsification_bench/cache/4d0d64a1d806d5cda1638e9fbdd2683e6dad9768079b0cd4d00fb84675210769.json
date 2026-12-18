@@ -1,0 +1,12 @@
+{
+  "body_bytes": 15617,
+  "body_file": "4d0d64a1d806d5cda1638e9fbdd2683e6dad9768079b0cd4d00fb84675210769.body",
+  "cache_key": "4d0d64a1d806d5cda1638e9fbdd2683e6dad9768079b0cd4d00fb84675210769",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:16Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "8743a4536bc40f29df71bf0dedeeab990026b46534d0ba5d249dbb7bd3930a86",
+  "url": "https://gtexportal.org/api/v2/association/dyneqtl?gencodeId=ENSG00000185739.13&variantId=chr16_4206754_TC_T_b38&tissueSiteDetailId=Muscle_Skeletal&datasetId=gtex_v8"
+}

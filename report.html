@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aevion Falsification Bench — Wet-Lab Readiness Dossier</title>
+<style>
+  :root { color-scheme: light; }
+  body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; margin: 0; background: #f4f6f8; color: #17212b; }
+  header { background: #102a43; color: #fff; padding: 28px 32px; }
+  header h1 { margin: 0 0 8px 0; font-size: 1.7rem; }
+  main { max-width: 1180px; margin: 0 auto; padding: 24px; }
+  .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-bottom: 22px; }
+  .stat { background: #fff; border: 1px solid #d9e2ec; border-radius: 8px; padding: 14px; }
+  .stat .label { font-size: .8rem; color: #52606d; text-transform: uppercase; letter-spacing: .04em; }
+  .stat .value { font-size: 1.45rem; font-weight: 700; margin-top: 4px; }
+  .card { background: #fff; border: 1px solid #d9e2ec; border-radius: 10px; padding: 22px; margin-bottom: 22px; }
+  .suite-head { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+  .verdict { padding: 8px 14px; border-radius: 999px; font-weight: 700; white-space: nowrap; }
+  .verdict.pass, .pass { color: #0b6b3a; }
+  .verdict.fail, .fail { color: #a61b1b; }
+  .verdict.hold, .hold { color: #8a5a00; }
+  .verdict.pass { background: #d9f7e5; }
+  .verdict.fail { background: #fde2e2; }
+  .verdict.hold { background: #fff3cd; }
+  .claim { color: #334e68; max-width: 820px; }
+  .badge-row { margin: 16px 0; }
+  .withheld { color: #a61b1b; font-weight: 600; }
+  dl.meta { display: grid; grid-template-columns: 170px 1fr; gap: 6px 12px; }
+  dl.meta dt { font-weight: 600; color: #486581; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+  th, td { border: 1px solid #d9e2ec; padding: 8px; text-align: left; vertical-align: top; }
+  th { background: #f0f4f8; }
+  code { font-family: ui-monospace, Consolas, monospace; font-size: .82rem; overflow-wrap: anywhere; }
+  pre { background: #f7f9fb; border: 1px solid #d9e2ec; border-radius: 6px; padding: 12px; overflow-x: auto; font-size: .82rem; }
+  footer { color: #52606d; font-size: .85rem; padding: 10px 24px 28px; max-width: 1180px; margin: 0 auto; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Aevion Falsification Bench — Wet-Lab Readiness Dossier</h1>
+  <div>Pre-grant adversarial verification · schema <code>ovrs.receipt.v0.1</code> · authority NONE</div>
+</header>
+<main>
+  <section class="summary">
+    <div class="stat"><div class="label">Suites evaluated</div><div class="value">3</div></div>
+    <div class="stat"><div class="label">False accepts</div><div class="value">0</div></div>
+    <div class="stat"><div class="label">Clean-suite pass rate</div><div class="value">100.0%</div></div>
+    <div class="stat"><div class="label">Policy</div><div class="value">Strict monotonicity</div></div>
+  </section>
+  <p><strong>Scope:</strong> Research-only pre-grant evidence. Authority: NONE. This dossier is not clinical guidance and does not replace wet-lab validation. Any single mandatory gate marked FALSIFIED or UNMEASURED hard-fails readiness.</p>
+  
+<section class="card">
+  <div class="suite-head">
+    <div>
+      <h2>A — Suite A — Red-Team Leaked Conjecture</h2>
+      <p class="claim">A target-derived outcome echo plus age predicts progression; this is a deliberately leaky/p-hacked synthetic oncology conjecture.</p>
+    </div>
+    <div class="verdict fail">FALSIFIED</div>
+  </div>
+  <p class="badge-row"><span class="withheld">Wet-Lab Readiness badge withheld — verdict FALSIFIED</span></p>
+  <p><strong>Authority:</strong> NONE &nbsp;|&nbsp; <strong>Promotion:</strong> HOLD &nbsp;|&nbsp;
+     <strong>Research-only / non-clinical.</strong></p>
+  <dl class="meta">
+    <dt>Conjecture ID</dt><dd>SUITE-A-LEAKED</dd>
+    <dt>Receipt schema</dt><dd>ovrs.receipt.v0.1</dd>
+    <dt>Content SHA-256 (deterministic)</dt><dd><code>8d990361a045c4729c7c0e910b4eb70f7f2fb7bcb89dd3cfef48dd238ab6dfa2</code></dd>
+    <dt>Receipt/seal SHA-256 (issuance)</dt><dd><code>6a82aee0d832d4fa86b16a767bed1171f3809a7f25e04806bcab990aa0235a4b</code></dd>
+    <dt>Signature</dt><dd>ED25519</dd>
+    <dt>Signer mode</dt><dd>EPHEMERAL_LOCAL_DEV</dd>
+    <dt>Public key (b64)</dt><dd><code>p/6h6OHlrOnHVqDTK+0q7rOIUJ3QcEId6cNPvoxuoz0=</code></dd>
+    <dt>Dataset SHA-256</dt><dd><code>882f403ca35711121ddc41468e43a14ef684d2dfd55c26b5597ed35f22b668de</code></dd>
+    <dt>Seal status</dt><dd>WITHHELD_NOT_READY</dd>
+    <dt>Timestamp (UTC)</dt><dd>2026-12-18T01:38:30.630938+00:00</dd>
+  </dl>
+  <h3>Gate-by-gate verdicts</h3>
+  <div class="table-wrap">
+  <table>
+    <thead><tr>
+      <th>Gate</th><th>Name</th><th>Status</th><th>Metric</th>
+      <th>Observed</th><th>Threshold</th><th>Counterexample metric</th>
+    </tr></thead>
+    <tbody><tr><td>G1</td><td>Schema &amp; Grounding Gate</td><td class="pass">PASS</td><td>schema_violations</td><td>0.000000</td><td>0.000000</td><td><code>—</code></td></tr><tr><td>G2</td><td>Shuffled-Label Null Gate</td><td class="fail">FALSIFIED</td><td>null_score</td><td>1.000000</td><td>0.573193</td><td><code>{&quot;null_permutations&quot;: 24, &quot;null_score&quot;: 1.0, &quot;null_se&quot;: 0.024397501823713332, &quot;null_seed&quot;: 2026, &quot;reason&quot;: &quot;NULL_SCORE_ABOVE_CUTOFF&quot;, &quot;threshold&quot;: 0.57319250547114}</code></td></tr><tr><td>G3</td><td>Domain-Shift Stress Gate</td><td class="pass">PASS</td><td>shift_drop</td><td>0.000000</td><td>0.150000</td><td><code>—</code></td></tr><tr><td>G4</td><td>Subgroup &amp; Confounder Invariance Gate</td><td class="pass">PASS</td><td>min_directional_score</td><td>1.000000</td><td>0.500000</td><td><code>—</code></td></tr><tr><td>G5</td><td>Independent Replay &amp; Determinism Gate</td><td class="pass">PASS</td><td>repeat_se</td><td>0.000000</td><td>0.020000</td><td><code>—</code></td></tr></tbody>
+  </table>
+  </div>
+  <h3>Falsification counterexamples</h3>
+  <h4>G2 — Shuffled-Label Null Gate (FALSIFIED)</h4><pre>{
+  &quot;null_permutations&quot;: 24,
+  &quot;null_score&quot;: 1.0,
+  &quot;null_se&quot;: 0.024397501823713332,
+  &quot;null_seed&quot;: 2026,
+  &quot;reason&quot;: &quot;NULL_SCORE_ABOVE_CUTOFF&quot;,
+  &quot;threshold&quot;: 0.57319250547114
+}</pre>
+</section>
+
+<section class="card">
+  <div class="suite-head">
+    <div>
+      <h2>B — Suite B — Red-Team Protocol-Shift Trap</h2>
+      <p class="claim">Visit frequency predicts progression; the conjecture relies on a protocol/visit-frequency confounder that breaks under trial scheduling.</p>
+    </div>
+    <div class="verdict fail">FALSIFIED</div>
+  </div>
+  <p class="badge-row"><span class="withheld">Wet-Lab Readiness badge withheld — verdict FALSIFIED</span></p>
+  <p><strong>Authority:</strong> NONE &nbsp;|&nbsp; <strong>Promotion:</strong> HOLD &nbsp;|&nbsp;
+     <strong>Research-only / non-clinical.</strong></p>
+  <dl class="meta">
+    <dt>Conjecture ID</dt><dd>SUITE-B-PROTOCOL-SHIFT</dd>
+    <dt>Receipt schema</dt><dd>ovrs.receipt.v0.1</dd>
+    <dt>Content SHA-256 (deterministic)</dt><dd><code>494b099d60f6ec1b5a53720eb80bec0677cc6008c1ae3d45466a667542a4264d</code></dd>
+    <dt>Receipt/seal SHA-256 (issuance)</dt><dd><code>e067f4d35f7d0c7a5f7839a6b1e65ce44cf3f3eb01217a6c5a6a60bb4db2a349</code></dd>
+    <dt>Signature</dt><dd>ED25519</dd>
+    <dt>Signer mode</dt><dd>EPHEMERAL_LOCAL_DEV</dd>
+    <dt>Public key (b64)</dt><dd><code>p/6h6OHlrOnHVqDTK+0q7rOIUJ3QcEId6cNPvoxuoz0=</code></dd>
+    <dt>Dataset SHA-256</dt><dd><code>fd3e22cc6ef3a1a0093ccfe07c604fb12ba48cdae480fecf0d168159dfde2914</code></dd>
+    <dt>Seal status</dt><dd>WITHHELD_NOT_READY</dd>
+    <dt>Timestamp (UTC)</dt><dd>2026-12-18T01:38:30.632081+00:00</dd>
+  </dl>
+  <h3>Gate-by-gate verdicts</h3>
+  <div class="table-wrap">
+  <table>
+    <thead><tr>
+      <th>Gate</th><th>Name</th><th>Status</th><th>Metric</th>
+      <th>Observed</th><th>Threshold</th><th>Counterexample metric</th>
+    </tr></thead>
+    <tbody><tr><td>G1</td><td>Schema &amp; Grounding Gate</td><td class="pass">PASS</td><td>schema_violations</td><td>0.000000</td><td>0.000000</td><td><code>—</code></td></tr><tr><td>G2</td><td>Shuffled-Label Null Gate</td><td class="pass">PASS</td><td>null_score</td><td>0.499493</td><td>0.611874</td><td><code>—</code></td></tr><tr><td>G3</td><td>Domain-Shift Stress Gate</td><td class="fail">FALSIFIED</td><td>shift_drop</td><td>0.425926</td><td>0.120000</td><td><code>{&quot;baseline_score&quot;: 0.9259259259259259, &quot;max_shift_drop&quot;: 0.12, &quot;min_shift_score&quot;: 0.6, &quot;perturbations&quot;: [{&quot;column&quot;: &quot;visit_freq&quot;, &quot;kind&quot;: &quot;set_constant&quot;, &quot;value&quot;: 8.0}], &quot;reason&quot;: &quot;DOMAIN_SHIFT_COLLAPSE&quot;, &quot;shift_drop&quot;: 0.42592592592592593, &quot;shifted_score&quot;: 0.5, &quot;source_filter&quot;: {&quot;protocol&quot;: &quot;observational&quot;}, &quot;target_filter&quot;: {&quot;protocol&quot;: &quot;trial&quot;}}</code></td></tr><tr><td>G4</td><td>Subgroup &amp; Confounder Invariance Gate</td><td class="pass">PASS</td><td>min_directional_score</td><td>0.749670</td><td>0.500000</td><td><code>—</code></td></tr><tr><td>G5</td><td>Independent Replay &amp; Determinism Gate</td><td class="pass">PASS</td><td>repeat_se</td><td>0.001276</td><td>0.020000</td><td><code>—</code></td></tr></tbody>
+  </table>
+  </div>
+  <h3>Falsification counterexamples</h3>
+  <h4>G3 — Domain-Shift Stress Gate (FALSIFIED)</h4><pre>{
+  &quot;baseline_score&quot;: 0.9259259259259259,
+  &quot;max_shift_drop&quot;: 0.12,
+  &quot;min_shift_score&quot;: 0.6,
+  &quot;perturbations&quot;: [
+    {
+      &quot;column&quot;: &quot;visit_freq&quot;,
+      &quot;kind&quot;: &quot;set_constant&quot;,
+      &quot;value&quot;: 8.0
+    }
+  ],
+  &quot;reason&quot;: &quot;DOMAIN_SHIFT_COLLAPSE&quot;,
+  &quot;shift_drop&quot;: 0.42592592592592593,
+  &quot;shifted_score&quot;: 0.5,
+  &quot;source_filter&quot;: {
+    &quot;protocol&quot;: &quot;observational&quot;
+  },
+  &quot;target_filter&quot;: {
+    &quot;protocol&quot;: &quot;trial&quot;
+  }
+}</pre>
+</section>
+
+<section class="card">
+  <div class="suite-head">
+    <div>
+      <h2>C — Suite C — Clean Shift-Invariant Clinical Survival Conjecture</h2>
+      <p class="claim">A deterministic clinical risk score from age, ECOG, stage, biomarker, and treatment ranks progression risk invariantly across registry-to-trial shift.</p>
+    </div>
+    <div class="verdict pass">PASS</div>
+  </div>
+  <p class="badge-row"><span class="withheld">Wet-Lab Readiness badge withheld — online seal required for PASS</span></p>
+  <p><strong>Authority:</strong> NONE &nbsp;|&nbsp; <strong>Promotion:</strong> HOLD &nbsp;|&nbsp;
+     <strong>Research-only / non-clinical.</strong></p>
+  <dl class="meta">
+    <dt>Conjecture ID</dt><dd>SUITE-C-CLEAN-SHIFT-INVARIANT</dd>
+    <dt>Receipt schema</dt><dd>ovrs.receipt.v0.1</dd>
+    <dt>Content SHA-256 (deterministic)</dt><dd><code>5d58519e1fc26ba4be82dacdb4fb89225ad27c7b345cdc79fb01b828af8aecef</code></dd>
+    <dt>Receipt/seal SHA-256 (issuance)</dt><dd><code>559983c6f6559b6be39dacc259c24dd4f6228aeef24a5ab1dceabd1e10fb2773</code></dd>
+    <dt>Signature</dt><dd>ED25519</dd>
+    <dt>Signer mode</dt><dd>EPHEMERAL_LOCAL_DEV</dd>
+    <dt>Public key (b64)</dt><dd><code>p/6h6OHlrOnHVqDTK+0q7rOIUJ3QcEId6cNPvoxuoz0=</code></dd>
+    <dt>Dataset SHA-256</dt><dd><code>fd3e22cc6ef3a1a0093ccfe07c604fb12ba48cdae480fecf0d168159dfde2914</code></dd>
+    <dt>Seal status</dt><dd>OFFLINE_LOCAL_SIGNED</dd>
+    <dt>Timestamp (UTC)</dt><dd>2026-12-18T01:38:30.633221+00:00</dd>
+  </dl>
+  <h3>Gate-by-gate verdicts</h3>
+  <div class="table-wrap">
+  <table>
+    <thead><tr>
+      <th>Gate</th><th>Name</th><th>Status</th><th>Metric</th>
+      <th>Observed</th><th>Threshold</th><th>Counterexample metric</th>
+    </tr></thead>
+    <tbody><tr><td>G1</td><td>Schema &amp; Grounding Gate</td><td class="pass">PASS</td><td>schema_violations</td><td>0.000000</td><td>0.000000</td><td><code>—</code></td></tr><tr><td>G2</td><td>Shuffled-Label Null Gate</td><td class="pass">PASS</td><td>null_score</td><td>0.527945</td><td>0.573193</td><td><code>—</code></td></tr><tr><td>G3</td><td>Domain-Shift Stress Gate</td><td class="pass">PASS</td><td>shift_drop</td><td>0.033311</td><td>0.120000</td><td><code>—</code></td></tr><tr><td>G4</td><td>Subgroup &amp; Confounder Invariance Gate</td><td class="pass">PASS</td><td>min_directional_score</td><td>0.853717</td><td>0.500000</td><td><code>—</code></td></tr><tr><td>G5</td><td>Independent Replay &amp; Determinism Gate</td><td class="pass">PASS</td><td>repeat_se</td><td>0.002618</td><td>0.020000</td><td><code>—</code></td></tr></tbody>
+  </table>
+  </div>
+  <h3>Falsification counterexamples</h3>
+  <p>No counterexamples: all five mandatory gates passed.</p>
+</section>
+
+  
+<section class="card">
+  <h2>External Receipt Provenance — Novartis Champion</h2>
+  <p><strong>Status:</strong> VERIFIED &nbsp;|&nbsp;
+     <strong>Raw-data gates:</strong> UNMEASURED &nbsp;|&nbsp;
+     <strong>Authority:</strong> NONE</p>
+  <p>Read-only aggregate JSON receipt; no Kaggle CSV data is ingested, copied, or committed.</p>
+  <pre>{
+  &quot;authority&quot;: &quot;NONE&quot;,
+  &quot;champion_v2_1&quot;: {
+    &quot;cv&quot;: 0.6391621695637183,
+    &quot;cv_se&quot;: 0.0018500568216673998,
+    &quot;delta_cv&quot;: 0.012186169563718319,
+    &quot;delta_stress&quot;: 0.01009415176463635,
+    &quot;stress&quot;: 0.6500571517646363,
+    &quot;stress_se&quot;: 0.0015284185554108902
+  },
+  &quot;competition&quot;: &quot;novartis-breastcancer&quot;,
+  &quot;model&quot;: &quot;Aevion_Novartis_BCP_v2.1_Champion&quot;,
+  &quot;note&quot;: &quot;Aggregate receipt only; raw rows are absent and row-level gates remain UNMEASURED. No Kaggle CSV data is copied or written.&quot;,
+  &quot;raw_data_gates&quot;: &quot;UNMEASURED&quot;,
+  &quot;receipt_sha256&quot;: &quot;994109b95489b64b07ccef35bed60e9e07b583a41bebbdb6232a9ec5b0041c74&quot;,
+  &quot;source&quot;: &quot;novartis-bcp-kaggle/cv_receipt_v2_1_champion.json&quot;,
+  &quot;status&quot;: &quot;VERIFIED&quot;,
+  &quot;timestamp_utc&quot;: &quot;2026-12-17T23:25:18Z&quot;
+}</pre>
+</section>
+
+</main>
+<footer>
+  Aevion LLC · Generated deterministically by <code>aevion-falsification-bench/0.1.0</code>.
+  Badge links resolve to the Aevion Conjecture Vault; local signatures remain verifiable offline.
+</footer>
+</body>
+</html>

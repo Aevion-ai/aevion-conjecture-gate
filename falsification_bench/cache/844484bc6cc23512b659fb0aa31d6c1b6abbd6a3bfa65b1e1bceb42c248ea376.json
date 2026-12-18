@@ -1,0 +1,12 @@
+{
+  "body_bytes": 1577,
+  "body_file": "844484bc6cc23512b659fb0aa31d6c1b6abbd6a3bfa65b1e1bceb42c248ea376.body",
+  "cache_key": "844484bc6cc23512b659fb0aa31d6c1b6abbd6a3bfa65b1e1bceb42c248ea376",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:44Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "04832baab6b3a95cca416f1ca4bec505c67412d3c1a803e2432044941848e7d1",
+  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/Neu4/taxon/Jaculus%20jaculus"
+}

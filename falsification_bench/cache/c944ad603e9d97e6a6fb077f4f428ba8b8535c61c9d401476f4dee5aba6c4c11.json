@@ -1,0 +1,12 @@
+{
+  "body_bytes": 430,
+  "body_file": "c944ad603e9d97e6a6fb077f4f428ba8b8535c61c9d401476f4dee5aba6c4c11.body",
+  "cache_key": "c944ad603e9d97e6a6fb077f4f428ba8b8535c61c9d401476f4dee5aba6c4c11",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:31Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "8832e0f49636e2a8ee2b70fe86dfcc29ae9a6538cd32e63001d7d82e142937b1",
+  "url": "https://rest.ensembl.org/lookup/symbol/anolis_carolinensis/dhrsx?content-type=application/json"
+}

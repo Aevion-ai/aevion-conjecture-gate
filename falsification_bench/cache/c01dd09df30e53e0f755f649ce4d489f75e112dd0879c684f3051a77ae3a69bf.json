@@ -1,0 +1,12 @@
+{
+  "body_bytes": 273,
+  "body_file": "c01dd09df30e53e0f755f649ce4d489f75e112dd0879c684f3051a77ae3a69bf.body",
+  "cache_key": "c01dd09df30e53e0f755f649ce4d489f75e112dd0879c684f3051a77ae3a69bf",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:18:31Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "810d4f1ced651c40546aeb60d34ca0dbfbb776f5be9c310fd80d02f84ad341a7",
+  "url": "https://gtexportal.org/api/v2/expression/medianGeneExpression?gencodeId=ENSG00000185739.13&tissueSiteDetailId=Muscle_Skeletal&datasetId=gtex_v8"
+}

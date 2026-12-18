@@ -1,0 +1,13 @@
+{
+  "body_bytes": 18350,
+  "body_file": "b2467ceacfe5ff67ca89008ac39dd31f1467cddd3ff9d2e47d5548a7f6344a33.body",
+  "cache_key": "b2467ceacfe5ff67ca89008ac39dd31f1467cddd3ff9d2e47d5548a7f6344a33",
+  "content_type": "application/json; charset=utf-8",
+  "fetched_at_utc": "2026-12-18T01:17:13Z",
+  "http_status": 200,
+  "method": "POST",
+  "request_body_sha256": "c630ec0e140aa9e7150a0bae3e525ed81f14c36b55165d2862367995022f2302",
+  "request_body_text": "{\"query\":\"query { variant(rsid: \\\"rs58255304\\\", dataset: gnomad_r4) { variant_id reference_genome chrom pos ref alt genome { ac an af homozygote_count populations { id ac an homozygote_count } } exome { ac an af homozygote_count populations { id ac an homozygote_count } } } }\"}",
+  "sha256": "9d4325f2f08665a7554bea21dc3305b2943534317fea587297e079549f5548f5",
+  "url": "https://gnomad.broadinstitute.org/api"
+}

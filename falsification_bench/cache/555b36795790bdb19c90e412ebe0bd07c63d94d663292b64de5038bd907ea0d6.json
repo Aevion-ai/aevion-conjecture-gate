@@ -1,0 +1,12 @@
+{
+  "body_bytes": 446,
+  "body_file": "555b36795790bdb19c90e412ebe0bd07c63d94d663292b64de5038bd907ea0d6.body",
+  "cache_key": "555b36795790bdb19c90e412ebe0bd07c63d94d663292b64de5038bd907ea0d6",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:19Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "8b1f89a637803806465dfe8ed168e42570a6417695760f6048b51abd57ec81fc",
+  "url": "https://rest.ensembl.org/lookup/symbol/danio_rerio/dhrsx?content-type=application/json"
+}

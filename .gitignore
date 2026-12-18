@@ -1,4 +1,5 @@
 __pycache__/
+**/__pycache__/
 *.pyc
 .wrangler/
 worker/.wrangler/
@@ -6,3 +7,5 @@ worker/.wrangler/
 dist/
 build/
 *.egg-info/
+falsification_bench/tests/_tmp_full*/
+

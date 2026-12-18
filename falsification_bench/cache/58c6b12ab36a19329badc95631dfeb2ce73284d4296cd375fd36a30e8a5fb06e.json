@@ -1,0 +1,12 @@
+{
+  "body_bytes": 982,
+  "body_file": "58c6b12ab36a19329badc95631dfeb2ce73284d4296cd375fd36a30e8a5fb06e.body",
+  "cache_key": "58c6b12ab36a19329badc95631dfeb2ce73284d4296cd375fd36a30e8a5fb06e",
+  "content_type": "text/plain; charset=UTF-8",
+  "fetched_at_utc": "2026-12-18T01:17:45Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "68708e9ec3809a2c5102cc8e74c7995527f27e1a4307cb759f1eb9f05a97f576",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=gene&id=118970805&retmode=text&rettype=gene_table"
+}

@@ -1,0 +1,12 @@
+{
+  "body_bytes": 439,
+  "body_file": "135c0c0c7faaebc2f60f70c5696ac4fc2f42ede043cb1c5f05d1b07e7c4bab66.body",
+  "cache_key": "135c0c0c7faaebc2f60f70c5696ac4fc2f42ede043cb1c5f05d1b07e7c4bab66",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:27Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "44413010bc3b2c12f3823f5a613cfc377eac3b836207c8784a9e2a5709c622e3",
+  "url": "https://rest.ensembl.org/lookup/symbol/gallus_gallus/dhrsx?content-type=application/json"
+}

@@ -1,0 +1,12 @@
+{
+  "body_bytes": 1415,
+  "body_file": "ea7aa5e24f7225d29d3d99bc42837e184fa853fa4a0b22cc62553068155f0098.body",
+  "cache_key": "ea7aa5e24f7225d29d3d99bc42837e184fa853fa4a0b22cc62553068155f0098",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:44Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "ec1f7e92245bf24e7d92ad3a7d9ed12a0b53b86d4e5a776f5a2eae90bb4b77ee",
+  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/RTP5/taxon/Manis%20javanica"
+}

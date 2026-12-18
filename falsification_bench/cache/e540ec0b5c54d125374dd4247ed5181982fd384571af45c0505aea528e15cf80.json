@@ -1,0 +1,12 @@
+{
+  "body_bytes": 499,
+  "body_file": "e540ec0b5c54d125374dd4247ed5181982fd384571af45c0505aea528e15cf80.body",
+  "cache_key": "e540ec0b5c54d125374dd4247ed5181982fd384571af45c0505aea528e15cf80",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:16Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "de4917ce95c144eb19dd0ac83a4d6b6d8d0cb9b6b69988934959bd85ac31237f",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueSqtl?gencodeId=ENSG00000185739.13&variantId=chr16_4206754_TC_T_b38&tissueSiteDetailId=Muscle_Skeletal&datasetId=gtex_v8"
+}

@@ -1,0 +1,12 @@
+{
+  "body_bytes": 20008,
+  "body_file": "82a95c4ed1cc47ac596084a0968b180611c8cc5af326d60f8bc08c2c4af7cb97.body",
+  "cache_key": "82a95c4ed1cc47ac596084a0968b180611c8cc5af326d60f8bc08c2c4af7cb97",
+  "content_type": "application/json",
+  "fetched_at_utc": "2026-12-18T01:17:46Z",
+  "http_status": 200,
+  "method": "GET",
+  "request_body_sha256": null,
+  "sha256": "56bcec7421a1cd69c9491ed11061972f1c7276c4a9d2f516936d1ebcd4d07452",
+  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2alpha/gene/symbol/BRCA1/taxon/Homo%20sapiens"
+}
